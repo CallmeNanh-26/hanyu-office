@@ -72,6 +72,7 @@ nav.band{display:flex!important;flex-wrap:wrap;gap:4px 22px;padding-top:0;paddin
 .sr{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) auto;gap:2px 16px;padding:8px 0;border-top:1px solid var(--line)}#sch h3{margin-bottom:6px}@media(max-width:620px){.sr{grid-template-columns:minmax(0,1fr)}}
 .vi{display:none;font:15px/1.5 "Be Vietnam Pro",system-ui,sans-serif;color:var(--dim)}.show .vi{display:block;margin:0 0 12px}.red{color:var(--red);font-weight:400}.vb{margin:14px 0 0 10px}.tip{background:var(--wash);border-radius:8px;padding:12px 16px;max-width:75ch}
 .kw{list-style:none;margin:0;padding:0}.kw li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,3fr) minmax(0,5fr);gap:2px 16px;align-items:baseline;padding:8px 0;border-top:1px solid var(--line)}.kw b{font-size:20px;font-weight:400}
+.pt{flex:0 0 100%;display:flex;gap:10px;align-items:baseline;margin:12px 0 8px;font-size:15px;line-height:1.3;color:var(--dim)}.pt:first-child{margin-top:0}.pt b{font-size:19px;color:var(--ink)}.pt span{font-family:"Be Vietnam Pro",system-ui,sans-serif}.paper .new.c{background:var(--bg);color:var(--red);font:700 13px/1 "Be Vietnam Pro",system-ui,sans-serif;height:auto;align-self:stretch}
 .hide b{color:transparent;border-bottom:2px solid var(--red);cursor:pointer}.hide b.sh{color:var(--red)}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pair>div{display:grid;gap:10px;align-content:start}.pair button{min-height:56px;padding:8px 12px}.pair button.sel{background:var(--field);color:#fff}.pair button.off{visibility:hidden}
 .big{font-size:clamp(28px,5vw,42px);line-height:1.25;font-weight:700}.col{display:grid;gap:10px;max-width:520px}.col button{text-align:left;font-size:19px}.en-in{width:100%;max-width:520px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:10px 12px;font-size:21px}.hint{font-family:ui-monospace,Consolas,monospace;font-size:21px;white-space:pre-wrap}
@@ -95,38 +96,45 @@ label.sw{display:inline-flex;gap:8px;align-items:center;min-height:44px}label.sw
 {
 /* Cú pháp: ¦ ngắt cụm; {đáp án|nhiễu|nhiễu} là từ khóa. Bỏ dấu đi là đúng nguyên văn. Mỗi câu kèm nghĩa tiếng Việt. */
 const D=[
-{t:'自动化与重组',v:'Tự động hóa và tái cấu trúc',src:'朱志平, tr. 291–293',s:[
+{t:'自动化与重组',v:'Tự động hóa và tái cấu trúc',src:'朱志平, tr. 291–293',k:[0,1,2,4,3,5,6,7],g:[3,1,2,2],nw:[5,6,7],ns:'Câu mới: 特点 朱 tr. 294; ví dụ 3003 ở 周 tr. 100; ví dụ 吃了饭 là mình soạn',s:[
 ['第二语言学习依赖¦{认知理论|行为主义理论|语言共性理论} (cognitive theory) ¦中的{两种|三种|四种}技能。','Học ngôn ngữ thứ hai dựa vào hai kỹ năng trong lý thuyết tri nhận.'],
 ['自动化 (automaticity) 指¦把输入的{目的语|母语|中介语}材料{规则化|内在化|简单化}，¦使其成为{无需费力控制|需要注意控制|无需反复训练}的{快速反应|正确反应|长期习惯}，¦从而从{控制加工|自动加工|数据加工} (controlled processing) ¦转为{自动加工|控制加工|深层加工} (automatic processing)，¦并节省{有限|无限|大量}的{认知能量|认知策略|注意资源}。','Tự động hóa: quy tắc hóa ngữ liệu đầu vào để phản ứng nhanh, không tốn sức kiểm soát; từ xử lý có kiểm soát sang xử lý tự động, tiết kiệm năng lượng nhận thức.'],
 ['重组 (restructuring) 指¦把{已经习得|刚刚输入|尚未掌握}的{语言信息|语言规则|语言能力}¦加以{组织|简化|记忆}和{重新构建|重新输入|反复操练}，¦并用于{输出|输入|摄入}。','Tái cấu trúc: tổ chức và xây lại thông tin ngôn ngữ đã thụ đắc rồi dùng để xuất ra.'],
+['代表学者：¦{史夫林和施耐德|杜雷和伯特|安德森和梅塞} (Shiffrin & Schneider) ¦把学习过程比喻成{搭建阶梯|数据处理|文化同化}；¦{卡米洛夫-史密斯|克拉申|比克顿} (Karmiloff-Smith) ¦提出处理认知问题要经过{三个|两个|四个}阶段，¦重组在{第二|第一|第三}阶段开始。','Học giả tiêu biểu: Shiffrin và Schneider ví quá trình học như dựng bậc thang (tự động hóa); Karmiloff-Smith nêu ba giai đoạn, tái cấu trúc bắt đầu ở giai đoạn hai.'],
 ['二者使知识¦从{短时记忆|长时记忆|感觉记忆} (short-term memory) ¦进入{长时记忆|短时记忆|工作记忆} (long-term memory)，¦{持续|最初|偶然}的重组¦则使第二语言 (second language) 知识¦不断{内化|外化|泛化}。','Cả hai đưa kiến thức từ trí nhớ ngắn hạn vào dài hạn; tái cấu trúc liên tục làm kiến thức được nội hóa.'],
-['代表学者：¦{史夫林和施耐德|杜雷和伯特|安德森和梅塞} (Shiffrin & Schneider) ¦把学习过程比喻成{搭建阶梯|数据处理|文化同化}；¦{卡米洛夫-史密斯|克拉申|比克顿} (Karmiloff-Smith) ¦提出处理认知问题要经过{三个|两个|四个}阶段，¦重组在{第二|第一|第三}阶段开始。','Học giả tiêu biểu: Shiffrin và Schneider ví quá trình học như dựng bậc thang (tự động hóa); Karmiloff-Smith nêu ba giai đoạn, tái cấu trúc bắt đầu ở giai đoạn hai.']],
+['自动化多发生在认知的{早期|后期|全过程}，¦跟语言的{熟练程度|学习动机|年龄大小}成{正比|反比}；¦重组多发生在认知的{后期|早期|初始阶段}，¦跟学习者的{学习策略|个人性格|社会地位}关系密切。','Tự động hóa thường ở giai đoạn đầu của nhận thức, tỉ lệ thuận với độ thành thạo; tái cấu trúc thường ở giai đoạn sau, gắn với chiến lược học.'],
+['例如，¦刚学汉语数字时，¦读“3003”要{注意|忽略|回避}“{零|三|千}”的读法，¦这是{控制加工|自动加工|深层加工}；¦后来{不假思索|仔细思考|反复练习}就能说出来，¦这就是{自动化|重组|规则化}。','Ví dụ: mới học số tiếng Trung, đọc 3003 phải để ý chữ 零, đó là xử lý có kiểm soát; sau này không cần nghĩ vẫn đọc được, đó là tự động hóa.'],
+['又如，¦学习者把学过的“吃了饭”“买了书”¦{归纳成|翻译成|背诵成}“{动词+了|名词+了|句子+了}”的规则，¦再用到{新句子|旧句子|课文}里，¦这就是{重组|自动化|迁移}。','Ví dụ khác: từ 吃了饭, 买了书 đã học, người học rút ra quy tắc “động từ + 了” rồi dùng vào câu mới, đó là tái cấu trúc.']],
 r:[['史夫林和施耐德 (Shiffrin & Schneider)','自动化','朱 tr. 292, 周 tr. 100'],['卡米洛夫-史密斯 (Karmiloff-Smith)','重组','朱 tr. 292']]},
-{t:'情感过滤假设',v:'Giả thuyết màng lọc cảm xúc',src:'朱志平, tr. 308–309',s:[
+{t:'情感过滤假设',v:'Giả thuyết màng lọc cảm xúc',src:'朱志平, tr. 308–309',k:[0,5,1,2,3,4,6],g:[1,1,4,1],nw:[6],ns:'Câu mới: ví dụ ở 周 tr. 100',s:[
 ['情感过滤是¦与第二语言习得{成功|失败|速度}相关联的¦{态度变量|个体变量|条件变量} (attitudinal variables)，¦这类{情感变量|认知变量|环境变量}¦直接与{下意识|有意识|无条件}的习得 (subconscious acquisition) 相关。','Màng lọc cảm xúc là biến thái độ gắn với thành công của thụ đắc, liên quan trực tiếp đến thụ đắc trong tiềm thức.'],
+['代表学者：¦{杜雷和伯特|史夫林和施耐德|安德森和梅塞} (Dulay & Burt) ¦最早提出“情感过滤”；¦{克拉申|比克顿|舒曼} (Krashen) ¦提出“{情感过滤假设|自然顺序假设|输入假设}”。','Học giả tiêu biểu: Dulay và Burt nêu “màng lọc cảm xúc” sớm nhất; Krashen đưa ra giả thuyết màng lọc cảm xúc.'],
 ['{动机强|学能高|年龄小}、{自我感觉良好|性格外向|语言基础好}的学习者，¦既{主动寻求|被动接受|努力理解}更多输入，¦过滤也{较低|较高|较强}，¦因此习得更好。','Người có động cơ mạnh, tự tin thì chủ động tìm đầu vào, màng lọc thấp nên thụ đắc tốt hơn.'],
 ['焦虑越{高|低}，¦{习得装置|监控装置|普遍语法} (acquisition device) ¦越{抵制|接受|依赖}输入；¦焦虑{降低|上升}，¦习得装置才向输入{开放|关闭|转移}。','Lo lắng càng cao, bộ máy thụ đắc càng chống lại đầu vào; giảm lo lắng thì nó mới mở ra.'],
 ['因此¦课堂应营造¦{日常交际|严格操练|自由竞争}的气氛。','Vì vậy lớp học nên tạo không khí giao tiếp thường ngày.'],
 ['情感过滤¦最早由{杜雷和伯特|史夫林和施耐德|安德森和梅塞} (Dulay & Burt) 提出，¦它有{四个|三个|五个}作用：¦决定学习者选择的{语言模式|语言策略|语言材料}，¦决定{先注意|先学习|先输出}什么，¦决定习得{何时结束|何时开始|如何进行}，¦决定{习得速度|习得顺序|习得水平}。','Màng lọc cảm xúc do Dulay và Burt nêu ra đầu tiên, có bốn tác dụng: chọn mẫu ngôn ngữ, chú ý gì trước, khi nào kết thúc, tốc độ thụ đắc.'],
-['代表学者：¦{杜雷和伯特|史夫林和施耐德|安德森和梅塞} (Dulay & Burt) ¦最早提出“情感过滤”；¦{克拉申|比克顿|舒曼} (Krashen) ¦提出“{情感过滤假设|自然顺序假设|输入假设}”。','Học giả tiêu biểu: Dulay và Burt nêu “màng lọc cảm xúc” sớm nhất; Krashen đưa ra giả thuyết màng lọc cảm xúc.']],
+['例如，¦钱旭菁1999年的调查发现，¦留学生的焦虑感{越强|越弱}，¦汉语{口语|阅读|听力}成绩{越差|越好}；¦焦虑感{越弱|越强}，¦成绩{越好|越差}。','Ví dụ: khảo sát năm 1999 của Tiền Húc Tinh cho thấy lưu học sinh càng lo lắng thì điểm nói tiếng Trung càng kém, và ngược lại.']],
 r:[['杜雷和伯特 (Dulay & Burt)','最早提出情感过滤','朱 tr. 309'],['克拉申 (Krashen)','五个假设之一，情感过滤假设','朱 tr. 308']]},
-{t:'输入与摄入',v:'Đầu vào và hấp thụ',src:'朱志平, tr. 257–258',s:[
+{t:'输入与摄入',v:'Đầu vào và hấp thụ',src:'朱志平, tr. 257–258',k:[0,1,2,5,3,4,6],g:[3,1,2,1],nw:[6],ns:'Câu mới: ví dụ viết lại từ 朱 tr. 257',s:[
 ['输入 (input) 指¦学习者{接触到|掌握了|表达出}的语言材料，¦以及向学习者{提供|解释|选择}这些材料的{过程|方法|条件}。','Input: ngữ liệu người học tiếp xúc, và quá trình cung cấp ngữ liệu đó.'],
 ['输出 (output) 指¦学习者用{目的语|母语|中介语}表达的¦{内容|形式|结构}和{过程|结果|条件}。','Output: nội dung và quá trình người học biểu đạt bằng ngôn ngữ đích.'],
 ['摄入 (intake) 指¦学习者{摄取|接触|使用}目的语¦并将其{内化|外化|简化}的过程，¦它与{课堂教学|自然环境|语言测试}关系密切。','Intake: quá trình hấp thụ ngôn ngữ đích và nội hóa nó, gắn chặt với dạy học trên lớp.'],
+['代表学者：¦{科德|赛林克|耐姆塞} (Corder) ¦1967年指出，¦控制摄入的是{学习者|教师|教材}；¦{克拉申|舒曼|卡米洛夫-史密斯} (Krashen) ¦1982年强调，¦二语习得依赖于{可理解的输入|大量的输出|反复的操练}。','Học giả tiêu biểu: Corder (1967) chỉ ra người điều khiển phần hấp thụ là chính người học; Krashen (1982) nhấn mạnh thụ đắc dựa vào đầu vào hiểu được.'],
 ['输入{不等于|等于|决定}摄入：¦教师输入多少，¦学习者{不一定|一定|必须}掌握多少，¦关键在于{摄入|输入|输出}的{质与量|速度|顺序}。','Đầu vào không bằng hấp thụ: thầy đưa vào bao nhiêu chưa chắc trò nắm bấy nhiêu, mấu chốt là chất và lượng của hấp thụ.'],
 ['所以¦{教过|学过|听过}¦不等于{学会|教会|理解}。','Cho nên dạy rồi không có nghĩa là học được rồi.'],
-['代表学者：¦{科德|赛林克|耐姆塞} (Corder) ¦1967年指出，¦控制摄入的是{学习者|教师|教材}；¦{克拉申|舒曼|卡米洛夫-史密斯} (Krashen) ¦1982年强调，¦二语习得依赖于{可理解的输入|大量的输出|反复的操练}。','Học giả tiêu biểu: Corder (1967) chỉ ra người điều khiển phần hấp thụ là chính người học; Krashen (1982) nhấn mạnh thụ đắc dựa vào đầu vào hiểu được.']],
+['例如，¦教师{昨天刚讲过|从来没讲过|明天才要讲}一个语言点，¦学生今天却{忘了|会用了|教别人}，¦说明学生只得到了{输入|摄入|输出}，¦还没有真正{摄入|输入|输出}。','Ví dụ: hôm qua thầy vừa giảng một điểm ngữ pháp, hôm nay trò đã quên, tức là mới có đầu vào chứ chưa hấp thụ.']],
 r:[['科德 (S. Pit Corder), 1967','区分“输入”和“摄入”，控制摄入的是学习者','Ngoài sách: IRAL 5, tr. 165'],['克拉申 (Krashen), 1982','输入假设，可理解的输入，“i+1”','周 tr. 89, 朱 tr. 307']]},
-{t:'皮钦语与克里奥尔语',v:'Pidgin và Creole',src:'朱志平, tr. 296–297, 301–302',k:[0,8,5,6,2,3,4,9],s:[
+{t:'皮钦语与克里奥尔语',v:'Pidgin và Creole',src:'朱志平, tr. 296–297, 301–302',k:[0,8,5,6,10,9,2,3,4,11],g:[5,1,3,1],nw:[10,11],ns:'Câu mới: 克里奥尔化 và ví dụ ở 朱 tr. 301',s:[
 ['“Pidgin”一般译为“{皮钦语|克里奥尔语|洋泾浜语}”，¦在英语中原指¦不同语言的{民族杂居区域|经济发达地区|移民聚居国家}人们¦在{交际|贸易|学习}中形成的¦语言{混杂|分化|统一}、{混合化|本土化|标准化}现象。','Pidgin: hiện tượng lai tạp, pha trộn ngôn ngữ hình thành khi giao tiếp ở vùng nhiều dân tộc sống xen kẽ.'],
 ['这种现象¦最早在{中美洲|东南亚|西非}被注意到，¦又称为“{Creole|Pidgin}”，¦译为“{克里奥尔语|皮钦语|洋泾浜语}”。','Hiện tượng này được chú ý sớm nhất ở Trung Mỹ, còn gọi là Creole.'],
 ['在中国¦则由于最早在{上海|广州|香港}出现¦称之为“{洋泾浜语|皮钦语|克里奥尔语}”。','Ở Trung Quốc, vì xuất hiện sớm nhất ở Thượng Hải nên gọi là 洋泾浜语.'],
 ['“Pidginization（皮钦化）”¦或者“Creolization（克里奥尔化）”¦指{语言状态|语言能力|语言政策}¦向“皮钦语”或者“克里奥尔语”{发展|转移|退化}。','Pidginization / Creolization: trạng thái ngôn ngữ phát triển theo hướng pidgin hoặc creole.'],
+['“克里奥尔化”¦是在{混合语|单一语言|双语教育}的社会里，¦{儿童|成人|移民}把混合语¦作为{第一语言|第二语言|外语}习得。','Creole hóa: trong xã hội dùng tiếng pha trộn, trẻ em thụ đắc tiếng pha trộn đó làm ngôn ngữ thứ nhất.'],
+['代表学者：¦{比克顿|克拉申|卡米洛夫-史密斯} (Bickerton) ¦最早对比第二语言学习跟{皮钦化|自动化|情感过滤}；¦{舒曼|杜雷|施耐德} (Schumann) ¦主张区分“{皮钦|洋泾浜语|克里奥尔语}”和“{皮钦化|克里奥尔化|本土化}”。','Học giả tiêu biểu: Bickerton so sánh việc học L2 với pidgin hóa sớm nhất; Schumann chủ trương phân biệt pidgin và pidgin hóa.'],
 ['比克顿指出¦“皮钦化”是¦{第二语言|第一语言}{输入不足|输出不足|输入过多}造成的，¦而“克里奥尔化”则是¦{第一语言|第二语言}输入不足的结果。','Bickerton: pidgin hóa do thiếu đầu vào ngôn ngữ thứ hai; creole hóa do thiếu đầu vào ngôn ngữ thứ nhất.'],
 ['二者的不同点有：¦（1）前者由{个人|一批人}习得，¦后者由{一批人|个人}习得；¦（2）前者{目的明确|无明确目的}，¦后者{无明确目的|目的明确}；¦（3）前者以{成人|儿童}为主，¦后者以{儿童|成人}为主；','Khác nhau 1–3: cá nhân / một nhóm người; mục đích rõ / không rõ; người lớn / trẻ em.'],
 ['（4）前者产生{第二语言|第一语言}，¦后者产生{第一语言|第二语言}；¦（5）前一种情况的学习者¦已经有{一个语言背景|两个语言背景|目的语背景}，¦后一种情况的学习者¦往往{尚无任何|已经具有|逐渐失去}语言背景。','Khác nhau 4–5: tạo ra L2 / L1; đã có nền ngôn ngữ / thường chưa có nền ngôn ngữ nào.'],
-['代表学者：¦{比克顿|克拉申|卡米洛夫-史密斯} (Bickerton) ¦最早对比第二语言学习跟{皮钦化|自动化|情感过滤}；¦{舒曼|杜雷|施耐德} (Schumann) ¦主张区分“{皮钦|洋泾浜语|克里奥尔语}”和“{皮钦化|克里奥尔化|本土化}”。','Học giả tiêu biểu: Bickerton so sánh việc học L2 với pidgin hóa sớm nhất; Schumann chủ trương phân biệt pidgin và pidgin hóa.']],
+['例如，¦比克顿研究了{24名|48名|44名}¦说英语皮钦语的{夏威夷|海地|上海}本地人，¦发现他们说英语时¦依赖{词序|语法规则|语调}而不是{语法规则|词序|词汇}。','Ví dụ: Bickerton nghiên cứu 24 người bản địa Hawaii nói pidgin tiếng Anh, thấy họ dựa vào trật tự từ chứ không dựa vào quy tắc ngữ pháp.']],
 r:[['比克顿 (Bickerton, sách in là D. Bickton)','最早对比第二语言学习跟皮钦化；对比皮钦化和克里奥尔化','朱 tr. 301–302'],['舒曼 (J. Schumann)','区分“皮钦”和“皮钦化”；社会距离与心理距离','朱 tr. 297, 301']]}];
 /* Thuật ngữ: [Anh, Trung, Việt, mẹo nhớ, nguồn, mức 0 cao / 1 vừa / 2 thấp] */
 const E=[
@@ -320,8 +328,8 @@ const PLAN=[
 {d:[11,26],s:5,p:5,e:4,g:'who',n:'Chia hai lượt, chiều và tối. Tránh 12:30 và 21:15, giờ ôn 中国概况.'},
 {d:[11,27],s:8,p:9,e:4,g:'seq',n:'Ngày nặng nhất, làm từng nhiệm vụ nhỏ rồi nghỉ. Lịch chung đã để cả buổi sáng cho môn này.'},
 {d:[11,28],s:5,p:5,e:3,g:'tf',n:'Hôm nay có lớp, tranh thủ học trên xe.'},
-{d:[11,29],s:5,p:3,e:3,g:'kw',n:'Hết phần mới. Từ mai chỉ còn ôn.'},
-{d:[11,30],g:'quick',w:[3],n:'Chỉ ôn, khoảng 25 phút.'},
+{d:[11,29],s:9,p:3,e:3,g:'kw',n:'Hôm nay có thêm 4 câu ví dụ ngắn cho bốn 名词解释. Mai chỉ còn 3 câu bổ sung.'},
+{d:[11,30],s:3,g:'quick',w:[3],n:'3 câu bổ sung ngắn, còn lại chỉ ôn.'},
 {d:[11,31],g:'num',w:[0],n:'Chỉ ôn, khoảng 25 phút.'},
 {d:[12,1],g:'con',w:[1],n:'Chỉ ôn, khoảng 25 phút.'},
 {d:[12,2],g:'tf',w:[2],n:'Chỉ ôn, khoảng 25 phút.'},
@@ -340,6 +348,9 @@ const parse=(d,i)=>noEn(D[d].s[i][0]).split('¦').map(c=>c.split(/(\{[^}]*\})/).
 const flat=c=>c.map(p=>p.a||p).join(''),full=(d,i)=>parse(d,i).map(flat).join('');
 const toks=s=>s.match(/[A-Za-z0-9]+|[\u3400-\u9fff]|[^\sA-Za-z0-9\u3400-\u9fff]/g)||[],real=t=>/[A-Za-z0-9\u3400-\u9fff]/.test(t),low=t=>t.toLowerCase();
 const id=(d,i)=>d==='en'?'en-'+E[i][0]:d+'-'+(D[d].k?.[i]??i),S=k=>st.s[k]||{lv:0,due:0,t:0},all=D.flatMap((x,d)=>x.s.map((_,i)=>[d,i]));
+/* ORD: thứ tự học theo lịch, câu cũ giữ nguyên ngày cũ, câu bổ sung xếp cuối */
+const ORD=[[0,[0,1,2,3,4]],[1,[0,1,2,3,4,5]],[2,[0,1,2,3,4,5]],[3,[0,8,5,6,2,3,4,9]],[0,[6]],[1,[6]],[2,[6]],[3,[11]],[0,[5,7]],[3,[10]]].flatMap(([d,l])=>l.map(q=>[d,D[d].k.indexOf(q)]));
+const PT=[['含义','nghĩa là gì'],['提出者','ai nêu ra'],['特点','có đặc điểm gì'],['举例','ví dụ']],ptOf=(d,i)=>{let n=0;return PT[D[d].g.findIndex(c=>(n+=c)>i)]};
 
 /* ---- lưu ---- */
 const merge=(a,b)=>{const o={s:{...a.s},m:{...a.m},o:(b.o?.t||0)>(a.o?.t||0)?b.o:a.o,r:Math.max(a.r||0,b.r||0)};for(const f of['s','m'])for(const k in b[f]||{})if(!o[f][k]||b[f][k].t>o[f][k].t)o[f][k]=b[f][k];for(const f of['s','m'])for(const k in o[f])if(o[f][k].t<o.r)delete o[f][k];return o};
@@ -360,8 +371,8 @@ const MODES=[['fade','Xóa dần','Chữ biến mất từng đợt, bạn đọ
 function home(){document.body.classList.remove('on-ex');sess=null;job=null;
  today();
  $('tabs').replaceChildren(...D.map((x,d)=>{const b=el('button','zh',x.t);b.append(el('small','',x.v+', '+x.s.filter((_,i)=>S(id(d,i)).lv>=6).length+'/'+x.s.length+' câu'));b.setAttribute('aria-pressed',d===cur);b.onclick=()=>{cur=d;home()};return b}));
- $('paper').replaceChildren(...D[cur].s.map((_,i)=>{const b=el('button','l'+S(id(cur,i)).lv);b.setAttribute('aria-label','Học câu '+(i+1));toks(full(cur,i)).forEach(t=>b.append(el('span','c'+(t.length>1?' w':''),t)));b.onclick=()=>begin([[cur,i]],null,true);return b}));
- $('src').textContent='Theo file Word của bạn, đã sửa những chỗ lệch với sách. Nguồn: '+D[cur].src+'.';
+ $('paper').replaceChildren(...D[cur].s.flatMap((_,i)=>{const pt=ptOf(cur,i),lab=!i||ptOf(cur,i-1)!==pt?el('div','pt'):null;if(lab)lab.append(el('b','zh',pt[0]),el('span','',pt[1]));const b=el('button','l'+S(id(cur,i)).lv);b.setAttribute('aria-label','Học câu '+(i+1));toks(full(cur,i)).forEach(t=>b.append(el('span','c'+(t.length>1?' w':''),t)));if(D[cur].nw.includes(D[cur].k[i])){const w=el('span','c w new','mới');b.prepend(w)}b.onclick=()=>begin([[cur,i]],null,true);return lab?[lab,b]:[b]}));
+ $('src').textContent='Theo file Word của bạn, đã sửa những chỗ lệch với sách. Nguồn: '+D[cur].src+'. '+D[cur].ns+'.';
  $('sch').replaceChildren(el('h3','zh','代表学者'),...D[cur].r.map(([n,w,g])=>{const p=el('p','sr');p.append(el('b','zh',n),el('span','zh',w),el('small','dim',g));return p}));
  $('modes').replaceChildren(...MODES.map(([m,t,s])=>{const b=el('button');b.append(el('b','',t),el('span','',s));b.onclick=()=>m==='sch'?pairs(SCH,'代表学者'):m==='sort'?sortGame(cur):begin(m==='whole'?[[cur,-1]]:D[cur].s.map((_,i)=>[cur,i]),m);return b}));
  const ks=errKeys(),fe=errF();$('errs').replaceChildren();
@@ -386,7 +397,7 @@ function next(){scrollTo(0,0);const s=sess;if(!s.q.length)return finish();
  if(d==='tk'){T.append(el('h2','zh',F[i][1]));return gap(T,i)}
  if(d==='en'){T.append(el('h2','','Thuật ngữ, '+LV[E[i][5]].toLowerCase()));return term(T,i)}
  let m=s.mode||LAD[S(id(d,i)).lv];if(!s.mode&&i%2)m=ALT[m]||m;
- T.append(el('h2','zh',D[d].t+(i<0?'':'，第'+(i+1)+'句')));
+ T.append(el('h2','zh',D[d].t+(i<0?'':'，第'+(i+1)+'句，'+ptOf(d,i)[0])));if(i<0)T.append(el('p','cue','Viết theo khung: 含义, 提出者, 特点, 举例.'));
  ({fade,order,chain,spot,pick,keys,first:write,dict:write,blank:write,whole:write,err})[m](T,d,i,m,c)}
 /* kết quả một bài */
 function settle(pass,d,i){const s=sess,it=s.q.shift();s.done++;pass?s.ok++:s.bad++;
@@ -572,7 +583,7 @@ const GAME={quick:['Điền nhanh 12 chỗ trống',()=>begin(someF(12).map(x=>o
 const FM=[['kw','Từ khóa và nghĩa','10 từ, kèm âm Hán Việt'],['quick','Điền nhanh','12 chỗ lẻ từ nhiều đoạn, gõ'],['tf','Đúng hay sai','12 câu, có câu bị tráo một từ'],['spot','Tìm chữ sai','Đoạn văn bị tráo vài từ'],['seq','Xếp thứ tự','Năm chuỗi trình tự hay hỏi'],['who','Ai làm gì','Ghép học giả, trường với đóng góp'],['num','Con số, năm tháng','Ghép số với ý nghĩa'],['con','Khái niệm','Ghép thuật ngữ với đặc điểm']];
 
 /* 15. nhiệm vụ hằng ngày */
-let at={s:0,p:0,e:0};const HI=EN.filter(i=>E[i][5]===0),PL=PLAN.map(p=>{const o={...p,t:new Date(2026,...p.d).getTime(),S:all.slice(at.s,at.s+(p.s||0)),P:FA.slice(at.p,at.p+(p.p||0)),T:HI.slice(at.e,at.e+(p.e||0))};at.s+=p.s||0;at.p+=p.p||0;at.e+=p.e||0;return o});
+let at={s:0,p:0,e:0};const HI=EN.filter(i=>E[i][5]===0),PL=PLAN.map(p=>{const o={...p,t:new Date(2026,...p.d).getTime(),S:ORD.slice(at.s,at.s+(p.s||0)),P:FA.slice(at.p,at.p+(p.p||0)),T:HI.slice(at.e,at.e+(p.e||0))};at.s+=p.s||0;at.p+=p.p||0;at.e+=p.e||0;return o});
 const now=()=>{const t=day0();let k=0;PL.forEach((p,z)=>{if(p.t<=t)k=z});return k};
 const sOK=([d,i],n=5)=>S(id(d,i)).lv>=n,pOK=i=>S(fk(i)).lv>=3,eOK=i=>S(id('en',i)).lv>=5,jk=(z,k)=>'job-'+PLAN[z].d.join('-')+'-'+k,isDone=(z,k)=>!!S(jk(z,k)).lv,setDone=(z,k)=>{if(!isDone(z,k)){st.s[jk(z,k)]={lv:1,due:0,t:Date.now()};save()}};
 /* phần cũ đến hạn, yếu nhất trước; từ 30/12 giới hạn để mỗi ngày chỉ khoảng 25 phút */
@@ -602,7 +613,7 @@ let view=null;const startJob=j=>{job=j;j.run()},todo=()=>jobs(now()).find(j=>!j.
 function today(){const z=now(),v=view??z,left=Math.ceil((EXAM-day0())/DAY),ns=all.filter(x=>sOK(x,6)).length,np=FA.filter(pOK).length;
  const bq=busQ().length;$('bus').textContent='Học trên xe, chỉ chạm';$('busn').textContent=bq?`Không cần gõ. ${bq} mục mới của hôm nay`:'Không cần gõ. Ôn những phần đã học';$('bus').onclick=bus;
  jobs(z).forEach(j=>j.ok&&j.k!=='cc'&&setDone(z,j.k));
- $('status').textContent=(left>0?`Còn ${left} ngày đến ngày thi 05/01. `:left?'':'Hôm nay thi, chúc bạn làm bài tốt. ')+(z<5?`Học hết phần mới trước ngày 30/12, còn ${5-z} ngày. `:'Từ 30/12 chỉ ôn. ')+`Đã thuộc ${ns}/${all.length} câu 名词解释 và ${np}/${FA.length} đoạn 填空题.`;
+ $('status').textContent=(left>0?`Còn ${left} ngày đến ngày thi 05/01. `:left?'':'Hôm nay thi, chúc bạn làm bài tốt. ')+(z<5?`Phần chính học xong trước 30/12, còn ${5-z} ngày. `:z===5?'Hôm nay còn 3 câu bổ sung, sau đó chỉ ôn. ':'Giờ chỉ còn ôn. ')+`Đã thuộc ${ns}/${all.length} câu 名词解释 và ${np}/${FA.length} đoạn 填空题.`;
  const nx=todo();$('start').disabled=!nx;$('start').textContent=nx?'Làm nhiệm vụ tiếp theo':'Xong nhiệm vụ hôm nay';$('start').onclick=()=>startJob(todo());
  $('days').replaceChildren(...PL.map((p,k)=>{const J=jobs(k),n=J.filter(j=>j.ok).length,b=el('button',n===J.length?'f':n?'h':'',dm(p.t));b.prepend(el('small','',k===z?'Hôm nay':DOW[new Date(p.t).getDay()]));b.append(el('small','',p.r?'thi':k<5?'học':'ôn'));b.setAttribute('aria-pressed',k===v);b.setAttribute('aria-label',`${dm(p.t)}, xong ${n}/${J.length} nhiệm vụ`);b.onclick=()=>{view=k===z?null:k;today()};return b}));
  const J=jobs(v),m=J.filter(j=>!j.ok).reduce((a,j)=>a+j.min,0);$('jh').textContent=v===z?`Nhiệm vụ hôm nay, ${dm(PL[v].t)}`:`Nhiệm vụ ngày ${dm(PL[v].t)}`;$('jn').textContent=PL[v].n+(m&&v>=z?` Còn khoảng ${m>=90?Math.floor(m/60)+' giờ '+(Math.round(m%60/5)*5||'')+(Math.round(m%60/5)?' phút':''):Math.ceil(m/5)*5+' phút'}${v>z&&v?', chưa tính ôn phần cũ':''}.`:'');

@@ -1,0 +1,743 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ôn thi 第二语习得理论</title>
+<meta name="claude:search" content="Trang ôn cấp tốc 4 ngày môn 第二语言习得 (Second Language Acquisition): lịch từng buổi, 9 mục kiến thức song ngữ Trung–Việt, nguyên văn slide có tô màu, gần 490 câu đúng/sai và chọn đáp án, đề hỗn hợp chấm thang 100, 10 bộ nối cột, danh sách chỗ dễ nhầm. Người học làm câu hỏi, làm lại câu sai và đánh dấu buổi đã xong. Nền trắng, dải tím mận, điểm vàng.">
+<meta name="theme-color" content="#64163f"><meta name="robots" content="noindex"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d0a17);--ink:light-dark(#2a0f20,#fbeaf2);--plum:light-dark(#64163f,#4c1030);--soft:light-dark(#fbe8ef,#3a1529);--mute:light-dark(#6f4a5e,#d3aabf);--mark:light-dark(#ffe27a,#7a5600);--acc:light-dark(#9c1c5b,#ff9cc6);--ok:light-dark(#0b6655,#7fe0c4);--no:light-dark(#b3261e,#ff9a8c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;overflow-x:clip}
+html{scroll-padding-top:64px}
+header,main,nav{padding-inline:max(5vw,16px)}header>*,main>*,nav>*{max-width:1060px;margin-inline:auto}
+header{background:var(--plum);color:#fff;padding-block:30px 26px}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.1;margin:0 0 8px}header p{margin:0 auto 20px}header p span{display:block;max-width:66ch}
+h2{font-size:25px;line-height:1.25;margin:0 0 8px}h3{font-size:18px;margin:26px 0 6px}
+.tl{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));border-top:3px solid #ffce3a}
+.tl a{color:#fff;text-decoration:none;padding:10px 8px 8px 0;font-size:14px;line-height:1.35;position:relative}
+.tl a::before{content:"";position:absolute;top:-9px;left:0;width:15px;height:15px;border-radius:50%;background:#ffce3a}
+.tl b{display:block;font-size:20px}.tl small{display:block;font-size:13px;opacity:.85}
+nav{position:sticky;top:0;background:var(--bg);z-index:2;border-bottom:1px solid var(--soft)}nav div{display:flex;overflow-x:auto}
+nav a{flex:none;padding:12px;color:var(--ink);text-decoration:none;font-weight:600;border-bottom:3px solid transparent}nav a.on{border-color:#e0a800;color:var(--acc)}
+main{padding-block:28px 60px}
+button{font-family:inherit;font-size:16px;font-weight:600;line-height:1.35;min-height:44px;padding:10px 16px;border:0;border-radius:8px;background:var(--plum);color:#fff;cursor:pointer}
+button.q{background:var(--soft);color:var(--ink)}button:disabled{cursor:default}:focus-visible{outline:3px solid #e0a800;outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.note{color:var(--mute);font-size:14px;max-width:72ch}
+.s{display:grid;grid-template-columns:96px 24px 112px 1fr auto;gap:4px 12px;padding:11px 0;align-items:start}.s.d{border-top:1px solid var(--mute)}
+.s input{width:22px;height:22px;margin:2px 0;accent-color:#9c1c5b}.s small{display:block;color:var(--mute);font-size:14px}.s.ok label,.s.ok time{opacity:.6}.s button{padding:6px 12px}
+article{border-top:3px solid var(--plum);padding:18px 0 14px;margin-top:22px}
+dl{display:grid;grid-template-columns:96px 1fr;gap:6px 14px;background:var(--soft);padding:14px;margin:12px 0;border-radius:8px}dt{color:var(--mute)}dd{margin:0;font-weight:600}
+.p{padding:8px 0;border-bottom:1px solid var(--soft)}.p>span{display:block;font-size:17px}.p i{font-style:normal;color:var(--mute);font-size:15px}u{text-decoration:none;background:var(--mark);padding:1px 2px;border-radius:3px}
+.novi .p i{display:none}.blank u.k:not(.see),.blank article u:not(.see){color:transparent;background:var(--soft);box-shadow:inset 0 -2px var(--acc);cursor:pointer}
+.lead{font-size:17px;max-width:72ch}u.k{background:var(--plum);color:#fff;font-weight:700;padding:1px 5px}.p>small{display:inline}.p>i{display:block}
+.trap{margin:12px 0 0;font-weight:600}.trap b{color:var(--no)}
+.opt{display:block;width:100%;text-align:left;background:var(--soft);color:var(--ink);margin:8px 0;font-weight:400;font-size:17px}
+.good{box-shadow:inset 0 0 0 3px var(--ok)!important}.bad{box-shadow:inset 0 0 0 3px var(--no)!important}.sel{box-shadow:inset 0 0 0 3px #e0a800}
+.qq{font-size:20px;font-weight:600;line-height:1.5;margin:10px 0}.fb b{color:var(--ok)}.fb b.no{color:var(--no)}
+.mt{display:grid;grid-template-columns:2fr 3fr;gap:0 14px}.mt .opt{margin:4px 0;font-size:16px}.mt .opt.good{opacity:.75}
+.it{padding:6px 0 10px;border-bottom:1px solid var(--soft)}.it .qq{font-size:18px;margin:6px 0}.it .row{margin:4px 0}.it .row .opt{width:auto;min-width:92px;margin:0;text-align:center}.pr{display:grid;grid-template-columns:minmax(0,220px) 76px 30px;gap:10px;align-items:center;padding:3px 0}select{font:inherit;min-height:44px;padding:6px;border:1px solid var(--mute);border-radius:8px;background:var(--bg);color:var(--ink)}main a{color:var(--acc)}
+@media(max-width:760px){.tl{grid-template-columns:repeat(3,minmax(0,1fr));border:0;gap:12px 8px}.tl a{border-top:3px solid #ffce3a}.s{grid-template-columns:24px 1fr}.s>b{grid-column:1/-1}.s>b:empty{display:none}.s label,.s button{grid-column:2;justify-self:start}dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:8px}}
+.g{padding:4px 0 14px}.gh{border-top:3px solid var(--plum);padding-top:14px;font-size:22px}h4{font-size:18px;margin:12px 0 4px}.g p{max-width:76ch}.ds{grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:none;padding:0;gap:0}.ds>*{padding:7px 10px 7px 0;border-bottom:1px solid var(--soft);margin:0}.ds dt{color:var(--ink)}.g .trap{font-weight:400}@media(max-width:760px){.ds{grid-template-columns:1fr}.ds dt{border:0;padding-bottom:0}}
+#tx{width:100%;font:inherit;font-size:14px}
+</style></head><body>
+<header><h1>Ôn thi 第二语习得理论</h1>
+<p><span>Thi sáng thứ Hai 04/01/2027, 9:00–11:00. Trang này gom đúng 9 mục cô nêu cho phần đề đóng, lấy từ slide của môn. Mục tiêu 95/100.</span></p>
+<div class="tl" id="tl"></div></header>
+<nav aria-label="Các phần"><div><a href="#lich">Lịch 4 ngày</a><a href="#nguyen-van">Đọc slide</a><a href="#kien-thuc">Kiến thức</a><a href="#tinh-huong">Tình huống</a><a href="#luyen">Câu hỏi</a><a href="#noi">Nối cột</a><a href="#nham">Dễ nhầm</a></div></nav>
+<main><section id="v"></section><p class="note">Tiến độ lưu trong trình duyệt của máy này, không tự đồng bộ. Muốn học tiếp trên máy khác, bấm nút dưới rồi mở link ở máy đó.</p><div class="row"><button class="q" id="tt">Chép link kèm tiến độ</button></div><p class="note" id="tm" role="status"></p><textarea id="tx" hidden readonly rows="4" aria-label="Link kèm tiến độ"></textarea></main>
+<script>
+{
+const T=[
+{n:'对比分析',v:'Phân tích đối chiếu',y:'1957',s:'Bộ 3, trang 5–16',c:[['代表人物','Lado（拉多）'],['重要著作','《跨文化的语言学》（1957）'],['理论基础','行为主义心理学 + 结构主义语言学'],['核心观点','差异 = 困难 = 错误；母语负迁移是偏误主因']],
+p:[['对比分析的目的是<u>预测难点、预防偏误</u>，提高教学效率。','So sánh tiếng mẹ đẻ với ngôn ngữ đích để đoán trước chỗ khó.'],
+['行为主义：语言是<u>习惯</u>，旧习惯（母语）会促进或干扰新习惯。结构主义：对语言形式作<u>静态描写</u>。','Hai nền lí thuyết: tâm lí học cho cách học, ngôn ngữ học cho cách mô tả.'],
+['<u>正迁移</u>：母语促进习得。<u>负迁移</u>：母语干扰习得。','Chuyển di tích cực giúp học nhanh, chuyển di tiêu cực gây lỗi.'],
+['<u>强势说</u>：差异可以直接<u>预测</u>错误。<u>弱势说</u>：<u>事后解释</u>，融入偏误分析。','Bản mạnh đoán trước lỗi; bản yếu chỉ giải thích lỗi sau khi đã xảy ra.'],
+['四步流程：<u>描写 → 选择 → 比较 → 预测</u>。','Mô tả hai ngôn ngữ, chọn mục khó, so sánh, dự đoán lỗi.'],
+['局限：忽视学习者能动性；对不可比的范畴强行对比；把差异等同于难点。','Ba hạn chế. Nhiều lỗi thật ra đến từ quy tắc của ngôn ngữ đích hoặc từ lớp học.']],
+b:'Khác biệt không nhất thiết gây lỗi. “差异=困难=错误” là quan điểm của Lado, không phải kết luận đã được chứng minh.'},
+{n:'偏误分析',v:'Phân tích lỗi',y:'1967',s:'Bộ 3, trang 18–32',c:[['代表人物','Corder（科德）'],['重要著作','《学习者语言偏误的意义》（1967）'],['理论基础','认知主义心理学 + 转换生成语言学（Chomsky）'],['核心观点','偏误是学习过程中的必然现象，是了解“内在大纲”的窗口']],
+p:[['<u>失误</u>（mistake）：偶发的<u>性能</u>问题，学习者<u>能自行修正</u>。例：说绕口令时口误。','Lỡ miệng vì mệt, vội, căng thẳng. Tự sửa được.'],
+['<u>偏误</u>（error）：系统性的<u>能力</u>缺陷，反映当前中介语规则，<u>不能自我纠正，或纠正后还会再犯</u>。','Lỗi có hệ thống vì quy tắc trong đầu còn sai.'],
+['<u>表层特征分类</u>（语言学类别）：看偏误出在<u>哪一层</u>：语音、形态、句法、语义、词汇。','Hỏi: lỗi nằm ở tầng nào của ngôn ngữ?'],
+['<u>表层策略分类</u>：看学习者<u>怎样处理</u>句子：错序、误加、误代、省略。','Hỏi: người học đã làm gì với câu? Đảo, thêm, thay hay bớt.'],
+['<u>错序</u>：*我吃饭在食堂。（我在食堂吃饭）','Sai trật tự từ.'],['<u>误加</u>：*他是很高。（他很高）','Thêm từ thừa. Slide gọi là 添加 (Addition).'],
+['<u>误代</u>：*我去参观老师。（看望）','Dùng từ này thay từ kia. Slide gọi là 误形 (Mis-formation).'],['<u>省略</u>：*她昨天买一部新手机。（买了）','Thiếu thành phần bắt buộc, ở đây thiếu 了.'],
+['按发展阶段：<u>前系统偏误</u>（不知道有规则）→ <u>系统偏误</u>（规则是错的，改不了）→ <u>后系统偏误</u>（知道规则，用时出错）。','Trước hệ thống, trong hệ thống, sau hệ thống.'],
+['按影响范围：<u>全局错误</u>（句子整体结构）和<u>局部错误</u>（句内个别成分）。','Lỗi toàn cục ảnh hưởng cả câu; lỗi cục bộ chỉ ở một từ hay cụm từ.'],
+['偏误来源：<u>语际迁移、语内迁移（过度泛化）、文化迁移、学习策略、教学失误</u>。','Một lỗi có thể do nhiều nguyên nhân cùng lúc.'],
+['局限：只关注错误，<u>忽视正确形式</u>；缺乏纵向追踪；<u>不能捕捉回避策略</u>。','Người học né cấu trúc khó thì phân tích lỗi không thấy được.']],
+b:'Đề hay đảo hai cặp: 失误/偏误 (tự sửa được hay không) và 表层特征/表层策略 (ở tầng nào hay làm gì với câu).'},
+{n:'中介语与自然习得',v:'Ngôn ngữ trung gian',y:'1972',s:'Bộ 4, trang 5–32; bộ 1, trang 9–10',c:[['代表人物','Selinker（塞林格）、Corder（科德）、Nemser（内姆瑟）'],['重要著作','Selinker, Interlanguage（1972）◇；Nemser, Approximative Systems of Foreign Language Learners（1971）◇'],['理论基础','认知主义心理学 + 转换生成语言学'],['核心观点','中介语是既不同于母语、也不同于目的语的独立语言系统，会逐渐向目的语靠拢']],
+p:[['Selinker 的三大标签：<u>可观察的、独立的、高度结构化的</u>。','Không phải pha trộn hai thứ tiếng, mà là hệ thống riêng.'],
+['四个特征：<u>可渗透性、渐变性、僵化性、系统性</u>。','Bị các quy tắc khác thấm vào, thay đổi dần, có thể hóa thạch, có hệ thống.'],
+['五大中心过程：①<u>语言迁移</u> ②<u>过度泛化</u> ③<u>训练迁移</u> ④<u>学习策略</u> ⑤<u>交际策略</u>。','训练迁移 là do cách dạy và nội dung dạy gây ra. Cả năm thuộc 潜在心理结构.'],
+['<u>95%</u> 的成人依赖<u>潜在心理结构</u>，用一般认知来加工二语；只有 <u>5%</u> 能重新启动<u>潜在语言结构</u>，即类似母语习得的机制。','95% không đạt mức bản ngữ; 5% khởi động lại được cơ chế như học tiếng mẹ đẻ.'],
+['<u>僵化</u>（石化）既是停滞的<u>过程</u>，也是错误的<u>产品</u>，要通过<u>纵向追踪</u>才能确认。','Hóa thạch vừa là quá trình vừa là kết quả.'],
+['Corder 的<u>过渡能力</u>：学习者当前的心理规则系统；通过<u>假设检验</u>不断变化。','Năng lực quá độ, thay đổi khi người học thử và kiểm tra giả thuyết.'],
+['<u>水平变异</u>：复杂程度<u>相同</u>，<u>语域</u>变化。例：遇到老乡改说家乡话。','Độ phức tạp giữ nguyên, chỉ đổi giọng, đổi phong cách.'],
+['<u>垂直变异</u>：<u>复杂程度</u>变化。例：母语者同儿童或外国人谈话。','Ngôn ngữ trở nên đơn giản hơn hoặc phức tạp hơn.'],
+['成人二语习得者中介语的变化属于<u>垂直变异</u>。','Slide hỏi mà không in đáp án. Mình suy ra từ trang 19 và 22: người học đi từ “ngữ pháp cơ bản” đơn giản đến phức tạp.'],
+['<u>输入</u>（input）是环境提供的语言材料；<u>吸纳</u>（intake）是<u>内在大纲</u>决定的、真正吸收的部分。','Có đầu vào chưa chắc đã hấp thụ.'],
+['Nemser 的<u>近似系统</u>：学习者实际使用的、偏离目的语的语言系统，以<u>目的语为参照</u>。','Hệ thống gần đúng, lấy ngôn ngữ đích làm mốc.']],
+b:'“中介语是母语和目的语的混合” là sai. “五大中心过程属于潜在语言结构” cũng sai. Bộ 1 phân biệt: 石化 là dừng vĩnh viễn, 固化 là dừng tạm thời.'},
+{n:'习得顺序',v:'Trình tự thụ đắc',y:'1973',s:'Bộ 10, trang 11; bộ 6, trang 12–13, 18; bộ 1, trang 16',c:[['代表人物','Dulay 和 Burt；Cancino、Rosansky 和 Schumann；Krashen（自然习得顺序假说）'],['重要著作','Dulay & Burt（1973）；Cancino 等（1978）'],['理论基础','第一语言习得研究：Klima & Bellugi（1966）、Brown（1973）'],['核心观点','二语学习者以大致普遍、固定的顺序习得语法']],
+p:[['儿童和成人的二语学习者都以<u>大致普遍且固定</u>的方式习得二语语法。','Phát hiện này thách thức chủ nghĩa hành vi và phương pháp nghe nói (听说法).'],
+['克拉申：不管母语还是二语、儿童还是成人、文化背景如何，习得顺序都<u>可以预见</u>。','Trình tự là sản phẩm của hệ thống 习得.'],
+['这种顺序与<u>通过学习获得的语法知识无关</u>。','Học thuộc quy tắc không làm đổi trình tự tự nhiên.'],
+['教学<u>不能逆转</u>顺序，但可以<u>加速</u>通过。例：进行体早于完成体。','Dạy giúp đi nhanh hơn, không giúp nhảy cóc.'],
+['<u>无监控</u>时出现自然顺序；满足监控条件的纸笔语法测试中出现<u>“非自然”顺序</u>。','Bài thi viết ngữ pháp có giám sát nên thứ tự bị xáo.'],
+['Ellis 的质疑：不同任务、不同环境会带来不同表现，所以顺序<u>不稳定</u>。','Ellis phê bình giả thuyết thiếu cơ sở vững.'],
+['英语语素的平均顺序：-ing、复数、系动词 → 助动词、冠词 → 不规则过去式 → 规则过去式、第三人称 -s、所有格 -’s。◇','Slide không có danh sách này. Chỉ đọc lướt để hiểu ví dụ.']],
+b:'“通过教学可以改变自然习得顺序” là sai theo Krashen.'},
+{n:'克拉申五大假说',v:'Năm giả thuyết của Krashen',y:'1985',s:'Bộ 6, trang 4–33; bộ 8, trang 27–31',c:[['代表人物','Krashen（克拉申）'],['重要著作','《输入假说》The Input Hypothesis（1985）；《第二语言习得的原则与实践》（1982）◇'],['理论基础','受 Chomsky 语言习得机制（LAD）的影响 ◇'],['核心观点','可理解输入 + 低情感过滤 → 习得发生']],
+p:[['五大假说：<u>习得—学习、自然顺序、监控、输入、情感过滤</u>。','Thuộc đủ năm tên trước.'],
+['<u>习得</u>：无意识、内隐，<u>程序性知识</u>，用于自动加工，是理解和生成的主要源头。','Giống trẻ em học tiếng mẹ đẻ.'],
+['<u>学习</u>：有意识、外显，<u>陈述性知识</u>，用于控制性加工，只起<u>监控</u>作用。','Học quy tắc trên lớp.'],
+['克拉申持<u>无接口说</u>：学习的知识<u>不能转化</u>为习得的知识。','强接口说: luyện tập thì chuyển được. 弱接口说: chuyển được khi đủ điều kiện.'],
+['监控的是<u>自己的语言输出（语言形式）</u>；用来监控的是<u>有意识学得的规则</u>。','Giám sát cái gì: lời mình nói ra. Giám sát bằng gì: kiến thức 学习.'],
+['监控可以发生在输出<u>之前、期间、之后</u>。三个条件：<u>有足够时间、注意语言形式、知道规则</u>。','Thiếu một điều kiện là không giám sát được. Mục đích là tăng độ chính xác.'],
+['<u>i</u>：学习者<u>现有的语言水平</u>。<u>+1</u>：<u>稍微超出</u>现有水平的语言结构。','Đầu vào chỉ cao hơn một chút và vẫn hiểu được.'],
+['输入四特征：<u>可理解、有趣且相关、非语法程序安排、足够的输入量</u>。','Không sắp xếp theo trình tự ngữ pháp.'],
+['情感过滤的三个构成要素：<u>动机、自信、焦虑</u>。','Ba yếu tố quyết định bộ lọc dày hay mỏng.'],
+['动机越高、自信越强、焦虑越低 → 过滤<u>越弱</u> → 输入<u>越容易</u>进入习得机制。','Chiều của từng yếu tố, dễ ra câu đúng/sai.'],
+['情感过滤的强弱与输入的吸收成<u>反比</u>；可理解输入与习得成<u>正比</u>。','Lọc càng cao, càng ít vào. Đầu vào hiểu được càng nhiều, thụ đắc càng tốt.'],
+['影响因素：<u>年龄与自我意识</u>（儿童自我意识低、动机高，过滤较低）、<u>输入是否有趣相关</u>、<u>是否强迫开口</u>、<u>任务能否自主选择</u>。','Slide không có danh sách riêng; mình gom từ trang 22, 26 và 27.'],
+['批评：只关注输入、不关注输出；术语不严密；把假说当成已证实的模型。','Krashen cho rằng đầu ra chỉ có tác dụng gián tiếp.']],
+b:'i+1 khác ZPD: i+1 nói về độ khó của đầu vào, một chiều cũng được; ZPD cần có người hỗ trợ và tương tác.'},
+{n:'互动假说',v:'Giả thuyết tương tác',y:'1983',s:'Bộ 7, trang 4–34',c:[['代表人物','Long（麦克朗）；Lyster 和 Ranta（更正性反馈）；Swain（输出假说）'],['重要著作','Long（1983）；Lyster & Ranta（1997）Corrective Feedback and Learner Uptake'],['理论基础','输入假说；1996 年后加入信息加工理论（注意）'],['核心观点','意义协商使输入可理解，并引导学习者注意差距，从而促进习得']],
+p:[['早期（80 年代至 90 年代初）：意义协商 → <u>可理解输入</u> → 习得。','Mô hình mô tả.'],['后期（1996 年后）：意义协商 → <u>注意</u> → 习得。','Mô hình giải thích nhận thức. 注意 là cầu nối.'],
+['<u>显性更正</u>：直接指出错误并给出正确形式。“不对，应该说‘三本书’。”','Nói thẳng là sai và đưa đáp án.'],
+['<u>重述</u>：用正确形式自然地再说一遍，不指出错误。“哦，你在食堂吃饭。”','Sửa ngầm. Có đáp án nhưng không nói là sai.'],
+['<u>要求澄清</u>：表示没听明白，让学生重新说。“你能换个句子说说吗？”','Buộc học sinh nói lại.'],
+['<u>元语言反馈</u>：给规则提示，不给答案。“还记得‘得’后面怎么用吗？”','Gợi ý bằng thuật ngữ ngữ pháp.'],
+['<u>诱导</u>：停顿、提问、要求重组，引出正确形式。“你给谁打电话？”','Dẫn dắt để học sinh tự nói ra.'],
+['<u>重复</u>：用升调或重音重复学生的错误。“今天天气一点儿冷？”','Lặp lại đúng câu sai để học sinh chú ý.'],
+['给出正确答案的只有<u>显性更正和重述</u>；其余四种让学生<u>自我修正</u>。','Mẹo chia nhóm 2 + 4 để nhớ.'],
+['<u>习取</u>（uptake）：学生对反馈的直接反应，分为<u>修正</u>和<u>仍需修正</u>。','Sửa được hoặc vẫn chưa sửa được.'],
+['Swain 输出假说的四大功能：<u>提高流利度、触发注意、检验假设、元语言功能</u>。','Hay bị trộn với Long trong câu nối.'],
+['不要混淆：八种会话互动结构是<u>确认核实、理解核实、要求澄清、引导性提问、理解回应、重复、重组、扩展</u>。','Đây là chiến lược thương lượng nghĩa, không phải sáu loại phản hồi sửa lỗi.']],
+b:'重述 và 重复 rất dễ nhầm: 重述 nói lại câu đúng, 重复 lặp lại câu sai. 确认核实: mình hiểu đúng ý bạn chưa; 理解核实: bạn hiểu lời mình chưa.'},
+{n:'维果斯基社会文化理论',v:'Lí thuyết văn hóa xã hội',y:'1978',s:'Bộ 8, trang 4–31',c:[['代表人物','Vygotsky（维果斯基）；Lantolf（2000）引入二语习得'],['重要著作','《社会中的心智》Mind in Society（1978 英文版）；《思维与语言》（1934）◇'],['理论基础','社会文化历史视角：认知在社会交往中产生'],['核心观点','学习先发生在人际层面，再内化为个人认知；语言是最重要的心理工具']],
+p:[['<u>最近发展区</u>（ZPD）：<u>实际发展水平</u>（独立完成）与<u>潜在发展水平</u>（在帮助下完成）之间的<u>差距</u>。','ZPD là khoảng cách giữa hai mức, không phải một mức.'],
+['最近发展区是<u>动态的</u>，随任务、情绪、合作伙伴而变化。','Nên giáo viên phải đánh giá động.'],
+['任务设计：在<u>独立水平之上、潜在水平之下</u>。','Khó hơn mức tự làm được, dễ hơn mức tối đa khi có người giúp.'],
+['<u>支架</u>：在最近发展区内，由教师或更有经验的同伴提供的<u>临时、可调节</u>的帮助。','Giàn giáo.'],
+['支架的关键特征是<u>渐进撤除</u>；撤除时机看<u>学生的即时表现</u>，不看教学计划。','Tháo dần khi học sinh đã làm được.'],
+['支架形式：<u>语言提示、模型示范、结构化任务、情感支持</u>。','Bốn dạng hỗ trợ.'],
+['<u>内化</u>：外部交互 → 中介转化 → 内部对话（自我言语）→ 认知重组。','自我言语 là biểu hiện thấy được của nội hóa.'],
+['工具分为<u>物理工具</u>（尺子、计算机）和<u>心理工具</u>（语言、文字、符号）。','Ngôn ngữ là công cụ tâm lí hàng đầu.'],
+['“支架”一词由 Wood、Bruner 和 Ross（1976）提出，建立在最近发展区思想之上。◇','Slide xếp 支架 trong bài Vygotsky và không nêu người đặt thuật ngữ. Đề hỏi thì trả lời theo cách cô dạy.']],
+b:'支架 là tạm thời. Câu nào nói “长期不变的帮助” là sai.'},
+{n:'舒曼文化适应假说',v:'Thích nghi văn hóa',y:'1978',s:'Bộ 9, trang 4–26',c:[['代表人物','Schumann（舒曼）'],['重要著作','《洋泾浜化过程》The Pidginization Process（1978）'],['理论基础','社会文化环境视角（不从语言本身或大脑机制找答案）；个案 Alberto'],['核心观点','二语习得是文化适应的一部分；适应程度在某种程度上决定习得水平']],
+p:[['文化适应由<u>社会距离</u>（群体层面）和<u>心理距离</u>（个体层面）共同决定，舒曼认为<u>社会距离更重要</u>。','Khoảng cách xa → ít tiếp xúc → ít đầu vào → học chậm.'],
+['八项社会距离：①<u>社会主导</u>：平等有利，主导或从属不利。','Hai nhóm ngang hàng là tốt nhất.'],['②<u>融入策略</u>：同化 ＞ 适应 ＞ 保留。','Đồng hóa tốt nhất, giữ nguyên kém nhất.'],
+['③<u>封闭程度</u>：共享设施越多越有利。','Ăn, ở, học chung thì tốt.'],['④<u>凝聚性</u>：内部松散有利，抱团不利。','Tụ tập với đồng hương thì khó tiến bộ.'],
+['⑤<u>群体大小</u>：小有利，大不利。','Nhóm đông tự đủ, ít cần ra ngoài.'],['⑥<u>文化相似性</u>：越相似越有利。','Văn hóa gần nhau dễ học hơn.'],
+['⑦<u>态度</u>：对目的语群体态度正面有利。','Thiện cảm thì tiếp xúc nhiều.'],['⑧<u>预计居留时间</u>：长期有利，短期不利。','Định ở lâu thì học nghiêm túc hơn.'],
+['四项心理距离：①<u>语言休克</u>：怕说错、羞于开口。②<u>文化休克</u>：熟悉的规则失效，产生焦虑。','Hai cú sốc, càng nhẹ càng tốt.'],
+['③<u>学习动机</u>：融合型较有利，工具型次之。④<u>语言疆界渗透性</u>（ego permeability）：越开放越有利。','Thêm động cơ và độ mở của “ranh giới ngôn ngữ”.'],
+['Alberto：33 岁，西班牙语移民，10 个月英语停留在<u>洋泾浜</u>水平；认知能力和年龄两种解释都被<u>排除</u>。','Ca điển hình trong 6 người được theo dõi năm 1973.'],
+['局限：基于<u>自然习得</u>，没有考虑课堂；距离难以测量。','Ngoại lệ: trường quân đội dạy cấp tốc vẫn hiệu quả; họa sĩ Nhật ở Hawaii giao du rộng mà tiếng Anh vẫn pidgin.']],
+b:'动机 thuộc 心理距离, 态度 thuộc 社会距离. 语言休克 và 文化休克 đều là 心理距离.'},
+{n:'涌现论与普遍语法',v:'Thuyết trồi hiện và ngữ pháp phổ quát',y:'1965',s:'Bộ 10, trang 7–8, 18–21; bộ 11, trang 4–15, 29',c:[['代表人物','普遍语法：Chomsky（乔姆斯基）；涌现论：N. Ellis ◇；动态系统理论：Larsen-Freeman、de Bot ◇、Verspoor'],['重要著作','Larsen-Freeman（1997）◇；Verspoor（2011）《第二语言发展的动态研究方法》'],['理论基础','普遍语法：生成语法；涌现论：复杂科学 + 认知科学；动态系统：数学与物理学'],['核心观点','普遍语法：语言能力先天内置。涌现论：语言从使用中自下而上地涌现']],
+p:[['两者是<u>对立</u>的语言观：涌现论<u>挑战</u>“规则—演绎”的传统观点。','Quan hệ đối lập về nguồn gốc của tri thức ngôn ngữ.'],
+['知识来源：普遍语法 = <u>先天内置</u>（LAD）；涌现论 = <u>后天习得</u>，来自语言使用和一般认知能力。','Bẩm sinh hay do dùng mà có.'],
+['学习过程：普遍语法 = <u>演绎</u>；涌现论 = <u>归纳</u>。','Từ quy tắc ra câu, hay từ nhiều ví dụ ra khuôn mẫu.'],
+['语言本质：普遍语法 = <u>形式化的规则系统</u>；涌现论 = 由<u>构式</u>组成的清单库。','Hệ quy tắc hay kho các cấu trúc.'],
+['涌现靠<u>模式识别、频率统计、类比推理</u>。比喻：<u>蚁群</u>。','Từng con kiến đơn giản nhưng cả đàn tạo ra trật tự.'],
+['复杂动态系统（DST）的特点：<u>动态、复杂、非线性；对初始条件敏感；开放、自组织、自适应</u>。','Tiến bộ không theo đường thẳng, có lúc lùi.'],
+['<u>变异</u>是发展的<u>引擎</u>：变异急剧增加，说明新结构即将习得。','Lúc đúng lúc sai là dấu hiệu sắp tiến bộ, không phải nhiễu.'],
+['<u>吸态</u>：系统倾向停留的相对稳定状态。<u>相位转移</u>：从一个吸态跳到另一个吸态的质变。','DST coi 石化 chỉ là 吸态 tạm thời.'],
+['<u>磨蚀</u>不是遗忘，而是<u>重组</u>；最后习得的项目<u>最先</u>磨蚀。','Học sau cùng thì mai một trước.'],
+['中介语理论像<u>一系列照片</u>（阶段性）；动态系统理论像<u>摄影机</u>（实时性）。','Phép so sánh cô dùng để phân biệt hai lí thuyết.']],
+b:'普遍语法 không phải “通用语法规则表” do học mà có. Với DST, 石化 không vĩnh viễn, khác cách nói ở bộ 1.'}];
+// 判断: [chủ đề, câu, đúng?, giải thích]
+const J=[[1,'对比分析的理论基础是行为主义心理学和结构主义语言学。',1,'Đúng cặp nền tảng của 对比分析.'],[1,'对比分析的“弱势说”认为，差异可以直接预测学习者的错误。',0,'Đó là 强势说. 弱势说 chỉ giải thích sau.'],[1,'Lado 认为，母语与目的语差异越大，学习者的困难越大。',1,'差异 = 困难 = 错误.'],[1,'学习者的所有偏误都来自母语负迁移。',0,'母语迁移 chỉ là một trong nhiều nguyên nhân.'],[1,'对比分析的最后一步是预测错误。',1,'描写 → 选择 → 比较 → 预测.'],
+[2,'失误是系统性的，反映了学习者当前的中介语规则。',0,'Đó là 偏误. 失误 là ngẫu nhiên.'],[2,'学习者一般能够自行修正失误。',1,'失误 tự sửa được.'],[2,'科德认为，偏误是学习过程中的必然现象。',1,'Quan điểm chính của Corder.'],[2,'“错序、误加、误代、省略”属于表层特征分类法。',0,'Thuộc 表层策略分类法.'],[2,'“我吃饭在食堂”属于错序偏误。',1,'Đúng: 我在食堂吃饭.'],[2,'偏误分析能够很好地捕捉学习者的回避策略。',0,'Không bắt được 回避 là một hạn chế.'],[2,'后系统偏误指学习者了解正确规则，但在运用时出错。',1,'Đúng định nghĩa 后系统偏误.'],
+[3,'中介语是母语和目的语的简单混合。',0,'Là hệ thống độc lập.'],[3,'塞林格认为，大约 95% 的成人学习者依赖潜在心理结构学习二语。',1,'5% còn lại dùng 潜在语言结构.'],[3,'五大中心过程属于潜在语言结构。',0,'Thuộc 潜在心理结构.'],[3,'训练迁移是由教学方法和教学内容造成的。',1,'Cách dạy ảnh hưởng ngôn ngữ trung gian.'],[3,'水平变异指语言复杂程度的变化。',0,'Đó là 垂直变异.'],[3,'母语者跟儿童说话时简化语言，属于垂直变异。',1,'Độ phức tạp thay đổi.'],[3,'僵化既可以指过程，也可以指产品。',1,'“僵化双身份”.'],[3,'“近似系统”这一概念是科德提出的。',0,'Của Nemser. Corder nêu 过渡能力.'],[3,'“输入”和“吸纳”是同一个概念。',0,'吸纳 là phần thật sự hấp thụ.'],
+[4,'习得顺序的研究结果支持了行为主义对二语学习的解释。',0,'Ngược lại, nó thách thức 行为主义.'],[4,'克拉申认为，成人二语学习者也存在自然习得顺序。',1,'Trẻ em và người lớn đều có.'],[4,'教学可以逆转自然习得顺序。',0,'Chỉ tăng tốc, không đảo được.'],[4,'在“无监控”的情况下，测试中能看到语法词素的自然顺序。',1,'Có 监控 thì thành “非自然”顺序.'],[4,'Ellis 认为自然顺序假说有充分而稳定的依据。',0,'Ellis nghi ngờ nó.'],
+[5,'克拉申认为，“学习”的知识经过练习可以转化为“习得”的知识。',0,'Đó là 强接口说. Krashen theo 无接口说.'],[5,'习得的知识是程序性知识，学习的知识是陈述性知识。',1,'Đúng cặp.'],[5,'监控只能发生在语言输出之后。',0,'Trước, trong và sau đều được.'],[5,'监控的对象是说话者自己的语言输出。',1,'Kiểm tra lời mình nói bằng quy tắc đã học.'],[5,'“i”代表学习者现有的语言水平。',1,'+1 là phần vượt một chút.'],[5,'“i+1”中的输入应该远远高于学习者的现有水平。',0,'Chỉ 略高.'],[5,'焦虑越高，情感过滤越弱。',0,'Lo càng nhiều, lọc càng mạnh.'],[5,'情感过滤越强，进入习得机制的输入越少。',1,'Quan hệ 反比.'],[5,'克拉申认为，输出对语言习得起直接的决定作用。',0,'Chỉ tác dụng gián tiếp.'],
+[6,'互动假说的代表人物是 Long。',1,'Swain là 输出假说.'],[6,'后期互动假说把“注意”放在理论的核心位置。',1,'Từ 1996.'],[6,'重述时，教师会明确指出学生的错误。',0,'重述 không chỉ ra lỗi.'],[6,'教师用升调说“今天天气一点儿冷？”，这是“重复”。',1,'Lặp lại câu sai với giọng lên.'],[6,'元语言反馈会直接给出正确答案。',0,'Chỉ gợi ý quy tắc.'],[6,'学生只回答“哦”而没有改正，属于“仍需修正”。',1,'Loại 承认 trong 仍需修正.'],[6,'六种更正性反馈是 Lyster 和 Ranta 在 1997 年提出的。',1,'Trong SSLA, 1997.'],
+[7,'最近发展区指学习者能够独立完成任务的水平。',0,'Đó là 实际发展水平. ZPD là khoảng cách.'],[7,'支架应该随着学习者能力的提高而逐步撤除。',1,'渐进撤除.'],[7,'支架的撤除时机由教师的教学计划决定。',0,'Dựa vào 即时表现 của học sinh.'],[7,'维果斯基认为，学习首先发生在人际层面，然后内化为个人认知。',1,'Từ ngoài vào trong.'],[7,'语言属于心理工具。',1,'Và là quan trọng nhất.'],[7,'最近发展区和“i+1”是完全相同的概念。',0,'Khác điểm xuất phát, trọng tâm và cách hiểu “giúp đỡ”.'],
+[8,'舒曼认为，心理距离比社会距离更重要。',0,'Ngược lại: 社会距离更重要.'],[8,'语言休克和文化休克都属于心理距离。',1,'Hai trong bốn yếu tố.'],[8,'学习者群体内部凝聚性越高，越有利于二语习得。',0,'抱团不利.'],[8,'在三种融入策略中，“保留”最不利于习得。',1,'同化＞适应＞保留.'],[8,'Alberto 英语停滞的原因是认知能力低。',0,'Kết quả kiểm tra đã loại trừ.'],[8,'预计居留时间越长，越有利于二语习得。',1,'长期有利.'],[8,'文化适应理论充分考虑了课堂环境。',0,'Dựa trên 自然习得, thiếu lớp học.'],
+[9,'涌现论认为，语言知识是先天内置的。',0,'Đó là 普遍语法.'],[9,'普遍语法强调演绎，涌现论强调归纳。',1,'Đúng cặp.'],[9,'动态系统理论认为，变异只是随机误差。',0,'变异是发展的引擎.'],[9,'动态系统理论把石化看作暂时的吸态。',1,'Không vĩnh viễn.'],[9,'语言发展是线性的、可以准确预测的。',0,'非线性、不可预测.'],[9,'磨蚀就是语言知识被彻底删除。',0,'Là 重组.']];
+// 选择: [chủ đề, câu, đáp án (cái đầu đúng), giải thích]
+const X=[[1,'对比分析的代表人物是（　）。',['Lado','Corder','Selinker','Krashen'],'Lado, 《跨文化的语言学》.'],[1,'“差异=困难=错误”是（　）的观点。',['对比分析强势说','对比分析弱势说','偏误分析','中介语理论'],'强势说 cho rằng khác biệt đoán được lỗi.'],[1,'对比分析四步流程的正确顺序是（　）。',['描写—选择—比较—预测','选择—描写—预测—比较','比较—描写—选择—预测','描写—预测—选择—比较'],'Mô tả, chọn, so sánh, dự đoán.'],[1,'母语对二语学习产生干扰作用，叫作（　）。',['负迁移','正迁移','过度泛化','训练迁移'],'Cản trở là 负迁移.'],
+[2,'科德 1967 年发表的著作是（　）。',['《学习者语言偏误的意义》','《跨文化的语言学》','《洋泾浜化过程》','《社会中的心智》'],'Mở đầu cho 偏误分析.'],[2,'下列哪一项是失误？（　）',['因紧张说错，马上自己改正','总是说“一个水”','一直把“在食堂吃饭”说成“吃饭在食堂”','不知道“了”的用法而常常漏用'],'Tự sửa ngay là 失误.'],[2,'“*他是很高”属于哪一种偏误？（　）',['误加','省略','错序','误代'],'Thừa 是.'],[2,'“*我去参观老师”属于哪一种偏误？（　）',['误代','误加','错序','省略'],'参观 dùng thay cho 看望.'],[2,'把偏误分为语音、词汇、语法等类别，属于（　）。',['表层特征分类','表层策略分类','全局与局部分类','系统性分类'],'Theo tầng ngôn ngữ.'],[2,'学习者发现了规则，但规则是错的，自己又不能纠正，这是（　）。',['系统偏误','前系统偏误','后系统偏误','失误'],'Quy tắc sai và ổn định.'],[2,'偏误分析的局限是（　）。',['忽视学习者的正确形式','忽视学习者的错误','否认母语迁移的存在','只研究儿童'],'Chỉ nhìn lỗi, không nhìn phần đúng.'],
+[3,'“中介语”（Interlanguage）这一理论的主要代表人物是（　）。',['Selinker','Lado','Swain','Schumann'],'Selinker 1972.'],[3,'下列哪一项不属于五大中心过程？（　）',['情感过滤','语言迁移','过度泛化','交际策略'],'情感过滤 của Krashen.'],[3,'塞林格认为，能重新启动潜在语言结构的成人约占（　）。',['5%','95%','50%','15%'],'5% khởi động lại cơ chế như tiếng mẹ đẻ.'],[3,'“母语者遇到老乡改说家乡话”属于（　）。',['水平变异','垂直变异','自由变异','表现变异'],'Cùng độ phức tạp, đổi 语域.'],[3,'学习者因教材反复操练某句型而过度使用它，这主要是（　）。',['训练迁移','语言迁移','交际策略','垂直变异'],'Do cách dạy gây ra.'],[3,'下列哪一项不是中介语的特征？（　）',['不变性','系统性','可渗透性','僵化性'],'Ngôn ngữ trung gian luôn thay đổi (渐变性).'],[3,'“过渡能力”是谁提出的？（　）',['Corder','Nemser','Selinker','Tarone'],'Nemser là 近似系统.'],[3,'学习者真正吸收的语言材料叫作（　）。',['吸纳','输入','输出','反馈'],'Intake.'],
+[4,'习得顺序研究的代表人物是（　）。',['Dulay 和 Burt','Lyster 和 Ranta','Lave 和 Wenger','Gardner 和 Lambert'],'1973.'],[4,'习得顺序研究受到了（　）研究的影响。',['第一语言习得','社会语言学','语料库语言学','文化适应'],'Klima & Bellugi 1966, Brown 1973.'],[4,'关于自然习得顺序，克拉申认为（　）。',['顺序可以预测，与学得的语法知识无关','顺序由教学大纲决定','只有儿童才有','文化背景不同，顺序就不同'],'Sản phẩm của hệ thống 习得.'],
+[5,'下列哪一项不属于克拉申的五大假说？（　）',['输出假说','监控假说','输入假说','情感过滤假说'],'输出假说 của Swain.'],[5,'监控发挥作用不需要的条件是（　）。',['较高的情感过滤','足够的时间','注意语言形式','知道相关规则'],'Ba điều kiện: thời gian, chú ý hình thức, biết quy tắc.'],[5,'在“i+1”中，“+1”指的是（　）。',['稍微超出现有水平的语言结构','学习者现有的水平','每天多学一小时','母语的水平'],'Vượt một chút.'],[5,'情感过滤的三个构成要素是（　）。',['动机、自信、焦虑','年龄、智力、性格','输入、互动、输出','态度、语言休克、文化休克'],'Ba biến của bộ lọc.'],[5,'哪种情况下，情感过滤最弱？（　）',['动机高、自信强、焦虑低','动机高、自信弱、焦虑高','动机低、自信强、焦虑低','动机低、自信弱、焦虑高'],'Đúng chiều cả ba.'],[5,'情感过滤的强度与输入的吸收之间是（　）。',['反比关系','正比关系','没有关系','相等关系'],'Lọc càng mạnh, vào càng ít.'],[5,'克拉申对习得和学习的关系持（　）。',['无接口说','强接口说','弱接口说','连续统说'],'Không chuyển hóa được.'],[5,'下列哪一项更接近“习得”？（　）',['在和朋友聊天中自然学会一句话','背诵语法规则','做“把”字句填空题','查词典记生词'],'Vô thức, chú ý vào ý nghĩa.'],
+[6,'学生：“我买三个书。”教师：“不对，应该说‘三本书’。”这是（　）。',['显性更正','重述','诱导','重复'],'Nói thẳng là sai và đưa đáp án.'],[6,'学生：“我吃饭在食堂。”教师：“哦，你在食堂吃饭。”这是（　）。',['重述','重复','显性更正','元语言反馈'],'Nói lại câu đúng, không nói là sai.'],[6,'学生：“我打电话我的妈妈。”教师：“你给谁打电话？”这是（　）。',['诱导','重复','重述','要求澄清'],'Hỏi để dẫn ra câu đúng.'],[6,'教师说：“‘快’是单音节形容词，‘得’后面怎么用？”这是（　）。',['元语言反馈','要求澄清','显性更正','重述'],'Gợi ý bằng kiến thức ngữ pháp.'],[6,'教师说：“我没太听明白，你能换个句子说说吗？”这是（　）。',['要求澄清','诱导','重复','重述'],'Yêu cầu nói rõ lại.'],[6,'下列哪一组反馈直接提供正确形式？（　）',['显性更正和重述','诱导和重复','要求澄清和元语言反馈','重复和重述'],'Nhóm 2, bốn loại còn lại để học sinh tự sửa.'],[6,'“你的意思是……？”属于哪种会话互动结构？（　）',['确认核实','理解核实','扩展','理解回应'],'Kiểm tra mình hiểu đúng chưa.'],[6,'互动假说的核心概念是（　）。',['意义协商','内在大纲','社会距离','普遍语法'],'Long.'],
+[7,'最近发展区是（　）之间的差距。',['实际发展水平与潜在发展水平','母语水平与二语水平','输入与输出','教师水平与学生水平'],'Tự làm được và làm được khi có người giúp.'],[7,'支架最关键的特征是（　）。',['渐进撤除','永久提供','统一不变','只由教师提供'],'Bạn học giỏi hơn cũng làm giàn giáo được.'],[7,'教师先给写作提纲，再让学生写作，这是哪种支架？（　）',['结构化任务','情感支持','模型示范','语言提示'],'Cho khung sẵn.'],[7,'维果斯基认为最重要的心理工具是（　）。',['语言','计算机','图表','尺子'],'Ngôn ngữ tổ chức tư duy.'],[7,'学习者自己小声说话来帮助思考，这是（　）。',['自我言语','外国人话语','语码转换','重述'],'Bước 内部对话 của nội hóa.'],
+[8,'下列哪一项属于心理距离？（　）',['语言休克','凝聚性','群体大小','态度'],'态度 thuộc 社会距离.'],[8,'下列哪一项属于社会距离？（　）',['封闭程度','文化休克','学习动机','语言疆界渗透性'],'Một trong tám yếu tố.'],[8,'对二语习得最有利的融入策略是（　）。',['同化','适应','保留','边缘化'],'边缘化 là của Berry.'],[8,'在社会主导方面，最有利于习得的是（　）。',['两个群体地位平等','学习者群体占主导','学习者群体处于从属','两个群体没有接触'],'平等有利.'],[8,'舒曼提出文化适应理论，主要依据的个案是（　）。',['Alberto','Wes','Genie','Uguisu'],'Người lao động nói tiếng Tây Ban Nha.'],[8,'心理距离中，哪种学习动机更有利？（　）',['融合型动机','工具型动机','考试动机','求职动机'],'Muốn hòa nhập, yêu văn hóa.'],
+[9,'普遍语法的代表人物是（　）。',['Chomsky','Vygotsky','Long','Lado'],'LAD và UG.'],[9,'涌现论认为，语言知识来自（　）。',['语言使用和一般认知能力','先天的语言习得装置','教师的讲解','母语规则的翻译'],'Từ dưới lên.'],[9,'从一个吸态跳到另一个吸态的质变叫作（　）。',['相位转移','语言迁移','内化','僵化'],'Phase shift.'],[9,'动态系统理论认为，变异急剧增加说明（　）。',['新结构即将习得','学习已经失败','语言完全石化','母语正在磨蚀'],'变异 là dấu hiệu sắp nhảy vọt.'],[9,'中介语理论和动态系统理论分别被比作（　）。',['照片和摄影机','天气预报和事故报告','蚁群和支架','过滤器和监控器'],'Theo giai đoạn và theo thời gian thực.'],[9,'涌现论和普遍语法的关系是（　）。',['对知识来源的看法相反','完全相同','涌现论是普遍语法的一部分','普遍语法来自涌现论'],'Bẩm sinh và do sử dụng.']];
+// 连线
+const M=[['Người và lí thuyết 1',[['Lado','对比分析'],['Corder','偏误分析'],['Selinker','中介语'],['Nemser','近似系统'],['Krashen','五大假说']]],['Người và lí thuyết 2',[['Long','互动假说'],['Swain','输出假说'],['Vygotsky','最近发展区'],['Schumann','文化适应假说'],['Chomsky','普遍语法']]],['Người và tác phẩm',[['Lado','《跨文化的语言学》'],['Corder','《学习者语言偏误的意义》'],['Schumann','《洋泾浜化过程》'],['Vygotsky','《社会中的心智》'],['Krashen','《输入假说》']]],['Nền tảng lí thuyết',[['对比分析','行为主义 + 结构主义'],['偏误分析、中介语','认知主义 + 转换生成语言学'],['习得顺序研究','第一语言习得研究'],['后期互动假说','信息加工理论'],['动态系统理论','数学与物理学']]],['Sáu loại phản hồi 1',[['显性更正','“不对，应该说‘三本书’。”'],['重述','“哦，你在食堂吃饭。”'],['重复','“今天天气一点儿冷？”（升调）']]],['Sáu loại phản hồi 2',[['要求澄清','“你能换个句子说说吗？”'],['元语言反馈','“还记得‘得’后面怎么用吗？”'],['诱导','“你给谁打电话？”']]],['Bốn loại lỗi',[['错序','*我吃饭在食堂。'],['误加','*他是很高。'],['误代','*我去参观老师。'],['省略','*她昨天买一部新手机。']]],['Cặp dễ nhầm',[['失误','能自行修正'],['偏误','系统性，会再犯'],['水平变异','复杂程度相同，语域变化'],['垂直变异','复杂程度变化'],['i','现有的语言水平']]],['Khoảng cách của Schumann',[['融入策略','同化、适应、保留'],['封闭程度','是否共享设施'],['凝聚性','内部是否抱团'],['语言休克','怕说错、羞于开口'],['文化休克','熟悉的规则失效，产生焦虑']]],['Thuật ngữ mới',[['普遍语法','先天内置，演绎'],['涌现论','从使用中归纳'],['吸态','相对稳定的停留状态'],['相位转移','状态之间的质变'],['支架','临时、可撤除的帮助']]]];
+// Lịch: [id, ngày, giờ, việc, ghi chú, hành động]
+const S=[['a1','T5 31/12','14:30–16:15','Học mục 1, 2, 3','Sau khi thi 跨文化交际. Mỗi mục: đọc nhanh, đọc slide tô màu, rồi bản rút gọn. Khoảng 30–35 phút một mục.','v1'],['a2','','16:25–17:20','Làm câu hỏi mục 1–3','98 câu. Câu sai thì đọc phần giải thích, tìm đúng chữ bị gài.','q123'],
+['b1','T6 1/1','9:00–11:00','Học mục 4, 5, 6','Mục 5 nặng nhất, dành khoảng 50 phút.','v4'],['b2','','16:00–17:00','Làm câu hỏi mục 4–6','98 câu. Nếu bận Tết thì dời sang sáng sớm 2/1.','q456'],
+['b6','','17:10–17:50','Tình huống mục 1–6','Đọc bảng dấu hiệu rồi làm các câu tình huống của từng mục.','c'],['c1','T7 2/1','9:00–10:40','Học mục 7, 8, 9','Mục 8: tự viết ra đủ 8 + 4 yếu tố mà không nhìn.','v7'],['c2','','10:50–11:45','Làm câu hỏi mục 7–9','92 câu.','q789'],['c3','','14:30–16:00','In tài liệu cho nửa đề mở','In bộ slide 3, 4, 6, 7, 8, 9, 10, 11 và dán nhãn 9 mục.',''],['c5','','16:10–16:45','Đề 判断对错 50 câu','Làm như thi thật, chấm sau khi nộp.','f'],['c6','','16:45–17:20','Đề tình huống 50 câu','Đọc bảng tình huống mục 7–9 trước khi làm.','t'],['c4','','17:20–17:45','Làm lại các câu đã sai','','w'],
+['d1','CN 3/1','8:30–9:15','Đề hỗn hợp số 1','Thang 100, mục tiêu 95.','m'],['d3','','9:15–9:50','Làm lại câu sai','','w'],['d5','','10:00–10:45','Đề hỗn hợp số 2','Đề mới, ưu tiên câu chưa gặp và câu từng sai. Dưới 95 thì xem bảng “hay bị gài ở đâu”.','m'],['d2','','10:45–11:10','Nối cột những bộ chưa chắc','','n'],['d4','','20:30–21:00','Đọc các chỗ dễ nhầm rồi nghỉ','Không học thêm nội dung mới.','b'],
+['e1','T2 4/1','7:45–8:10','Xem lướt chỗ dễ nhầm','Thi 9:00–11:00, 九里4521.','b']];
+// 判断 bẫy chi tiết: [mục, câu, đúng?, giải thích, kiểu gài]
+const J2=[
+[1,'对比分析产生于 20 世纪 50 年代。',1,'Bối cảnh sau chiến tranh, nhu cầu ngoại ngữ tăng mạnh.','s'],
+[1,'对比分析的理论基础是认知主义心理学和转换生成语言学。',0,'Đổi cặp. 对比分析 dựa trên <u>行为主义 + 结构主义</u>.','c'],
+[1,'《跨文化的语言学》的作者是科德。',0,'Tác giả là <u>Lado</u>.','n'],
+[1,'行为主义把语言看作可观察的习惯。',1,'Học là hình thành thói quen.','c'],
+[1,'行为主义认为，旧的母语习惯只会干扰新习惯的形成。',0,'Bẫy ở chữ “只”: thói quen cũ có thể <u>促进或干扰</u>.','t'],
+[1,'对比分析的“强势说”主张在偏误出现之后进行解释。',0,'Đó là <u>弱势说</u>. 强势说 là 预测.','c'],
+[1,'“弱势说”后来融入了偏误分析。',1,'Giải thích sau khi có lỗi nên gần với 偏误分析.','c'],
+[1,'母语对目的语学习的促进作用叫作负迁移。',0,'Thúc đẩy là <u>正迁移</u>.','c'],
+[1,'两种语言越相近，越不容易发生语言迁移。',0,'Slide: 两种语言相近时<u>更容易</u>发生迁移.','d'],
+[1,'第一语言可以作为学习者的一种交际策略。',1,'Slide bộ 3, trang 16.','l'],
+[1,'对比分析的四步流程中，“选择困难项目”在“比较异同”之前。',1,'描写 → 选择 → 比较 → 预测.','s'],
+[1,'对比分析的流程共有五步。',0,'<u>四</u>步. Năm bước là của 偏误分析.','s'],
+[1,'对比分析关注的是学习者内部的语言系统。',0,'对比分析 xét <u>学习者外部</u>; 中介语 mới xét hệ thống bên trong.','c'],
+[1,'塞林格用实验证明了语言迁移的存在。',1,'Slide bộ 3, trang 11.','n'],
+[1,'对比分析的缺点之一是忽视学习者的能动性。',1,'Do nền hành vi luận.','l'],
+[1,'从发展顺序看，先有偏误分析，后有对比分析。',0,'<u>对比分析 → 偏误分析 → 中介语</u>.','d'],
+[2,'科德的《学习者语言偏误的意义》发表于 1957 年。',0,'<u>1967</u>. 1957 là sách của Lado.','s'],
+[2,'偏误属于语言能力问题，失误属于语言运用（性能）问题。',1,'偏误: 能力; 失误: 性能.','c'],
+[2,'学习者即使能纠正偏误，以后也可能再犯。',1,'Slide: “能纠正但还会再犯”.','t'],
+[2,'因疲劳或紧张而偶然说错，属于偏误。',0,'Ngẫu nhiên là <u>失误</u>.','c'],
+[2,'科德认为，二语学习者的错误和儿童习得母语时的错误有本质区别。',0,'Slide: <u>没有区别</u>, đều là cách kiểm tra giả thuyết.','c'],
+[2,'科德认为，偏误说明学习已经失败，应该完全避免。',0,'Lỗi là <u>必然现象</u>, là một chiến lược học.','t'],
+[2,'表层策略分类法关注偏误出现在语音、词汇还是语法层面。',0,'Đó là <u>表层特征</u>分类法.','c'],
+[2,'“错序”指句子成分的位置不正确。',1,'Mis-ordering.','l'],
+[2,'“*她昨天买一部新手机”属于误加偏误。',0,'Thiếu 了 nên là <u>省略</u>.','l'],
+[2,'“*他是很高”属于误代偏误。',0,'Thừa 是 nên là <u>误加</u>.','l'],
+[2,'前系统偏误阶段，学习者已经发现规则，但规则是错的。',0,'Đó là <u>系统偏误</u>. 前系统 là chưa biết có quy tắc.','c'],
+[2,'系统偏误是学习者自己能够纠正的。',0,'Không tự sửa được vì quy tắc trong đầu sai.','c'],
+[2,'关联词误用属于局部错误。',0,'Ảnh hưởng quan hệ giữa các vế nên là <u>全局错误</u>.','l'],
+[2,'数词和量词搭配错误属于局部错误。',1,'Chỉ trong một cụm từ.','l'],
+[2,'语内迁移就是母语规则的负迁移。',0,'Đó là 语际迁移. 语内迁移 là <u>过度泛化</u> quy tắc ngôn ngữ đích.','c'],
+[2,'同一个偏误可能有多种来源。',1,'“同一错误可能多重交织”.','t'],
+[2,'偏误分析的诞生使第二语言习得研究真正独立。',1,'Slide bộ 3, trang 21. Bộ 4 lại nói vậy về 中介语, nên gặp câu này hãy xem kĩ chủ ngữ.','l'],
+[2,'偏误分析既研究错误，也全面研究学习者的正确形式。',0,'<u>忽视正确形式</u> là hạn chế của nó.','t'],
+[2,'偏误分析兴起于 20 世纪 60 年代末，受到了乔姆斯基理论的推动。',1,'Lấy người học làm trung tâm.','s'],
+[2,'教学失误也可能造成学习者的偏误。',1,'Một trong năm nguồn lỗi.','l'],
+[3,'中介语既不同于学习者的母语，也不同于目的语。',1,'Hệ thống độc lập.','c'],
+[3,'中介语会逐渐向母语靠拢。',0,'向<u>目的语</u>靠拢.','d'],
+[3,'中介语是一个静态的语言系统。',0,'<u>动态</u>, có 渐变性.','c'],
+[3,'中介语里没有目的语的正确形式。',0,'Slide liệt kê <u>目的语的正确形式</u> là một thành phần.','t'],
+[3,'塞林格认为，中介语是可观察的、独立的、高度结构化的。',1,'Ba nhãn của Selinker.','n'],
+[3,'塞林格认为，95% 的成人能够重新启动潜在语言结构。',0,'Chỉ <u>5%</u>. 95% dùng 潜在心理结构.','s'],
+[3,'只有约 5% 的成人学习者依赖潜在心理结构。',0,'5% đi với <u>潜在语言结构</u>.','s'],
+[3,'塞林格的五大中心过程包括情感过滤。',0,'情感过滤 của Krashen.','l'],
+[3,'学习策略和交际策略是五大中心过程中的两个不同过程。',1,'Số 4 và số 5.','s'],
+[3,'学习者把学过的目的语规则用到不该用的地方，叫作语言迁移。',0,'Đó là <u>过度泛化</u>.','c'],
+[3,'学习者把母语规则用到目的语中，叫作过度泛化。',0,'Đó là <u>语言迁移</u>.','c'],
+[3,'一次横向测试就可以确认学习者是否已经僵化。',0,'Cần <u>纵向追踪</u>.','c'],
+[3,'“过渡能力”由科德提出，“近似系统”由内姆瑟提出。',1,'Đúng người, đúng khái niệm.','n'],
+[3,'近似系统是以学习者的母语为参照的。',0,'Lấy <u>目的语</u> làm mốc.','d'],
+[3,'母语者遇到老乡改说家乡话，属于垂直变异。',0,'<u>水平变异</u>: cùng độ phức tạp, đổi 语域.','c'],
+[3,'水平变异中，语言的复杂程度基本不变。',1,'相同复杂程度上语域的变化.','c'],
+[3,'母语者同外国人谈话时简化语言，属于水平变异。',0,'Độ phức tạp thay đổi nên là <u>垂直变异</u>.','c'],
+[3,'科德认为，学习者的句法来自母语。',0,'Slide: 句法<u>不来自母语</u>, mà từ mã đơn giản phổ quát.','t'],
+[3,'科德认为，语言学习是线性积累的过程。',0,'<u>不是线性积累</u>, mà như sinh vật lớn lên.','c'],
+[3,'“吸纳”的内容由学习者的内在大纲决定。',1,'输入 từ môi trường, 吸纳 do 内在大纲.','c'],
+[3,'教师教什么，学习者就一定吸纳什么。',0,'Lệch 内在大纲 thì đầu vào có thể bị từ chối.','t'],
+[3,'塞林格、科德和内姆瑟几乎同时提出了与中介语有关的概念。',1,'Slide bộ 4, trang 5.','n'],
+[4,'习得顺序研究主要出现在 20 世纪 60 至 70 年代。',1,'Bảng ở bộ 10, trang 11.','s'],
+[4,'习得顺序研究的代表人物是 Lyster 和 Ranta。',0,'<u>Dulay 和 Burt</u>. Lyster & Ranta là 更正性反馈.','n'],
+[4,'Dulay 和 Burt 的代表性研究发表于 1973 年。',1,'Theo bảng trên slide.','s'],
+[4,'习得顺序的发现支持了听说法的教学主张。',0,'Nó <u>挑战</u> 行为主义 và 听说法.','d'],
+[4,'克拉申认为，母语习得有自然顺序，二语习得没有。',0,'<u>Cả hai</u> đều có.','t'],
+[4,'克拉申认为，学习者的文化背景不同，习得顺序就不同。',0,'Không phụ thuộc văn hóa.','c'],
+[4,'自然习得顺序是语言习得系统的产物。',1,'Không phải sản phẩm của 学习.','c'],
+[4,'自然习得顺序与通过学习获得的语法知识密切相关。',0,'<u>无关</u>.','d'],
+[4,'教学不能改变习得顺序，但可以加快习得速度。',1,'Slide bộ 1, trang 16.','t'],
+[4,'在纸笔语法测试中，更容易看到习得的自然顺序。',0,'Thi viết có 监控 nên ra <u>“非自然”顺序</u>.','d'],
+[4,'使用监控会使某些“后习得”的项目在排序中前移。',1,'Bộ 6, trang 18; chỉ một số mục nhất định.','d'],
+[4,'Ellis 认为，不同的任务和环境可能带来不同的顺序。',1,'Lí do ông nghi ngờ giả thuyết.','n'],
+[4,'汉语研究发现，高频义项往往先被习得。',1,'Ví dụ “在” từ dữ liệu bài viết HSK.','d'],
+[4,'进行体的习得晚于完成体。',0,'Slide: 进行体<u>早于</u>完成体.','d'],
+[5,'克拉申的五大假说包括互动假说。',0,'互动假说 của Long. Năm giả thuyết: 习得—学习、自然顺序、监控、输入、情感过滤.','l'],
+[5,'习得的知识是陈述性知识。',0,'<u>程序性</u>. 陈述性 là của 学习.','c'],
+[5,'习得通过内隐学习获得，学习通过外显学习获得。',1,'Đúng cặp.','c'],
+[5,'学习的知识用于自动加工。',0,'学习 dùng cho <u>控制性加工</u>.','c'],
+[5,'在克拉申看来，语言生成的主要源头是“学习”的知识。',0,'Là <u>习得</u>. 学习 chỉ để giám sát.','c'],
+[5,'习得的知识存储于大脑右半球。',0,'<u>左半球</u>语言区.','s'],
+[5,'强接口说认为，陈述性知识可以通过练习转化为程序性知识。',1,'Luyện tập đến tự động hóa.','c'],
+[5,'弱接口说认为，显性知识在任何情况下都不能转化为隐性知识。',0,'Chuyển được khi <u>满足条件</u>: trình độ, luyện tập, hỗ trợ.','t'],
+[5,'监控的作用是提高话语的流利度。',0,'Để tăng <u>准确性</u>. 流利 do 习得 quyết định.','c'],
+[5,'监控依靠的是无意识习得的知识。',0,'Dựa vào quy tắc <u>有意识学得</u>.','c'],
+[5,'监控可以发生在说话之前。',1,'Trước, trong và sau.','t'],
+[5,'只要有足够的时间，监控就能发挥作用。',0,'Bẫy “只要”: cần đủ <u>三个条件</u>.','t'],
+[5,'“i+1”中的“i”指输入（input）的数量。',0,'i là <u>现有水平</u>.','c'],
+[5,'“+1”指稍微超出学习者现有水平的语言结构。',1,'Vượt một chút.','c'],
+[5,'克拉申主张按照语法顺序安排输入。',0,'<u>非语法程序安排</u>.','d'],
+[5,'理想的输入应该有趣，并且与学习者相关。',1,'Một trong bốn đặc điểm.','l'],
+[5,'情感过滤的强弱取决于动机、自信和智力。',0,'<u>动机、自信、焦虑</u>. Không có 智力.','l'],
+[5,'自信心越强，情感过滤越强。',0,'Tự tin mạnh thì lọc <u>弱</u>.','d'],
+[5,'学习动机越高，情感过滤越弱。',1,'Đúng chiều.','d'],
+[5,'焦虑程度与情感过滤的强度成正比。',1,'Cùng tăng, cùng giảm. Đừng nhầm với quan hệ 过滤 và 吸收 (反比).','d'],
+[5,'情感过滤越弱，输入越难进入习得机制。',0,'Lọc yếu thì vào <u>越容易</u>.','d'],
+[5,'儿童的情感过滤一般比成人高。',0,'Trẻ em <u>较低</u>: ít tự ý thức, động cơ cao.','d'],
+[5,'克拉申认为，沉默期内应该要求学习者尽快开口。',0,'<u>不强迫</u>开口.','c'],
+[5,'克拉申认为，输出对习得只起间接作用。',1,'Slide bộ 6, trang 23.','t'],
+[6,'Long 的互动假说认为，单纯的可理解输入就足够了。',0,'Mấu chốt là tương tác để <u>意义协商</u>.','t'],
+[6,'输出假说是 Long 提出的。',0,'Của <u>Swain</u>.','n'],
+[6,'Swain 认为，仅靠输入不足以让学习者精细加工语言形式。',1,'Vì vậy cần đầu ra.','n'],
+[6,'早期互动假说把“注意”作为理论核心。',0,'Bản <u>后期 (1996年后)</u> mới đặt 注意 ở trung tâm.','s'],
+[6,'早期互动假说主要是描述性模型。',1,'Bản sau là mô hình giải thích.','c'],
+[6,'Lyster 和 Ranta 提出了八种更正性反馈。',0,'<u>六种</u>. Tám là 会话互动结构.','s'],
+[6,'更正性反馈是教师对学生语言错误做出的反应。',1,'Đúng định nghĩa.','c'],
+[6,'习取（uptake）是教师对学生错误的反应。',0,'Là phản ứng của <u>học sinh</u> với phản hồi.','d'],
+[6,'重述是指教师原样重复学生的错误句子。',0,'Đó là <u>重复</u>. 重述 nói lại câu đúng.','c'],
+[6,'显性更正会直接给出正确形式。',1,'Chỉ lỗi và đưa đáp án.','c'],
+[6,'诱导由教师直接说出正确答案。',0,'诱导 để <u>học sinh</u> tự nói ra.','c'],
+[6,'策略性停顿属于诱导的一种方式。',1,'Ba cách: 停顿、提问、要求重组.','l'],
+[6,'元语言反馈给出规则提示，但不给出正确答案。',1,'Chỉ gợi ý.','c'],
+[6,'“明白了吗？”属于确认核实。',0,'Hỏi người kia có hiểu mình không: <u>理解核实</u>.','c'],
+[6,'“你的意思是……？”属于理解核实。',0,'Hỏi mình hiểu đúng chưa: <u>确认核实</u>.','c'],
+[6,'“要求澄清”既出现在会话互动结构中，也出现在更正性反馈中。',1,'Tên trùng ở cả hai danh sách.','l'],
+[6,'同伴修复属于“仍需修正”。',0,'Bạn học sửa đúng thì thuộc <u>修正</u>.','l'],
+[6,'学生改正了一个错误，但还留下另一个错误，属于“修正”。',0,'Đây là 部分修正, thuộc <u>仍需修正</u>.','l'],
+[6,'语言学习者注意到了差距，就一定能掌握该语言点。',0,'Bẫy “一定”: cơ chế nội hóa sau 注意 vẫn chưa rõ.','t'],
+[6,'互动假说为任务型教学法提供了理论基础。',1,'Đóng góp nêu trên slide.','l'],
+[7,'最近发展区是一个固定不变的区域。',0,'<u>动态</u>, đổi theo nhiệm vụ, cảm xúc, người hợp tác.','t'],
+[7,'潜在发展水平是学习者在帮助下能够达到的水平。',1,'Mức tự làm được là 实际发展水平.','c'],
+[7,'实际发展水平是学习者在同伴帮助下完成任务的水平。',0,'Đó là <u>潜在</u>发展水平.','c'],
+[7,'教学任务的难度应该低于学习者的独立水平。',0,'<u>独立水平之上，潜在水平之下</u>.','d'],
+[7,'支架只能由教师提供。',0,'Bạn học <u>更有经验的同伴</u> cũng được.','t'],
+[7,'支架是临时的、可调节的帮助。',1,'Tháo dần khi đã làm được.','c'],
+[7,'鼓励学生、减轻焦虑也是一种支架。',1,'<u>情感支持</u>.','l'],
+[7,'尺子和显微镜属于心理工具。',0,'<u>物理工具</u>.','l'],
+[7,'在维果斯基看来，最重要的工具是计算机。',0,'Là <u>语言</u>.','l'],
+[7,'内化是从个体内部走向社会交往的过程。',0,'Ngược chiều: <u>từ ngoài vào trong</u>.','d'],
+[7,'自我言语是内化的显性表现。',1,'Tự nói để điều chỉnh mình.','c'],
+[7,'“i+1”强调社会互动，最近发展区强调输入的可理解性。',0,'Đổi chỗ: <u>ZPD 强调互动，i+1 强调输入</u>.','c'],
+[7,'最近发展区和“i+1”都强调略高于当前水平的学习空间。',1,'Điểm chung của hai khái niệm.','c'],
+[7,'“i+1”理论认为，单向的输入也可以促进习得。',1,'ZPD thì cần tương tác.','c'],
+[7,'最近发展区的提出者是克拉申。',0,'<u>维果斯基</u>.','n'],
+[7,'活动系统包括主体、客体、工具、社区、规则、分工六个要素。',1,'Đủ sáu. Mục này không có trong phạm vi cô nêu, chỉ đọc thêm.','s'],
+[8,'舒曼提出了七项社会距离和五项心理距离。',0,'<u>八项</u>社会距离, <u>四项</u>心理距离.','s'],
+[8,'社会距离是群体层面的，心理距离是个体层面的。',1,'Nhóm và cá nhân.','c'],
+[8,'态度属于心理距离。',0,'<u>社会距离</u>. Rất hay bị gài.','l'],
+[8,'学习动机属于社会距离。',0,'<u>心理距离</u>.','l'],
+[8,'文化相似性属于社会距离。',1,'Mục số 6.','l'],
+[8,'文化休克属于社会距离。',0,'<u>心理距离</u>.','l'],
+[8,'语言疆界渗透性属于心理距离。',1,'Mục số 4 của 心理距离.','l'],
+[8,'学习者群体处于主导地位时，最有利于习得目的语。',0,'<u>平等</u> mới có lợi; 主导 và 从属 đều bất lợi.','d'],
+[8,'三种融入策略的有利程度是：适应＞同化＞保留。',0,'<u>同化＞适应＞保留</u>.','d'],
+[8,'“适应”策略是指放弃原有文化，完全接受新文化。',0,'Đó là <u>同化</u>. 适应 là giữ cái cũ và nhận cái mới.','c'],
+[8,'舒曼认为，融入策略是二语习得成功的必要条件。',0,'Slide: <u>并非</u>必要条件.','t'],
+[8,'封闭程度越高，学习者与目的语群体的接触越少。',1,'Dùng chung cơ sở càng ít thì tiếp xúc càng ít.','d'],
+[8,'学习者群体越大，越有利于习得目的语。',0,'Nhóm lớn dễ tự đủ nên <u>bất lợi</u>.','d'],
+[8,'语言休克程度越高，越不利于习得。',1,'Sợ nói sai nên ít mở miệng.','d'],
+[8,'融合型动机的例子是为了通过考试或找工作。',0,'Đó là <u>工具型</u>动机.','c'],
+[8,'Alberto 是一名技术移民。',0,'<u>工人移民</u>. Năm người còn lại mới là 技术移民.','l'],
+[8,'舒曼团队对 6 名移民进行了 10 个月的追踪研究。',1,'Năm 1973.','s'],
+[8,'认知能力测试说明，Alberto 的问题在于年龄。',0,'Cả 认知能力 và 年龄 đều <u>bị loại trừ</u>.','c'],
+[8,'舒曼认为，二语习得只是文化适应的一个方面。',1,'Giả thuyết cốt lõi thứ nhất.','c'],
+[8,'舒曼认为，学习者要么适应，要么不适应，没有中间状态。',0,'Là <u>连续体</u>, không phải nhị phân.','t'],
+[8,'夏威夷日本画家的例子说明，社交广泛就一定能学好语言。',0,'Giao du rộng mà tiếng Anh vẫn <u>洋泾浜</u>.','t'],
+[8,'美国军方语言学校的例子说明，没有文化适应也可能学好语言。',1,'Phản ví dụ cho “必要条件”.','t'],
+[9,'普遍语法认为，语言能力是先天的。',1,'LAD và UG.','c'],
+[9,'语言习得机制（LAD）是维果斯基提出的。',0,'<u>Chomsky</u>.','n'],
+[9,'涌现论的学习过程是演绎的。',0,'<u>归纳</u>. 演绎 là 普遍语法.','c'],
+[9,'普遍语法把语言看作由构式组成的清单库。',0,'Đó là <u>涌现论</u>. 普遍语法: 形式化的规则系统.','c'],
+[9,'涌现论认为，语言结构是自下而上产生的。',1,'Từ nhiều ví dụ cụ thể lên khuôn mẫu.','d'],
+[9,'涌现论认为，大脑中有一个专门的先天语法模块。',0,'Dựa vào <u>一般认知能力</u>.','c'],
+[9,'涌现论用“蚁群”来说明复杂秩序可以来自简单的局部互动。',1,'Không có chỉ huy trung tâm.','c'],
+[9,'涌现论强调输入频率的作用。',1,'频率统计 là cơ chế chính.','l'],
+[9,'涌现论是对普遍语法的进一步发展，两者的基本观点一致。',0,'Quan điểm <u>对立</u> về nguồn gốc tri thức.','c'],
+[9,'动态系统理论最早起源于心理学。',0,'<u>数学与物理学</u>.','l'],
+[9,'复杂系统对初始条件敏感。',1,'Khác biệt nhỏ ban đầu có thể dẫn đến kết quả khác xa.','c'],
+[9,'复杂系统是封闭的、稳定不变的。',0,'<u>开放、动态</u>, có 自组织 và 自适应.','c'],
+[9,'根据“磨蚀顺序假设”，最先习得的项目最先磨蚀。',0,'<u>最后</u>习得的最先磨蚀.','d'],
+[9,'吸态是指系统永远不会改变的状态。',0,'Tương đối ổn định nhưng <u>并非永久不变</u>.','t'],
+[9,'在动态系统理论看来，学习者时对时错可能是即将进步的信号。',1,'变异 tăng mạnh báo hiệu 新结构.','d'],
+[9,'中介语理论关注实时变化，动态系统理论关注阶段变化。',0,'Đổi chỗ: <u>中介语: 阶段性; 动态系统: 实时性</u>.','c'],
+[9,'动态系统理论把动机、情感和社会语境都看作系统的组成部分。',1,'Cái nhìn toàn cảnh, không quy giản.','l'],
+[9,'动态系统理论认为，因果关系都是单向的。',0,'<u>双向</u>因果关系.','t']];
+const KIEU={n:['Đổi người, tác phẩm','科德写 → Lado 写'],s:['Đổi con số, năm','95% ↔ 5%, sáu ↔ tám, 1957 ↔ 1967'],d:['Đảo chiều quan hệ','越高越强 ↔ 越高越弱, 正比 ↔ 反比'],c:['Tráo hai khái niệm','水平变异 ↔ 垂直变异, 习得 ↔ 学习'],l:['Xếp sai nhóm','态度 vào 心理距离, 智力 vào 情感过滤'],t:['Chữ tuyệt đối','只、都、一定、只要、永远、任何']};
+J.push(...J2);
+// Nguyên văn slide. {{từ khóa|nhiễu|nhiễu|nhiễu}} = đỏ đô + ra bài tập; [[...]] = tô vàng. [bộ, trang, tiêu đề, nguyên văn, giải thích]
+const V=[
+{o:'Lado (1957) tin rằng học ngoại ngữ là thay thói quen cũ bằng thói quen mới. Vì vậy chỉ cần so sánh tiếng mẹ đẻ với ngôn ngữ đích là đoán được chỗ khó. Thực tế cho thấy khác biệt không phải lúc nào cũng gây lỗi, nên lí thuyết này bị 偏误分析 thay thế.',v:[
+[3,5,'理论支持',`{{结构主义语言学|转换生成语言学|功能语言学|认知语言学}}强调语言形式的[[静态描写]]，{{行为主义心理学|认知主义心理学|人本主义心理学|社会心理学}}将语言视为[[刺激—反应链条]]，为对比分析提供理论基础。`,'Hai nền tảng: 结构主义 (mô tả ngôn ngữ) và 行为主义 (cách học).'],
+[3,5,'战后背景',`{{20世纪50年代|20世纪30年代|20世纪70年代|20世纪90年代}}，全球外语教学需求因战后重建与移民潮激增，对比分析应运而生，旨在[[预测难点、预防偏误]]，提升教学效率。`,'Ra đời sau chiến tranh, mục đích là đoán trước chỗ khó để phòng lỗi.'],
+[3,5,'代表人物',`{{Lado|Corder|Selinker|Krashen}} 《跨文化的语言学》---为语言教师服务的应用语言学`,'Nhớ cặp người và sách.'],
+[3,6,'行为主义',`行为主义:语言是可观察的{{习惯|规则|能力|知识}}，强调旧母语习惯对新习惯的形成产生[[促进或干扰]]。`,'“促进或干扰”: cả hai chiều, không chỉ gây hại.'],
+[3,9,'迁移类型',`母语的形式、意义及文化背景可能促进（{{正迁移|负迁移|训练迁移|语内迁移}}）或干扰（负迁移）第二语言习得，[[负迁移被视为偏误主因]]。`,'Giúp là 正, cản là 负.'],
+[3,10,'两派观点',`‘{{强势说|弱势说|无接口说|涌现论}}’：‘差异=困难=错误’，[[差异可直接预测错误]]。 ‘弱势说’：[[事后解释]]，融入偏误分析。`,'强 = đoán trước. 弱 = giải thích sau.'],
+[3,11,'证据与局限',`Selinker用实验证实[[语言迁移存在]]。 但大量错误源于[[目的语规则误用或课堂环境干扰]]。 单一迁移视角{{无法解释全部偏误|能够解释全部偏误|只能解释语音偏误|只能解释儿童偏误}}。`,'Có chuyển di thật, nhưng không giải thích hết mọi lỗi.'],
+[3,13,'操作流程',`对比分析的操作流程包括[[描写母语与目的语、选择困难项目、比较异同、预测错误]]{{四步|三步|五步|六步}}，帮助教师优先排序教学内容。`,'描写 → 选择 → 比较 → 预测.'],
+[3,15,'局限性',`行为主义[[忽视学习者能动性]]； 结构主义对[[不可比范畴强行对比]]；差异与难点之间[[划等号过于简化]]。`,'Ba hạn chế.'],
+[3,16,'积极影响',`母语迁移只是偏误原因的一种 两种语言相近时{{更容易|更不容易|不可能|不一定会}}发生迁移 [[第一语言可作为交际策略]]`,'Hay bị gài: gần nhau thì dễ chuyển di hơn, không phải khó hơn.']]},
+{o:'Corder (1967) nhìn lỗi theo hướng tích cực: lỗi cho biết trong đầu người học đang có quy tắc gì. Trọng tâm thi là phân biệt 失误 với 偏误, và hai cách phân loại: theo tầng ngôn ngữ (表层特征) hay theo việc người học làm với câu (表层策略).',v:[
+[3,18,'Corder贡献',`{{Corder|Lado|Nemser|Swain}}于1967年发表[[《学习者语言偏误的意义》]]，将错误视为[[洞察内在大纲的窗口]]，开启偏误分析研究。`,'内在大纲 là “chương trình bên trong” của người học.'],
+[3,18,'理论转向',`20世纪60年代末，对比分析因忽视学习者语言系统而受质疑，{{Chomsky|Skinner|Vygotsky|Schumann}}倡导[[以学习者为中心]]，推动偏误分析兴起。`,'Chomsky là lực đẩy lí thuyết.'],
+[3,19,'失误与偏误的界限',`{{失误|偏误|僵化|迁移}}是[[偶发的性能问题，学习者能自行修正]]；偏误是[[系统性的能力缺陷，反映当前中介语规则]]，学习者[[无法自我纠正/能纠正但还会再犯]]。`,'Câu quan trọng nhất của mục này. 性能 đi với 失误, 能力 đi với 偏误.'],
+[3,20,'科德的主要观点2',`※ 第二语言学习者在发展过程中的每个阶段都使用一种特定的语言，这种语言具有{{系统性|随机性|固定性|完整性}}； ※ 第二语言学习者的“特异方言”[[处于变化中，具有不稳定性]]； ※ 第二语言学习者和儿童习得母语者的错误[[没有区别]]，错误都是[[检验假设的手段]]，是一种学习策略，因此，错误是学习过程中的[[必然现象]]；`,'Có hệ thống nhưng vẫn đang thay đổi. Lỗi của người học L2 và của trẻ em đều là cách thử giả thuyết.'],
+[3,21,'偏误分析的积极影响',`第二，偏误分析理论的诞生使得第二语言习得研究[[真正独立]]。`,'Đóng góp cho ngành.'],
+[3,24,'表层特征法',`关注错误在语言系统内部的[[哪一层（音位、形态、句法、语义、词汇）]]出现偏差。`,'表层特征法 = 语言学特征法: hỏi lỗi nằm ở tầng nào.'],
+[3,24,'表层策略法',`关注学习者在表层结构上采取的[[操作策略]]——即学习者在构造句子时所使用的处理手段（省略‑Omission、添加‑Addition、误形‑Mis‑formation、错序‑Mis‑ordering）。`,'Cô gọi là 错序、误加、误代、省略: 添加 = 误加, 误形 = 误代.'],
+[3,25,'前系统偏误',`学习者[[还没有意识到目的语的特定规则]]时发生的偏误，是{{凌乱无序的|很有规律的|可以预测的|完全固定的}}，学习者也不知道为什么选择了这种特定的规则形式；`,'Chưa biết có quy tắc nên lỗi lộn xộn.'],
+[3,25,'系统偏误',`学习者能够发现一些特定的规则，但这些规则[[往往是错的]]，而且学习者{{不能纠正|能够纠正|已经纠正|不必纠正}}错误的规则；`,'Có quy tắc nhưng quy tắc sai.'],
+[3,25,'后系统偏误',`学习者[[了解了正确的规则]]，但在{{运用|理解|记忆|翻译}}时出现了偏误。`,'Biết đúng mà dùng vẫn sai.'],
+[3,28,'偏误来源',`语际迁移、 语内迁移（{{过度泛化|母语干扰|训练迁移|文化休克}}）、 文化迁移、 学习策略、 教学失误。 [[同一错误可能多重交织]]。`,'语际: từ tiếng mẹ đẻ. 语内: từ chính ngôn ngữ đích.'],
+[3,32,'局限',`其[[仅关注错误、忽视正确形式]]，缺乏{{纵向追踪|错误收集|母语对比|教师参与}}，且[[无法捕捉回避策略]]，导致对习得过程了解不完整。`,'Ba hạn chế, rất dễ ra câu chọn đáp án.']]},
+{o:'中介语 là thứ tiếng riêng của người học, nằm giữa tiếng mẹ đẻ và ngôn ngữ đích, có quy tắc riêng và luôn thay đổi. Selinker nêu năm quá trình tạo ra nó và tỉ lệ 5%/95%. Corder nêu 过渡能力 và hai kiểu biến thể, Nemser nêu 近似系统.',v:[
+[4,5,'中介语理论的诞生',`Selinker、Corder、Nemser[[几乎同时提出中介语概念]]，成为早期中介语研究，标志第二语言习得成为独立研究领域。`,'Ba người, cùng thời.'],
+[4,6,'中介语的定义',`第二语言学习者通过所接触到的目的语的材料，在语言发展过程中（任意一点）建构起来的[[语言系统]]。它[[既不同于学习者的母语，也不同于目的语]]，但会逐渐向{{目的语|母语|第三语言|儿童语言}}靠拢。`,'Nên thuộc định nghĩa này.'],
+[4,8,'中介语的特点',`可渗透性 渐变性 {{僵化性|稳定性|完整性|先天性}} 系统性`,'Bốn đặc điểm.'],
+[4,9,'中介语的构成',`母语负迁移造成的成分 对目的语规则过度概括构成的成分 语言训练误导造成的成分 学习策略与交际策略造成的成分 [[目的语的正确形式]]`,'Chú ý: có cả phần đúng, không chỉ có lỗi.'],
+[4,13,'中介语的三大标签',`Selinker提出中介语是[[可观察的言语输出、独立的语言系统、高度结构化的]]，强调其内部规则{{自成体系|来自母语|来自目的语|随机变化}}。`,'可观察、独立、高度结构化.'],
+[4,14,'潜在心理结构与潜在语言结构',`Selinker区分‘潜在心理结构’与‘潜在语言结构’，{{95%|5%|50%|75%}}成人依赖前者，用[[一般认知加工二语]]，仅5%能[[重启类母语机制]]。`,'前者 = 潜在心理结构 (95%). 5% là 潜在语言结构.'],
+[4,15,'过度泛化',`学习者将[[已学规则]]过度应用到其他情境。`,'Dùng quy tắc đã học ở chỗ không áp dụng được.'],
+[4,15,'语言迁移',`学习者将{{母语|目的语|教师|儿童}}规则迁移到目的语中。`,'Nguồn là tiếng mẹ đẻ.'],
+[4,15,'训练迁移',`{{教学方法和内容|母语规则|学习者性格|社会距离}}会影响学习者的中介语形成。`,'Nguồn là cách dạy.'],
+[4,15,'学习策略、交际策略',`学习者为[[简化学习或满足交际需求]]，会采用[[简化、回避]]等策略。`,'Hai quá trình cuối trong năm quá trình.'],
+[4,16,'僵化的定义',`僵化既指学习者在某个阶段[[停滞不前的过程]]，也指[[错误产品的现象]]。`,'Hai mặt: quá trình và kết quả.'],
+[4,16,'僵化的确认',`僵化需通过{{纵向追踪|横向取样|一次测试|自我评价}}才能确认，学习者可能在长期学习中仍无法摆脱某些错误形式。`,'Phải theo dõi lâu dài.'],
+[4,17,'神经因素',`随着年龄增长，大脑的可塑性{{下降|上升|不变|消失}}，学习者对语言规则的调整能力减弱。`,'Nguyên nhân thứ nhất của hóa thạch.'],
+[4,17,'认知因素',`[[认知负荷过重]]可能导致学习者难以继续学习，从而陷入僵化状态。`,'Nguyên nhân thứ hai: quá tải.'],
+[4,17,'社会与情感因素',`[[社会认同和情感过滤]]也会影响学习者的语言学习进程，导致僵化现象。`,'Nguyên nhân thứ ba.'],
+[4,19,'水平变异与垂直变异',`{{垂直变异|水平变异|自由变异|表现变异}}：[[复杂程度的变化]]。 例：母语者同儿童或外国人谈话。 水平变异：[[相同复杂程度上语域的变化]]。 例：母语者遇到老乡改说家乡话。`,'Thuộc luôn cả hai ví dụ, vì đề dễ lấy ví dụ này.'],
+[4,20,'过渡能力的定义',`{{Corder|Nemser|Lado|Ellis}}提出过渡能力是学习者[[当前的心理规则系统]]，通过系统偏误反推其心理语法。`,'过渡能力 = Corder.'],
+[4,22,'Corder的中介语观',`语言学习的起点是具有普遍意义的“基本语法”。 语言学习[[不是线性积累，是有机体的生长]]。 [[假设检验]]使得过渡能力不断变化。 语音是[[母语语音的连续重组]] 句法{{不来自母语|来自母语|来自教师|来自课本}}，而是来自普遍意义的简单代码。`,'语音 từ tiếng mẹ đẻ, 句法 thì không. Dễ bị tráo.'],
+[4,23,'吸纳（intake）',`学习者的{{内在大纲|教学大纲|母语水平|学习动机}}决定的从外在的语言材料中[[真正“吸收的东西”]]。`,'输入 là cái được cung cấp, 吸纳 là cái thật sự vào.'],
+[4,25,'近似系统的定义',`学习者在试图使用目的语时实际运用的[[偏离的语言系统]]。`,'Khái niệm của Nemser.'],
+[4,25,'近似系统',`近似--说明近似系统是以{{目的语|母语|儿童语言|标准语音}}为参照的。`,'“Gần đúng” là gần với ngôn ngữ đích.'],
+[4,28,'三位学者的基本假设',`中介语具有独立性 中介语具有可观察性 中介语具有系统性 中介语具有[[动态发展性]] 中介语具有[[僵化性]] 学习策略和交际策略在中介语中[[不可忽视]]`,'Điểm chung của cả ba người.']]},
+{o:'Các nhà nghiên cứu thập niên 60–70 thấy người học dù ở đâu cũng nắm ngữ pháp theo trình tự gần giống nhau. Krashen lấy ý này làm giả thuyết trình tự tự nhiên: dạy không đảo được trình tự, và học thuộc quy tắc cũng không đổi được nó.',v:[
+[10,11,'习得的顺序与阶段（主要发现）',`正如儿童在习得第一语言时会经历明显的阶段性发展，儿童和成人的二语学习者也会以[[或多或少普遍且固定的方式]]习得二语的语法。该发现{{挑战了|支持了|忽视了|证明了}}行为主义对二语学习的解释以及听说法的教学方法。`,'Bảng trên slide ghi: thời kì 60–70, nghiên cứu Dulay 和 Burt (1973), Cancino、Rosansky 和 Schumann (1978).','img'],
+[1,16,'自然顺序假说',`研究表明，某些语法结构的习得存在[[固定顺序]]，如进行体{{早于|晚于|等于|取代}}完成体，教学[[无法逆转该顺序，但可加速通过]]。`,'Dạy giúp nhanh hơn, không đảo thứ tự.'],
+[6,12,'自然习得顺序',`儿童在习得母语规则和语言项目时遵循一种[[相似的习得顺序]]。`,'Định nghĩa.'],
+[6,12,'克拉申',`不管是母语习得还是第二语言习得，不管是儿童还是成人，不管习得者的文化背景有什么差异，他们都以一种{{可预见的|随机的|因人而异的|由教师决定的}}顺序习得语言规则。`,'Ba lần “不管”: không phụ thuộc loại ngôn ngữ, tuổi, văn hóa.'],
+[6,12,'自然习得顺序的性质',`这种自然习得顺序是[[语言习得系统的 产物]]，是可以预测的，与学习者通过 学习获得的语法知识{{无关|密切相关|完全一致|互相转化}}。`,'Chữ 无关 rất hay bị đổi.'],
+[6,13,'Ellis的质疑',`自然顺序假说主要依靠学习者的语言表现，但是[[不同的语言任务、语言环境会导致不同的语言表现]]，继而产生不同的语言顺序，因此自然顺序假说{{不稳定|非常稳定|完全正确|容易验证}}，不平衡，没有充分的基础`,'Lời phê bình của Ellis.'],
+[6,18,'自然顺序与监控的关系1',`在“{{无监控|有监控|高焦虑|低动机}}”的情形下，学生关注的是[[交流而非语言形式]]，对受试者进行测试时，我们能看到语法词素的自然顺序。`,'Không giám sát thì lộ trình tự thật.'],
+[6,18,'自然顺序与监控的关系3',`使用“监控”会导致自然顺序中“后习得”的项目在排序中{{前移|后移|消失|不变}}，也会出现运用者[[学得但尚未习得]]的项目。`,'Nhờ thuộc quy tắc nên làm đúng cả mục chưa thụ đắc.']]},
+{o:'Krashen nói gọn: ta giỏi ngoại ngữ nhờ 习得 vô thức, không phải nhờ 学习 quy tắc. Muốn 习得 thì cần đầu vào hiểu được, khó hơn một chút (i+1), và tâm trạng thoải mái để bộ lọc cảm xúc thấp. Quy tắc đã học chỉ dùng để kiểm tra lại lời mình nói.',v:[
+[6,4,'习得与学习的定义',`习得是[[无意识的、程序性的知识]]，存储于大脑{{左半球语言区|右半球语言区|左半球非语言区|右半球非语言区}}，用于语言的[[自动加工]]；学习是[[有意识的、陈述性的知识]]，存储于大脑左半球非语言区，用于[[控制性加工]]。`,'Ở trang 5 cô ghi 学习: “左半球（不一定是语言区）”.'],
+[6,4,'习得与学习的功能',`{{习得|学习|监控|输出}}是[[语言理解与生成的主要源头]]，而学习主要用于[[语言输出的监控和调整]]，帮助学习者在必要时修正语法错误。`,'Nguồn chính là 习得.'],
+[6,7,'无接口说：克拉申',`习得的知识与学习的知识是[[两种独立的知识]]，{{无法相互转化|可以相互转化|练习后可以转化|本质上完全相同}}。`,'Quan điểm của Krashen.'],
+[6,8,'强接口说',`{{陈述性知识|程序性知识|隐性知识|习得的知识}}通过重复练习转化为程序性知识，最终达到[[自动化]]。`,'Chiều chuyển: 陈述性 → 程序性.'],
+[6,9,'弱接口说',`显性知识转化为隐性知识需要满足：学习者的[[水平适合]]学习该语言形式；需要[[足够的练习]]； 适当的[[教学支持]]。`,'Ba điều kiện của 弱接口说.'],
+[6,14,'监控假说',`监控是对学习者“{{学习|习得|输入|互动}}”知识的作用或功能而言的。 它是说话者对[[自己所说的语言]]进行检查和控制及用[[有意识学得的语言规则]]监督和检查自己的语言输出。 这种监控可以发生在语言输出[[之前、语言输出期间、语言输出之后]]。`,'Đáp án cho câu “监控的是什么”: 自己的语言输出.'],
+[6,15,'监控的目的',`有意识的学习（knowing about）以及第二语言形式方面的知识，只能用来对[[已习得系统的输出]]进行监控和修改，目的是提高话语的{{准确性|流利性|趣味性|复杂性}}。`,'准确性 chứ không phải 流利性.'],
+[6,16,'监控机制的条件',`监控机制发挥作用需要满足{{三个|两个|四个|五个}}条件： 说话人有[[足够的时间]]、[[注意力集中在语言形式的正确性上]]、说话人[[明确知晓相关语法规则]]。`,'Thiếu một là không giám sát được.'],
+[6,21,'i+1 的定义',`i+1 表示输入材料{{略高于|远高于|等于|略低于}}学习者现有语言水平，是语言习得的关键。输入材料需要具备[[可理解性、有趣相关性、非语法程序安排和足够的输入量]]。`,'Bốn đặc điểm của đầu vào.'],
+[8,27,'i 和 +1',`i 代表[[学习者已经掌握的语言水平]]，+1 表示[[稍微超出该水平的语言结构]]，只有当学习者能够在{{理解|背诵|翻译|监控}}的前提下接触到这些稍高的输入时，语言习得才会发生。`,'Trả lời thẳng hai câu cô nêu: “i” là gì, “+1” là gì. Đoạn này nằm ở bộ slide Vygotsky.'],
+[6,23,'输入与输出的关系',`克拉申认为输出对语言习得只起{{间接作用|直接作用|决定作用|负面作用}}，主要通过促进理解来获得[[更多可懂输入]]。`,'Khác với Swain.'],
+[6,26,'情感过滤的维度',`情感过滤器的强弱取决于{{动机、自信和焦虑|动机、智力和年龄|态度、自信和学能|焦虑、性格和记忆}}三个维度。[[动机越高、自信越强、焦虑越低，情感过滤器越弱，输入越容易进入习得机制]]。`,'Bộ lọc và lượng vào: 反比. Xem thêm hình ở trang 25.'],
+[6,27,'儿童与成人的差异',`儿童因[[低自我意识和高动机]]，情感过滤器{{较低|较高|不存在|不稳定}}；成人可通过[[元认知策略和任务自主选择]]来补偿，降低情感过滤器。`,'Yếu tố ảnh hưởng: tuổi, ý thức về bản thân, chiến lược, quyền chọn nhiệm vụ.'],
+[6,33,'克拉申理论的争议',`克拉申理论被批评为情感过滤[[仅对成人起作用]]，[[只关注输入、不关注输出]]，且术语定义[[不够严密]]。`,'Ba điểm bị phê bình.']]},
+{o:'Long cho rằng nghe hiểu thôi chưa đủ, phải nói chuyện qua lại và thương lượng nghĩa. Từ 1996 ông thêm 注意: tương tác giúp người học để ý chỗ mình khác với ngôn ngữ đích. Lyster và Ranta (1997) chia cách giáo viên sửa lỗi thành sáu loại.',v:[
+[7,5,'输出假说的必要性',`{{斯温|麦克朗|克拉申|舒曼}}：仅靠输入不足以激发学习者对语言形式的精细加工。输出迫使学习者从[[语义加工转向句法加工]]，从而注意到自身语言知识与表达意图之间的差距。`,'斯温 = Swain.'],
+[7,5,'输出的四大功能',`[[提高流利度、触发注意、检验假设、元语言功能]]。`,'Bốn chức năng của đầu ra.'],
+[7,6,'互动假说的核心',`{{麦克朗|斯温|维果斯基|科德}}（Michael Long）提出，[[单纯的可理解输入并非关键]]，关键在于母语者与学习者为了达成‘[[意义协商]]’而进行的互动过程。`,'麦克朗 = Long.'],
+[7,17,'更正性反馈的提出',`Roy Lyster&Leila Ranta于{{1997年|1983年|1967年|2011年}}在《Studies in Second Language Acquisition》期刊上发表了《Corrective Feedback and Learner Uptake: Negotiation of Form in Communicative Classrooms》，首次系统性地提出了[[六种更正性反馈的分类]]。`,'Nhớ tên hai người, năm và số sáu.'],
+[7,17,'更正性反馈',`{{教师对学生语言错误|学生对教师反馈|学生对同伴错误|教师对教材错误}}所做出的反应，目的是[[引导学生注意错误并进行修正]]。`,'Định nghĩa.'],
+[7,18,'显性更正',`教师[[直接、明确地指出学生的错误，并立即提供正确形式]]。例如：学生：我买三个书。教师：不对，“书”的量词用错 了。应该说“三本书”，量词是“本”。`,'Nói sai và cho đáp án.'],
+[7,18,'重述',`教师用正确、自然的形式重新说一遍学生想表达的意思，但{{不明确指出的错误|明确指出的错误|批评学生的错误|重复学生的错误}}。 例如：学生：我吃饭在食堂。教师：哦，你在食堂吃饭。`,'Cho câu đúng nhưng không nói là sai.'],
+[7,19,'要求澄清',`教师通过话语暗示学生的表达有问题，[[导致理解困难，要求学生重新组织语言]]，迫使学生进行思考和自我修正。`,'Câu dấu hiệu: “我没太听明白，你能换个句子说说吗？”'],
+[7,19,'元语言反馈',`教师{{不提供|直接提供|重复|翻译}}正确答案，而是给出关于语言规则的[[元语言知识或提示]]，引导学生利用规则自己发现并纠正错误。`,'Có thuật ngữ ngữ pháp trong lời giáo viên.'],
+[7,20,'诱导',`教师通过三种主要策略引导学生[[自己说出正确形式]]： 1）[[策略性停顿]]：在学生的错误处停顿，用眼神期待TA完成。`,'Hai cách còn lại: 2）提问, 3）要求重组.'],
+[7,21,'重复',`教师用[[升调（表示疑问）或者用重音]]重复学生的{{错误语句|正确语句|母语句子|作业内容}}，以此将学生的注意力聚焦到错误点上。`,'Lặp lại câu sai.'],
+[7,22,'六种反馈的比较',`显性更正和重述效率高，但学生可能只是[[被动接受]]，思考深度不够。 诱导、要求澄清和 元语言反馈更能[[激发学生的认知加工]]`,'Hai loại đầu cho sẵn đáp án, ba loại sau bắt học sinh tự nghĩ.'],
+[7,23,'习取的定义',`习取是指{{学生对反馈|教师对错误|学生对教材|教师对学生}}的直接反应。`,'Uptake là của học sinh.'],
+[7,23,'习取的类型',`学生对更正性反馈的直接反应分为两大基本类型： 1、[[修正]] 2、[[仍需修正]]。`,'Bốn dạng 修正: 重复、融入、自我修复、同伴修复. Sáu dạng 仍需修正: 承认、同误再现、新误产出、偏离目标、犹豫、部分修正.'],
+[7,24,'融入',`学生不仅重复了正确形式，还将其[[融入到一个新的、更长的句子]]中。`,'Dạng 修正 tốt hơn lặp lại.'],
+[7,25,'同伴修复',`错误学生的{{同学|老师|家长|朋友}}代替他给出了正确形式。`,'Vẫn tính là 修正.'],
+[7,26,'承认',`学生仅仅[[承认错误，但不尝试修正]]，或只简单地回答“是”或“不是”。`,'Thuộc 仍需修正.'],
+[7,28,'部分修正',`学生只修正了多个错误中的[[一个]]。`,'Thuộc 仍需修正, không phải 修正.'],
+[7,30,'早期互动假说（1980s-1990s初）：描述性模型',`核心主张：意义协商 → 提供{{可理解输入|可理解输出|显性规则|情感支持}} → 促进语言习得。`,'Bản đầu là mô hình mô tả.'],
+[7,30,'后期互动假说（1996年后）：认知解释性模型',`核心主张：意义协商 → 引导“{{注意|记忆|模仿|监控}}” → 促进语言习得。（[[信息加工理论]]）`,'Bản sau là mô hình giải thích.'],
+[7,31,'注意的作用',`‘注意’是[[连接互动环境与语言习得的内在认知桥梁]]。互动和反馈的作用是引导学习者注意到其[[中介语与目的语之间的差距]]。`,'Hình ảnh “cây cầu”.']]},
+{o:'Vygotsky cho rằng con người học qua giao tiếp trước, sau đó mới biến thành của mình (内化). Vùng phát triển gần (ZPD) là khoảng cách giữa việc tự làm được và việc làm được khi có người giúp. 支架 là sự giúp đỡ tạm thời trong vùng đó và sẽ rút dần.',v:[
+[8,4,'学习始于交往',`学习首先在{{人际层面|个体内部|书本知识|生理机能}}发生，儿童通过与他人[[语言交往、合作活动]]获得新知。`,'Ngoài trước, trong sau.'],
+[8,4,'文化工具重要性',`{{语言|图像|数字平台|计算机}}尤其重要，它是[[思维的组织者]]。`,'Công cụ quan trọng nhất.'],
+[8,10,'最近发展区（ZPD）',`ZPD 是学习者[[实际发展水平]]（在没有帮助时能够独立完成的任务）与[[潜在发展水平]]（在更有经验的伙伴帮助下能够完成的更高层次任务）之间的{{差距|总和|平均水平|相同部分}}。`,'Nên thuộc nguyên câu.'],
+[8,11,'ZPD动态性',`ZPD 随[[任务类型、情绪状态、合作伙伴]]而{{变化|消失|固定|重复}}。`,'Không cố định.'],
+[8,12,'任务设计的原则',`任务设计：学生{{独立水平|潜在水平|母语水平|平均水平}}之上、[[潜在水平之下]]。`,'Nằm giữa hai mức.'],
+[8,14,'支架（Scaffolding）',`支架是指在 ZPD 内，[[教师或更有经验的同伴]]提供的{{临时、可调节|永久、不变|随机、无序|书面、统一}}的帮助，帮助学习者完成本来超出其独立能力的任务。 支架的关键特征是[[渐进撤除]]：随着学习者能力的提升，支架会逐步淡化，直至完全撤除，使学习者能够独立完成任务，这一过程即为[[内化]]。`,'Ba từ cần nhớ: 临时, 可调节, 渐进撤除.'],
+[8,15,'支架的形式',`[[语言提示]]：教师通过提问、复述、解释关键概念来引导学生思考。 [[模型示范]]：教师先完整演示一次任务（如完整的对话或写作范文），学生随后模仿并逐步加入自己的元素。 [[结构化任务]]：提供任务框架，如写作提纲、对话脚本、思维导图模板，帮助学生组织语言。 [[情感支持]]：通过鼓励、肯定、减轻焦虑等方式提升学生的学习动机和自信心。`,'Bốn dạng, nhớ kèm ví dụ.'],
+[8,16,'支架的撤除时机',`支架的撤除时机依据{{学生即时表现|教师教学计划|教材进度|考试成绩}}而非教师教学计划。`,'Dễ bị đảo hai vế.'],
+[8,19,'内化',`内化是指通过社会交互获得的[[外部语言和工具]]，逐渐转化为{{个体内部|社会群体|教师教学|外部环境}}的认知结构。`,'Từ ngoài vào trong.'],
+[8,19,'内部对话（自我言语）',`学习者在思考或解决问题时，以自我言语的形式进行[[自我调节]]。自我言语是内化的{{显性表现|隐性表现|最终结果|主要障碍}}`,'Tự nói nhỏ khi nghĩ.'],
+[8,28,'ZPD 和 i+1：关注点不同',`{{ZPD|i + 1|监控|僵化}}关注学习者[[本人的认知发展]]（包括情感、动机、社会身份）。`,'i + 1 thì quan tâm độ khó của hình thức ngôn ngữ.'],
+[8,31,'两者的共通点',`都强调“[[略高于当前水平]]”‍的学习空间。`,'Điểm giống nhau.']]},
+{o:'Schumann hỏi vì sao Alberto sống ở Mỹ mà tiếng Anh không tiến bộ. Câu trả lời: anh ở xa cộng đồng bản ngữ cả về xã hội lẫn tâm lí, nên ít tiếp xúc và ít đầu vào. Cần thuộc đủ 8 yếu tố xã hội, 4 yếu tố tâm lí, và chiều nào có lợi.',v:[
+[9,5,'研究缘起',`{{1973 年|1957 年|1967 年|1997 年}}，Schumann 与同事对 [[6 位]]在美国自然状态下习得 英语的母语为[[西班牙语]]的移民做了 [[10 个月]]纵向追踪。 ● Alberto 属{{工人移民|技术移民|留学生|难民}}群体；其余 5 位属技术移民群体。`,'Toàn số liệu, dễ bị đổi.'],
+[9,6,'Alberto',`10 个月追踪期内，英语长期停滞于{{洋泾浜|母语者|高级|双语}}水平：省略屈折 形态、语序固定、词汇贫乏、错误长期不改。`,'洋泾浜 là tiếng pha, đơn giản hóa.'],
+[9,8,'三种可能解释',`舒曼列出三种可能解释：①认知能力问题；②年龄问题；③学习者与目的语群体之间的[[社会距离和心理距离问题]]。 ● 认知能力测试结果{{排除了前两种可能|证实了前两种可能|只排除了年龄问题|排除了第三种可能}}。`,'Còn lại nguyên nhân thứ ba.'],
+[9,10,'三条核心理论假设',`① 二语习得只是[[文化适应的一部分]]；学习者始终处于[[文化适应连续体]]中，而非“适应／不适应”二元状态。 ② 文化适应程度在某种程度上决定目的语习得水平（理想状态下{{正相关|负相关|不相关|完全相等}}）。 ③ 文化适应由社会距离与心理距离共同决定，其中{{社会距离|心理距离|地理距离|语言距离}}占更重要地位——社会因素也会影响心理因素。`,'Ba giả thuyết cốt lõi.'],
+[9,15,'什么是社会距离',`社会距离是第二语言学习者[[群体和目的语群体]]之 间的关系，它影响两群体的接触程度；距离越远接触{{越少|越多|越深|越好}}，越不利于习得。`,'Quan hệ giữa hai nhóm.'],
+[9,15,'社会距离八项因素',`[[社会主导 融入策略 封闭程度 凝聚性 群体大小 文化相似性 态度 预计居留时间]]`,'Thuộc đủ tám.'],
+[9,16,'①社会主导',`{{平等|主导|从属|竞争}}有利；[[主导／从属不利]] 例：法国人学英语（平等）；印第安人学英语（从属）`,'Ngang hàng là tốt nhất.'],
+[9,16,'②融入策略',`{{同化＞适应＞保留|适应＞同化＞保留|保留＞适应＞同化|同化＞保留＞适应}}`,'Thứ tự từ có lợi đến bất lợi.'],
+[9,16,'③封闭程度',`共享设施{{越多|越少|越贵|越远}}越有利（唐人街反之）`,'Phố người Hoa là ví dụ ngược lại.'],
+[9,16,'④凝聚性',`内部{{松散|抱团|团结|封闭}}有利，[[抱团不利]]`,'Nhóm mình gắn quá chặt thì không tốt.'],
+[9,17,'⑤群体大小',`小＋凝聚性低[[有利]]； 大且抱团易[[内部自足]]`,'Nhóm nhỏ có lợi.'],
+[9,17,'⑥文化相似性',`{{越相似|越不同|越古老|越复杂}}越有利 （英国人学法语较易）`,'Gần nhau dễ học.'],
+[9,17,'⑦态度',`对目的语群体[[正面有利]]`,'Yếu tố xã hội, không phải tâm lí.'],
+[9,17,'⑧预计居留时间',`{{长期|短期|临时|假期}}有利，短期不利`,'Ở lâu thì có lợi.'],
+[9,18,'三种融入策略',`[[同化]]：放弃原有、全盘接受 → 接触最多，效果最好 [[适应]]：保留原有、也接纳新文化 → 次之，接触越多越好 [[保留]]：固守原有、拒绝新文化 → 距离最大，效果最差 舒曼：融入策略{{并非|就是|一定是|永远是}}习得成功的必要条件`,'Chú ý câu cuối.'],
+[9,20,'什么是心理距离',`四项：[[语言休克、文化休克、学习动机、语言疆界渗透性]]。`,'Thuộc đủ bốn.'],
+[9,20,'①–② 项心理距离',`①语言休克：[[怕说错、羞于张口]]； 程度越高越{{不利|有利|自然|普遍}} ②文化休克：[[熟悉规则失效、焦虑]]；越短越轻越有利`,'Sốc càng nhẹ càng tốt.'],
+[9,21,'③–④ 心理距离',`③学习动机 {{融合型|工具型|考试型|被动型}}（想交往、认同文化）[[较有利]]； 工具型（考试、求职）[[次之]]； 源自 Gardner／Lambert ④语言疆界渗透性 ego permeability 能否打开屏障、开放接受输入； 早期易渗透，后期易僵化`,'融合型 tốt hơn 工具型.'],
+[9,25,'两个经典反例',`反例一：军方强化教学否定文化适应是习得成功 的{{必要条件|充分条件|唯一结果|主要障碍}}；反例二：夏威夷日本画家否定文化适应[[充分保证习得成功]]。`,'Một phản ví dụ bác “cần”, một phản ví dụ bác “đủ”.']]},
+{o:'普遍语法 nói con người sinh ra đã có sẵn ngữ pháp trong đầu. 涌现论 nói ngược lại: ngữ pháp mọc lên dần từ việc nghe và dùng nhiều. Lí thuyết hệ thống động (DST) xem ngôn ngữ như một hệ phức tạp luôn thay đổi, tiến lùi khó đoán, và dao động là dấu hiệu sắp tiến bộ.',v:[
+[10,8,'Chomsky的理论',`Chomsky提出语言习得机制LAD与普遍语法UG，指出人类{{天生|后天|通过模仿|通过训练}}具备[[抽象语法规则能力]]，语言[[不是习惯而是规则生成]]。`,'Bác bỏ chủ nghĩa hành vi.'],
+[10,18,'什么是涌现论？',`涌现论：一种源自[[复杂科学和认知科学]]的理论，它{{挑战了|继承了|证明了|支持了}}传统的“[[规则-演绎]]”语言观。`,'Nền tảng và lập trường.'],
+[10,18,'涌现论的语言观',`语言的复杂系统（如语法、句法）[[并非由先天、抽象的逻辑规则生成]]，而是从人脑这个复杂的自适应系统，在大量接触和使用语言的过程中，通过基本的认知能力（如[[模式识别、频率统计、类比推理]]）{{自下而上|自上而下|由外到内|从难到易}}地“涌现”出来的。`,'自下而上: từ ví dụ lên quy luật.'],
+[10,20,'知识来源：普遍语法',`{{先天内置|后天习得|教师传授|社会约定}}，由“[[语言习得装置]]”提供`,'Bẩm sinh.'],
+[10,20,'知识来源：涌现论',`{{后天习得|先天内置|基因决定|母语转移}}，源于[[语言使用和一般认知能力]]`,'Do dùng mà có.'],
+[10,20,'学习过程：普遍语法',`{{演绎|归纳|模仿|背诵}}：用内在规则去理解和生成句子`,'Từ quy tắc ra câu.'],
+[10,20,'学习过程：涌现论',`{{归纳|演绎|监控|翻译}}：从大量实例中抽象出[[模式和概率]]`,'Từ câu ra quy luật.'],
+[10,20,'语言本质',`一套[[形式化的代数规则系统]] | 一个基于经验的、由[[构式]]组成的清单库`,'Vế trước là 普遍语法, vế sau là 涌现论.'],
+[10,21,'涌现论与中介语',`在二语习得中，涌现论认为，学习者的中介语系统是一个[[动态发展的、自组织的]]语言系统。 流利和准确不是靠应用规则“{{算|长|听|写}}”出来的，而是从大量练习中“长”出来的。`,'“Tính” ra hay “mọc” ra.'],
+[11,4,'DST起源',`动态系统理论起源于{{数学与物理学|心理学与教育学|语言学与文学|医学与生物学}}，广泛应用于经济学、气象学等领域，20世纪末被引入应用语言学，为二语习得研究带来全新视角。`,'Nguồn gốc ngoài ngôn ngữ học.'],
+[11,6,'语言作为复杂系统',`第二，语言的历时变化是{{非线性|线性|静态|固定}}的。`,'Không theo đường thẳng.'],
+[11,6,'语言作为复杂系统（初始状态）',`第四，语言对[[初始状态具有敏感性]]。`,'Khởi đầu khác một chút, kết quả có thể khác nhiều.'],
+[11,8,'动态系统理论看石化',`石化是{{暂时的|永久的|必然的|先天的}}[[吸态]]`,'Theo DST. Bộ 1 lại định nghĩa 石化 là dừng vĩnh viễn, nên xem câu hỏi nói theo lí thuyết nào.'],
+[11,10,'塞林格中介语理论',`一系列{{照片|录音|地图|公式}}（如初级阶段、中级阶段、高级阶段）。`,'DST là 高清摄影机.'],
+[11,11,'实时性动态',`中介语理论的动态是{{阶段性的|实时的|随机的|线性的}}。`,'DST là 实时、持续不断.'],
+[11,12,'“变异”是发展的引擎',`动态系统理论：变异是发展的{{前兆和驱动力|障碍和负担|误差和噪音|终点和结果}}。当一个子系统即将发生质变（如习得一个新结构）时，变异会[[急剧增加]]。`,'Đúng sai thất thường là sắp tiến bộ.'],
+[11,14,'吸态',`指系统倾向于停留的[[相对稳定状态]]。比如，一个学习者长期、稳定地使用某种错误的语法结构，这就是一个“吸态”。它非常顽固，但{{并非永久不变|永久不变|容易改变|无法形成}}。`,'Cứng đầu nhưng vẫn đổi được.'],
+[11,14,'相位转移',`指系统从一个吸态[[跳跃到另一个吸态]]的{{质变|量变|停滞|重复}}过程。`,'Đổi về chất.'],
+[11,7,'磨蚀',`磨蚀≠“遗忘”或“删除” 磨蚀=“[[重组]]”或“[[再规划]]” 大脑神经通路结构性微弱变化 “磨蚀顺序假设”：{{最后|最先|经常|偶然}}习得的语言项目，最先磨蚀`,'Học sau cùng thì mất trước.']]}];
+// Sinh bài tập từ nguyên văn: mỗi từ khóa đỏ ra một câu 选择 và một câu 判断
+const src=(p)=>`Nguyên văn, bộ ${p[0]} trang ${p[1]}: `,full=s=>s.replace(/\{\{([^|}]*)[^}]*\}\}/g,'$1').replace(/\[\[|\]\]/g,'');
+const VQ=[];{let k=0;const NOJ=[5,12,22,36,40,42,55,56,66,82,87,96];V.forEach((t,i)=>t.v.forEach(p=>{const parts=p[3].split(/(?<=。)|(?= ● )|(?=[①②③④] ?\{\{)/);for(const s of parts){const ms=[...s.matchAll(/\{\{([^}]*)\}\}/g)];ms.forEach(m=>{const o=m[1].split('|'),put=w=>full(s.slice(0,m.index)+w+s.slice(m.index+m[0].length)).replace(/^[ ●※]+/,'').trim(),h=`【${p[2]}】`,x=src(p)+put('<u>'+o[0]+'</u>');
+VQ.push({id:'xv'+k,t:i+1,k:'选择题',q:h+put('（　）'),o,a:0,x,v:1});
+if(!NOJ.includes(k)){const f=k%5<3;VQ.push({id:'jv'+k,t:i+1,k:'判断对错',q:h+put(f?o[1]:o[0]),o:['对','错'],a:f?1:0,x,v:1})}k++})}}))}
+const $=i=>document.getElementById(i),v=$('v');
+const Q=[...J.map((j,i)=>({id:'j'+i,t:j[0],k:'判断对错',q:j[1],o:['对','错'],a:j[2]?0:1,x:j[3],g:j[4]})),...X.map((x,i)=>({id:'x'+i,t:x[0],k:'选择题',q:x[1],o:x[2],a:0,x:x[3]})),...VQ];
+// Tình huống. G: nhóm [mục, tên, bản chất, [[dấu hiệu, kết luận]], bẫy]
+const G=[
+{t:2,n:'失误 / 偏误 / 错误',o:'Khác nhau ở chỗ <b>người học có quy tắc đúng trong đầu hay chưa</b>, không phải ở câu sai trông thế nào. Cùng một câu sai có thể là 失误 hoặc 偏误.',r:[
+['Mệt, vội, căng thẳng; nói xong tự sửa ngay; chỉ sai một lần','<u>失误</u>（性能问题，偶发）'],
+['Lặp lại nhiều lần; không tự nhận ra; được sửa rồi hôm sau vẫn sai','<u>偏误</u>（能力缺陷，系统性）'],
+['Đề không cho bối cảnh, chỉ nói “学习者说……”','Thường hiểu là <u>偏误</u>, rồi hỏi tiếp loại hoặc nguồn']],
+b:'错误 là từ chung, gồm cả hai. Slide cũng dùng 错误 theo nghĩa chung này. Ví dụ “我吃饭了今天”: nếu câu hỏi bắt chọn 偏误 hay 失误 mà có chi tiết “说完马上改口” thì là 失误; có chi tiết “每次都这样说” thì là 偏误. Nếu hỏi loại lỗi thì là 错序, vì 今天 phải đứng trước động từ.'},
+{t:2,n:'省略 / 误加 / 误代 / 错序',o:'So câu sai với câu đúng, xem <b>phải làm gì để sửa</b>. Thao tác sửa cho biết loại lỗi.',r:[
+['Phải thêm chữ: 我学校学习 → 我<b>在</b>学校学习','<u>省略</u>'],['Phải bỏ chữ: 我是很高兴 → 我很高兴','<u>误加</u>（添加）'],
+['Phải thay chữ: 三<b>个</b>书 → 三<b>本</b>书','<u>误代</u>（误形）'],['Đủ chữ, chỉ đổi chỗ: 我吃饭在食堂 → 我在食堂吃饭','<u>错序</u>']],
+b:'三个书 là 误代 vì có lượng từ nhưng sai. 三书 mới là 省略 vì thiếu lượng từ. Đây là 表层策略法; còn hỏi lỗi thuộc 语音, 词汇 hay 句法 thì là 语言学特征法.'},
+{t:2,n:'前系统 / 系统 / 后系统偏误',o:'Hỏi: <b>người học đã có quy tắc chưa, và quy tắc đó đúng hay sai?</b>',r:[
+['Lúc nói thế này lúc nói thế khác, không giải thích được vì sao','<u>前系统</u>: chưa có quy tắc'],['Sai đều đặn cùng một kiểu, giải thích được nhưng quy tắc sai','<u>系统</u>: có quy tắc, nhưng sai'],
+['Biết quy tắc đúng, khi dùng vẫn sai','<u>后系统</u>: có quy tắc đúng, chưa thuần thục']],
+b:'后系统偏误 trông rất giống 失误. Nhìn vào các đáp án: nếu là ba giai đoạn thì chọn 后系统; nếu là cặp 失误/偏误 thì xét có tự sửa ngay không.'},
+{t:2,n:'全局错误 / 局部错误',o:'Hỏi: lỗi làm hỏng <b>khung của cả câu</b> hay chỉ một <b>từ, một cụm</b>?',r:[
+['Trật tự thành phần, từ nối, mệnh đề','<u>全局</u>'],['Lượng từ, số ít số nhiều, mạo từ, thời','<u>局部</u>']],
+b:'错序 (đảo trật tự) và 全局 không loại trừ nhau: đó là hai cách phân loại khác nhau cho cùng một câu.'},
+{t:2,n:'Nguồn của 偏误',o:'Hỏi: quy tắc sai đến từ <b>đâu</b>? Tiếng mẹ đẻ, chính ngôn ngữ đích, văn hóa, mẹo của người học, hay lớp học?',r:[
+['Câu sai giống cách nói của tiếng mẹ đẻ','<u>语际迁移</u>（母语负迁移）'],['Học một quy tắc tiếng Trung rồi dùng quá phạm vi','<u>语内迁移</u>（过度泛化）'],
+['Từ ngữ đúng nhưng ứng xử theo văn hóa nước mình','<u>文化迁移</u>'],['Tránh dùng, nói đơn giản đi, dịch từng chữ, đoán','<u>学习策略</u>'],['Thầy cô hoặc giáo trình giải thích chưa rõ','<u>教学失误</u>']],
+b:'语际 là giữa hai ngôn ngữ, 语内 là bên trong ngôn ngữ đích. Không biết tiếng mẹ đẻ của người học thì chưa đủ căn cứ kết luận 语际迁移.'},
+{t:1,n:'强势说 / 弱势说, 正迁移 / 负迁移',o:'强弱 khác ở <b>thời điểm</b>: trước khi có lỗi hay sau khi có lỗi. 正负 khác ở <b>tác dụng</b>: giúp hay cản.',r:[
+['Chưa dạy đã liệt kê lỗi sẽ xảy ra','<u>强势说</u>（预测）'],['Thu bài, thấy lỗi, rồi mới so với tiếng mẹ đẻ','<u>弱势说</u>（事后解释）'],
+['Hai tiếng giống nhau nên học nhanh','<u>正迁移</u>'],['Né 把字句 nên không thấy lỗi','<u>回避</u>: khác biệt mà không ra lỗi']],
+b:'Không thấy lỗi không có nghĩa là đã học được. 对比分析 dự đoán hụt, còn 偏误分析 thì không bắt được 回避.'},
+{t:3,n:'中介语: 僵化, U形, biến dị',o:'Hỏi ba điều: <b>dừng tạm hay dừng hẳn</b>, <b>đổi độ khó hay đổi phong cách</b>, <b>biến đổi có lí do hay ngẫu nhiên</b>.',r:[
+['Nhiều năm theo dõi, học tiếp vẫn không đổi','<u>僵化（石化）</u>: 永久性'],['Đứng yên một thời gian rồi tiến tiếp','<u>固化</u>: 暂时性'],
+['Đúng, rồi sai, rồi lại đúng','<u>U形行为</u>'],['Nói đơn giản đi với trẻ em, người nước ngoài','<u>垂直变异</u>'],['Gặp đồng hương đổi sang tiếng quê','<u>水平变异</u>'],
+['Trang trọng khác thân mật, có thể dự đoán','<u>系统变异</u>（语境变异）'],['Cùng ngữ cảnh mà lúc A lúc B','<u>自由变异</u>'],['Mệt, căng thẳng, lỡ lời','<u>表现变异</u>']],
+b:'Một bài kiểm tra không đủ để kết luận 僵化, phải 纵向追踪. 表现变异 chính là phạm vi của 失误.'},
+{t:4,n:'习得顺序',o:'Hỏi: chi tiết ủng hộ <b>thứ tự có sẵn bên trong</b>, hay cho thấy thứ tự <b>thay đổi theo nhiệm vụ</b>?',r:[
+['Tiếng mẹ đẻ khác nhau mà học được theo cùng thứ tự','ủng hộ <u>自然顺序假说</u>'],['Đổi thứ tự dạy mà thứ tự học được không đổi','<u>教学不能逆转顺序</u>'],['Nói tự do ra một thứ tự, làm bài ngữ pháp ra thứ tự khác','<u>Ellis 的质疑</u>; Krashen giải thích bằng 监控']],
+b:'Dạy học có thể giúp đi nhanh hơn, nhưng không đảo được thứ tự.'},
+{t:5,n:'Krashen: 5 giả thuyết',o:'Tìm chi tiết nói về <b>ý thức</b>, <b>thời gian</b>, <b>độ khó</b> hay <b>tâm trạng</b>.',r:[
+['Nói đúng mà không giải thích được quy tắc','<u>习得</u>'],['Thuộc quy tắc, làm bài đúng, nói vẫn sai','<u>学习</u>'],
+['Dừng lại, dùng quy tắc để kiểm tra lời mình','<u>监控</u>: cần 时间 + 注意形式 + 知道规则'],['Khó hơn một chút, nhờ ngữ cảnh vẫn hiểu','<u>i+1</u>'],['Hiểu bài nhưng sợ, chán, thiếu tự tin nên không vào','<u>情感过滤高</u>']],
+b:'Đối tượng được giám sát là <b>lời nói của mình</b>; quy tắc đã học chỉ là công cụ. Theo Krashen, 学习 không biến thành 习得.'},
+{t:6,n:'意义协商: ai hỏi về điều gì',o:'Hỏi: người nói đang kiểm tra <b>mình hiểu người ta</b> hay <b>người ta hiểu mình</b>?',r:[
+['“你的意思是……？”','<u>确认核实</u>: tôi hiểu bạn đúng chưa'],['“明白了吗？”','<u>理解核实</u>: bạn hiểu tôi chưa'],['“能不能再说一遍？”','<u>要求澄清</u>'],['“然后呢？为什么？”','<u>引导性提问</u>'],
+['吝啬就是小气','<u>重组</u>: đổi cách nói của chính mình'],['“看书”，“是的，你在图书馆看书”','<u>扩展</u>: thêm thông tin']],
+b:'确认 là về lời của đối phương, 理解 là về lời của mình.'},
+{t:6,n:'Sáu loại 更正性反馈',o:'Hai câu hỏi: thầy cô có <b>đưa đáp án đúng</b> không, và có <b>nói rõ là sai</b> không?',r:[
+['Nói “不对” và đưa câu đúng','<u>显性更正</u>'],['Đưa câu đúng, không nói là sai','<u>重述</u>'],['Không đưa đáp án, nói không hiểu, mời nói lại','<u>要求澄清</u>'],
+['Không đưa đáp án, gợi ý quy tắc','<u>元语言反馈</u>'],['Không đưa đáp án, bỏ lửng câu, đặt câu hỏi, bảo nói lại cách khác','<u>诱导</u>'],['Nhắc lại y nguyên câu sai, lên giọng','<u>重复</u>']],
+b:'Chỉ 显性更正 và 重述 cho sẵn đáp án. 重述 nhắc lại câu <b>đúng</b>, 重复 nhắc lại câu <b>sai</b>.'},
+{t:6,n:'习取: phản ứng của học sinh',o:'Hỏi: cuối cùng dạng đúng <b>đã được nói ra chưa, và ai nói</b>?',r:[
+['Lặp lại đúng câu của thầy cô','修正: <u>重复</u>'],['Đưa dạng đúng vào câu mới dài hơn','修正: <u>融入</u>'],['Tự nói ra dạng đúng','修正: <u>自我修复</u>'],['Bạn khác nói hộ','修正: <u>同伴修复</u>'],
+['Chỉ “哦”, “是的”','仍需修正: <u>承认</u>'],['Sai y như cũ','仍需修正: <u>同误再现</u>'],['Sang lỗi khác','仍需修正: <u>新误产出</u>'],['Sửa một lỗi, còn một lỗi','仍需修正: <u>部分修正</u>']],
+b:'重复 xuất hiện ở cả ba bảng: 意义协商, 更正性反馈, 习取. Xem người lặp lại là ai và lặp lại câu đúng hay sai.'},
+{t:7,n:'ZPD, 支架, 内化 và i+1',o:'ZPD là <b>khoảng cách</b>, 支架 là <b>sự giúp đỡ tạm thời</b>, 内化 là <b>kết quả</b> biến cái bên ngoài thành của mình.',r:[
+['Tự làm được 60, có người giúp làm được 85','khoảng giữa là <u>最近发展区</u>'],['Cho khung câu, thẻ từ rồi bỏ dần','<u>支架</u>（渐进撤除）'],['Khích lệ, giảm lo lắng','<u>情感支架</u>'],
+['Tự nói thầm để giải quyết vấn đề','<u>内部对话</u>, dấu hiệu của 内化'],['Chỉ nghe hoặc đọc tài liệu hơi khó, không ai giúp','<u>i+1</u>, không phải ZPD']],
+b:'Có người giúp và tương tác thì nghĩ tới ZPD. Chỉ có tài liệu đầu vào thì nghĩ tới i+1. 支架 rút theo biểu hiện của học sinh, không theo giáo án.'},
+{t:8,n:'Schumann: xếp chi tiết vào yếu tố',o:'Hỏi: chi tiết nói về <b>quan hệ giữa hai nhóm</b> hay về <b>tâm lí một người</b>?',r:[
+['Ở riêng, học riêng, ăn riêng với người bản ngữ','社会: <u>封闭程度</u>'],['Trong nhóm chơi chặt với nhau, chỉ nói tiếng mẹ đẻ','社会: <u>凝聚性</u>'],['Bỏ, giữ hay dung hòa văn hóa cũ','社会: <u>融入策略</u>'],['Ở lại bao lâu','社会: <u>预计居留时间</u>'],
+['Sợ nói sai, xấu hổ không dám mở miệng','心理: <u>语言休克</u>'],['Thói quen cũ không còn dùng được, lo lắng','心理: <u>文化休克</u>'],['Học để kết bạn / học để thi','心理: <u>融合型 / 工具型动机</u>']],
+b:'同化 là bỏ văn hóa cũ; 适应 là giữ cả hai; 保留 là từ chối văn hóa mới. Lính học cấp tốc bác bỏ “cần”; họa sĩ Nhật ở Hawaii bác bỏ “đủ”.'},
+{t:9,n:'普遍语法 / 涌现论 / 动态系统',o:'Hỏi: ngôn ngữ <b>có sẵn</b>, <b>đúc ra từ việc dùng</b>, hay đang được nhìn như <b>một hệ thống biến động</b>?',r:[
+['Trẻ nghe ít mà nói được vô số câu mới','<u>普遍语法</u>（先天、演绎）'],['Nghe nhiều mẫu, tự rút ra quy luật','<u>涌现论</u>（后天、归纳）'],['Mắc lâu ở một dạng sai','<u>吸态</u>'],['Bỗng nhảy từ dạng cũ sang dạng mới','<u>相位转移</u>'],
+['Lâu không dùng nên yếu đi','<u>磨蚀</u>: tổ chức lại, không phải xóa']],
+b:'Dao động tăng mạnh theo DST là dấu hiệu sắp phát triển, không phải tiếng ồn. Bộ 11 coi 石化 là 吸态 tạm thời, còn bộ 1 gọi là 永久性: xem câu hỏi đang nói theo lí thuyết nào.'}];
+// [mục, tình huống, đúng?, giải thích]
+const JC=[
+[2,'学生赶着交作业，把“我明天去北京”说成“我昨天去北京”，说完立刻自己改了过来。这属于偏误。',0,'Tự sửa ngay, chỉ một lần: <u>失误</u>.'],
+[2,'某学生每次都说“我吃饭了今天”，老师纠正后第二天仍然这样说。这属于偏误。',1,'Lặp lại, sửa rồi vẫn sai: có hệ thống, nên là <u>偏误</u>.'],
+[2,'只看“我吃饭了今天”这一个句子，不知道说话人能否自我纠正，也能确定它是失误。',0,'Một câu đơn lẻ chưa đủ. 失误 cần dấu hiệu <u>偶发、能自行修正</u>.'],
+[2,'汉语母语者说绕口令时把“粉红凤凰”说错了，这反映了他的语言能力有缺陷。',0,'Đây là <u>失误</u>, vấn đề 性能 chứ không phải 能力. Ví dụ ở slide bộ 3, trang 19.'],
+[2,'“我学校学习”缺少介词“在”，按表层策略法属于省略。',1,'Phải thêm 在 mới đúng: <u>省略</u>.'],
+[2,'“我买三个书”缺少量词，所以属于省略。',0,'Có lượng từ 个 nhưng sai, phải thay bằng 本: <u>误代</u>. “我买三书” mới là 省略.'],
+[2,'“我吃饭在食堂”按表层策略法属于错序。',1,'Đủ chữ, chỉ sai vị trí: <u>错序</u>.'],
+[2,'“我见面他”和“我结婚他”如果只补上“跟”而不调整位置，就能变成正确的句子。',0,'Phải nói 我<u>跟他</u>见面: vừa thêm 跟 vừa đổi vị trí. Một câu có thể có nhiều lỗi.'],
+[2,'学生今天说“我饭吃”，明天说“饭我吃”，后天说“我吃饭”，自己也说不出理由。这是系统偏误。',0,'Lộn xộn, không có quy tắc: <u>前系统偏误</u>.'],
+[2,'学生解释说“过去的事情都要加‘了’”，因此总是说“我昨天很高兴了”。这是系统偏误。',1,'Có quy tắc, dùng đều, nhưng quy tắc sai: <u>系统偏误</u>.'],
+[2,'学生能准确讲出“把”字句的规则，但说话时仍会用错。这属于前系统偏误。',0,'Đã biết quy tắc đúng: <u>后系统偏误</u>.'],
+[2,'把“因为下雨，所以我没去”说成“虽然下雨，所以我没去”，属于局部错误。',0,'Dùng sai từ nối, hỏng quan hệ giữa hai vế: <u>全局错误</u>.'],
+[2,'英语学习者说“three book”，漏了复数标记，属于局部错误。',1,'Lỗi số nhiều trong một cụm từ: <u>局部错误</u>.'],
+[2,'学生学了“们”表示复数以后，说出“三个学生们”。如果原因是把“们”的规则用得过宽，就属于语际迁移。',0,'Dùng quá phạm vi một quy tắc của tiếng Trung: <u>语内迁移（过度泛化）</u>.'],
+[1,'老师在上课之前比较越南语和汉语的定语语序，预测学生会说“书我的”。这体现了强势说的思路。',1,'Đoán lỗi trước khi xảy ra: <u>强势说</u>.'],
+[1,'学生作文里没有一个“把”字句错误，这说明他们已经掌握了“把”字句。',0,'Có thể họ <u>回避</u>. Không có lỗi không chứng minh là đã học được.'],
+[1,'越南学生因为越南语有大量汉越词而较快记住“注意”“准备”等词，这是正迁移。',1,'Tiếng mẹ đẻ giúp học nhanh: <u>正迁移</u>.'],
+[3,'学生某个错误连续三个星期没有变化，教师就可以断定它已经僵化。',0,'Ba tuần có thể chỉ là <u>固化</u>. 僵化 phải xác nhận bằng <u>纵向追踪</u>.'],
+[3,'学习者先说 went，后来说 goed，最后又说 went。这符合U形行为。',1,'正确 → 削弱 → 正确.'],
+[3,'教授给五岁的孩子讲科学时用了很简单的句子，这属于水平变异。',0,'Độ phức tạp thay đổi: <u>垂直变异</u>. Slide bộ 4, trang 19 lấy ví dụ nói với trẻ em.'],
+[3,'同一个学生在口语作业和正式面试中使用“把”字句的频率不同，这说明中介语随语境变化。',1,'Ví dụ của slide bộ 4, trang 30: <u>系统变异</u>, loại ngữ cảnh.'],
+[3,'“我结婚他”不符合汉语规则，所以这句话没有任何系统性。',0,'中介语 sai so với tiếng Trung nhưng vẫn có quy tắc nội tại riêng. Ví dụ ở slide bộ 4, trang 13.'],
+[4,'老师先教完成体、后教进行体，学生的习得顺序就会随之颠倒。',0,'Theo 自然顺序假说, dạy học <u>không đảo được</u> thứ tự, chỉ giúp đi qua nhanh hơn.'],
+[4,'同一批学生在自由谈话和语法填空中表现出不同的语素顺序，这正是Ellis质疑自然顺序假说的理由。',1,'Nhiệm vụ khác thì biểu hiện khác, thứ tự cũng khác.'],
+[5,'某留学生日常说话很自然，却讲不出“了”的规则。按克拉申的观点，这属于学习。',0,'Vô thức, dùng được mà không nói ra quy tắc: <u>习得</u>.'],
+[5,'学生参加抢答比赛，来不及思考语法。这时监控很难发挥作用。',1,'Thiếu điều kiện <u>足够的时间</u>.'],
+[5,'学生有充足的时间，也很注意形式，但根本没学过这条规则，他仍然能有效监控。',0,'Phải đủ cả ba điều kiện; ở đây thiếu <u>知晓相关规则</u>.'],
+[5,'老师给零基础学生播放没有字幕的新闻，学生完全听不懂。只要播放量够大，按克拉申的观点就能促成习得。',0,'Đầu vào phải <u>可理解</u>. Không hiểu thì vượt xa i+1.'],
+[5,'学生听懂了老师的话，但因为非常焦虑，几乎没有学到东西。这可以用情感过滤假说解释。',1,'Lo lắng cao làm bộ lọc cao, chặn đầu vào.'],
+[6,'学生说“我买三个书”，老师说“哦，你买三本书，什么书？”这是显性更正。',0,'Đưa dạng đúng nhưng không nói là sai: <u>重述</u>.'],
+[6,'学生说“今天一点儿冷”，老师用升调说“今天一点儿冷？”这是更正性反馈中的重复。',1,'Nhắc lại câu <u>sai</u>, lên giọng: 重复. Slide bộ 7, trang 21.'],
+[6,'老师讲完后问“大家明白了吗？”这是确认核实。',0,'Kiểm tra người nghe có hiểu mình không: <u>理解核实</u>.'],
+[6,'老师纠正后，学生只说了一声“哦”。这已经算成功的修正。',0,'Không nói ra dạng đúng: 仍需修正, loại <u>承认</u>.'],
+[6,'老师提示后，学生把“她昨天买一新手机”改成“她昨天买了一新手机”。这是部分修正。',1,'Thêm được 了 nhưng vẫn thiếu lượng từ. Slide bộ 7, trang 28.'],
+[7,'学生独自阅读一篇略难但能看懂的文章，没有与任何人互动。这更符合i+1，而不是最近发展区。',1,'ZPD cần <u>tương tác với người giỏi hơn</u>; i+1 chỉ cần đầu vào hiểu được.'],
+[7,'学生已经能独立造句，但老师因为教案写着“第八周撤除”，继续发句式卡片。这符合支架的撤除原则。',0,'Rút theo <u>biểu hiện tức thời của học sinh</u>, không theo giáo án.'],
+[7,'学生怕说错，老师先肯定他的想法再提示句型。前者是情感支架，后者是认知支架。',1,'Khích lệ là 情感; gợi ý ngôn ngữ là 认知.'],
+[8,'留学生在中国既过春节也过自己国家的节日，这在舒曼的融入策略中属于同化。',0,'Giữ văn hóa cũ và nhận văn hóa mới: <u>适应</u>. 同化 là bỏ văn hóa cũ.'],
+[8,'某学生怕说错被人笑，所以上课从不开口。这是语言休克。',1,'Sợ sai, ngại nói: <u>语言休克</u>, thuộc 心理距离.'],
+[8,'留学生全部单独编班、单独住宿、单独就餐，这反映的是心理距离。',0,'Đó là <u>封闭程度</u>, thuộc <u>社会距离</u>.'],
+[8,'一批军人在强化班里很快学会外语，却几乎没有融入目的语社会。这说明文化适应不是习得成功的必要条件。',1,'Phản ví dụ thứ nhất: bác bỏ “必要”.'],
+[9,'孩子说出了从来没有听过的句子。用普遍语法解释，是因为他在模仿和重复。',0,'Theo UG là nhờ <u>quy tắc bẩm sinh sinh ra câu mới</u>. Bắt chước là cách giải thích của hành vi luận.'],
+[9,'学生最近“了”字句时对时错，波动突然变大。动态系统理论认为这可能是即将发生变化的信号。',1,'Biến dị tăng mạnh là dấu hiệu sắp chuyển pha.'],
+[9,'学习者长期稳定地使用某个错误结构，这在动态系统理论中称为相位转移。',0,'Đứng ở một trạng thái là <u>吸态</u>; nhảy sang trạng thái khác mới là 相位转移.'],
+[9,'回国多年的留学生汉语变差，按动态系统理论，他的汉语知识已经被删除。',0,'磨蚀 là <u>重组/再规划</u>, không phải xóa.']];
+// [mục, tình huống, [đúng, nhiễu...], giải thích]
+const XC=[
+[2,'学生说“我吃饭了今天”。按表层策略法，这个句子属于',['错序','省略','误加','误代'],'Đủ chữ, chỉ cần đưa 今天 lên trước động từ: 今天我吃饭了.'],
+[2,'要判断“我吃饭了今天”是失误还是偏误，最关键的依据是',['是否反复出现、能否自我纠正','句子是长还是短','老师是否听得懂','是口语还是书面语'],'Bản chất nằm ở <u>有没有系统性</u>, không ở hình thức câu.'],
+[2,'学生考试紧张，把“他”写成“她”，检查时自己改正了。这是',['失误','系统偏误','前系统偏误','僵化'],'Ngẫu nhiên, tự sửa được: <u>失误</u>.'],
+[2,'“这个苹果是很好吃”去掉“是”就自然了。这属于',['误加','省略','误代','错序'],'Phải bỏ chữ: <u>误加（添加）</u>.'],
+[2,'“我昨天参观朋友”应该说“看望朋友”。这属于',['误代','错序','误加','省略'],'Thay 参观 bằng 看望: <u>误代</u>.'],
+[2,'“我有一猫”应改为“我有一只猫”。这属于',['省略','误代','误加','错序'],'Thiếu hẳn lượng từ: <u>省略</u>. So với “一个书”: có mà sai nên là 误代.'],
+[2,'把“买”读成“卖”的声调。按语言学特征法，这个偏误属于哪一层？',['音位','形态','句法','语义'],'Sai phát âm, thuộc tầng <u>音位（phonology）</u>.'],
+[2,'学生认为“地点应该放在动词后面”，所以每次都说“我学习在图书馆”，自己也改不过来。这是',['系统偏误','前系统偏误','后系统偏误','失误'],'Có quy tắc ổn định nhưng sai: <u>系统偏误</u>.'],
+[2,'学生知道应该说“一本书”，写作时也能写对，但聊天时偶尔仍说“一个书”。在三个阶段中，这属于',['后系统偏误','前系统偏误','系统偏误','全局错误'],'Biết quy tắc đúng nhưng khi dùng vẫn sai: <u>后系统偏误</u>.'],
+[2,'下面哪一个属于全局错误？',['虽然他病了，所以没来上课。','我买了两个书。','He go to school.','She has two cat.'],'Dùng sai từ nối, ảnh hưởng cả câu. Ba câu kia sai lượng từ, chia động từ, số nhiều: 局部.'],
+[2,'英语母语者说“我见面他”，因为英语说“I meet him”。这种偏误的来源是',['语际迁移','语内迁移','教学失误','文化迁移'],'Đưa cấu trúc tiếng Anh vào tiếng Trung: <u>语际迁移</u>.'],
+[2,'学生学了“很+形容词”，就说“我很喜欢吃很中国菜”。这种来源最可能是',['语内迁移（过度泛化）','文化迁移','教学失误','语际迁移'],'Dùng 很 quá phạm vi: <u>过度泛化</u>.'],
+[2,'老师只告诉学生“‘了’表示过去”，于是全班都说“我以前常常去了那里”。这种来源最主要是',['教学失误','语际迁移','文化迁移','学习策略'],'Lời giải thích của thầy cô chưa chính xác khiến <u>cả lớp</u> cùng sai.'],
+[2,'学生用汉语与中国老人初次见面就直呼其名，因为在他的国家这样很正常。这属于',['文化迁移','语内迁移','教学失误','音位偏误'],'Câu không sai ngữ pháp, sai ở cách ứng xử mang từ văn hóa mẹ đẻ.'],
+[2,'学生觉得“把”字句难，总改说“我打开了门”而不说“我把门打开了”。偏误分析最难发现的就是这种',['回避现象','失误','误加','错序'],'Câu thay thế đúng ngữ pháp nên không có lỗi để thu thập.'],
+[1,'老师收集了学生的作文，发现很多“我见面他”，然后与英语比较来说明原因。这种做法更接近',['弱势说','强势说','监控假说','互动假说'],'Có lỗi rồi mới giải thích: <u>弱势说</u>.'],
+[1,'英语学生学法语时，因为两种语言都是“主语+动词+宾语”，很快掌握了基本语序。这是',['正迁移','负迁移','过度泛化','回避'],'Giống nhau nên giúp học: <u>正迁移</u>.'],
+[1,'某学生的母语没有声调，但他的汉语声调学得很好。这个例子可以用来质疑',['“差异=困难=错误”','语言迁移的存在','正迁移的概念','结构主义的静态描写'],'Có khác biệt mà không gây khó: khác biệt không nhất thiết gây lỗi.'],
+[3,'一位移民在国外生活二十年，长期追踪显示他的某个语法错误始终没有改变。这是',['僵化','固化','自由变异','U形行为'],'Lâu dài, đã theo dõi dọc: <u>僵化（石化）</u>.'],
+[3,'学生的“把”字句停滞了两个月，换了教学方法后又开始进步。这种停滞是',['固化','僵化','垂直变异','语用迁移'],'Kích hoạt lại được nên là tạm thời: <u>固化</u>.'],
+[3,'四川人平时说普通话，遇到老乡就改说四川话。这是',['水平变异','垂直变异','表现变异','自由变异'],'Độ phức tạp như nhau, đổi 语域. Slide bộ 4, trang 19.'],
+[3,'学生在同一次谈话里，对同样的意思有时说“我不去了”，有时说“我没去了”，看不出规律。这是',['自由变异','语境变异','个体变异','水平变异'],'Cùng ngữ cảnh, không dự đoán được: <u>自由变异</u>.'],
+[3,'学生熬夜后上课，说错了平时会用的句子。这是',['表现变异','自由变异','语境变异','僵化'],'Do mệt, không phải do năng lực: <u>表现变异</u>.'],
+[3,'要了解学生中介语的真实面貌，最适合收集的语料是',['和朋友的自由聊天','语法考试的答案','反复修改的作文','事先背好的演讲'],'Tự giám sát ít nhất: <u>土语风格</u> (Tarone).'],
+[3,'老师讲了十个词，学生只真正吸收了三个。这三个词是',['吸纳（intake）','输入（input）','输出（output）','监控（monitor）'],'Input là thứ được đưa ra; <u>intake</u> là phần vào được bên trong.'],
+[3,'学生还常说“吃饭在饭馆”，老师却急着教复杂的“把”字句，结果学不进去。科德会用什么解释？',['教学大纲与内在大纲错位','情感过滤太低','群体凝聚性太低','缺少物理工具'],'Đầu vào có thể bị <u>拒收</u>. Ví dụ “吃饭在饭馆” ở slide bộ 4.'],
+[4,'研究者发现，不同母语的学习者都先学会进行体，后学会完成体。这支持',['自然顺序假说','监控假说','情感过滤假说','强势说'],'Tiếng mẹ đẻ khác nhau mà thứ tự giống nhau.'],
+[5,'学生写作文时，写完一遍又根据学过的规则检查“了”的用法。这是',['输出之后的监控','习得过程','理解核实','自由变异'],'Dùng quy tắc đã học để kiểm tra lời mình: <u>监控</u>, ở thời điểm sau khi xuất ra.'],
+[5,'学生能背出“把”字句的全部规则，但聊天时从来用不出来。克拉申会说他',['学习了，但还没有习得','习得了，但没有学习','情感过滤太低','已经达到自动化'],'Biết quy tắc một cách có ý thức là <u>学习</u>.'],
+[5,'老师认为“规则练多了就能变成自动的能力”。这种看法是',['强接口说','无接口说','弱接口说','自然顺序假说'],'陈述性 → 程序性 nhờ luyện tập lặp lại: <u>强接口说</u>. Krashen theo 无接口说.'],
+[5,'学生会说“我吃饭”“我在学校”，老师借助图片说“我在学校吃饭”，学生听懂了。这句话相当于',['i+1','i','i+5','i−1'],'Hơi cao hơn và nhờ ngữ cảnh vẫn hiểu được.'],
+[5,'老师说“站起来”“打开书”，学生不用开口，只做动作。这种教学法是',['全身反应法','语法翻译法','听说法','对比分析法'],'Nghe hiểu trước, nói sau, giảm lo lắng: <u>TPR</u>.'],
+[5,'同一个班听同样的材料，A动机强、不怕错，进步快；B焦虑、怕丢脸，进步慢。最适合的解释是',['情感过滤假说','自然顺序假说','监控假说','对比分析'],'Đầu vào như nhau, chỉ khác tâm trạng.'],
+[6,'学生：“我昨天去春熙路。”老师：“你的意思是你昨天去了春熙路？”老师的话属于哪种意义协商？',['确认核实','理解核实','引导性提问','理解回应'],'Hỏi xem mình hiểu đối phương đúng chưa. Chữ nhận biết: “你的意思是”.'],
+[6,'学生听不懂“吝啬”，老师说：“就是小气。”这是',['重组','扩展','重复','要求澄清'],'Nói lại bằng cách đơn giản hơn. Slide bộ 7, trang 14.'],
+[6,'学生：“我打电话我的妈妈。”老师：“你给谁打电话？”这是',['诱导','重述','显性更正','重复'],'Đặt câu hỏi để học sinh tự nói ra 给妈妈打电话. Slide bộ 7, trang 20.'],
+[6,'学生：“他跑得快快。”老师：“还记得‘得’后面怎么用吗？”这是',['元语言反馈','诱导','要求澄清','重述'],'Gợi quy tắc, không đưa đáp án. Slide bộ 7, trang 19.'],
+[6,'学生：“我睡觉了在中间。”老师：“我没太听明白，你能换个句子说说吗？”这是',['要求澄清','重复','元语言反馈','显性更正'],'Nói là không hiểu, mời diễn đạt lại. Slide bộ 7, trang 19.'],
+[6,'学生：“我去了商店昨天。”老师：“不对，时间词要放在动词前面，应该说‘我昨天去了商店’。”这是',['显性更正','元语言反馈','重述','诱导'],'Có nhắc quy tắc nhưng <u>nói rõ là sai và đưa luôn câu đúng</u>, nên là 显性更正. 元语言反馈 không đưa đáp án.'],
+[6,'学生：“我昨天看书在家。”老师：“我昨天……”（停下来看着学生）。这是',['诱导','重复','重述','理解回应'],'策略性停顿, một trong ba cách của <u>诱导</u>.'],
+[6,'老师重述“我昨天在家看书”，学生说：“对，我昨天在家看书，还跟妹妹一起做饭。”学生的反应是',['融入','重复','承认','同伴修复'],'Đưa dạng đúng vào câu mới dài hơn: <u>融入</u>.'],
+[6,'学生说错后，老师看向全班，另一个学生说出了正确的句子。这是',['同伴修复','自我修复','偏离目标','新误产出'],'Người nói ra dạng đúng là <u>bạn học</u>.'],
+[6,'老师重述“他昨天来了”，学生说“他昨天来了我家在晚上”。这是',['新误产出','同误再现','部分修正','承认'],'Lỗi cũ hết nhưng sinh lỗi mới. Slide bộ 7, trang 27.'],
+[7,'学生独立只能写三句话，在同伴帮助下能写一段。这两种水平之间的距离是',['最近发展区','中介语','情感过滤','社会距离'],'独立水平 và 潜在水平: khoảng giữa là <u>ZPD</u>.'],
+[7,'老师先发关键词卡片，学生能自己说完整句子后就收走卡片。这体现了支架的',['渐进撤除','永久固定','平等主导','封闭性'],'Hỗ trợ tạm thời, rút dần. Slide bộ 8, trang 16.'],
+[7,'学生做题时小声对自己说“先找动词，再找宾语”。维果斯基理论会把它看作',['自我言语，是内化的表现','失误，应立即纠正','外国人话语','自由变异'],'Tự nói để điều chỉnh suy nghĩ: <u>内部对话</u>.'],
+[8,'Alberto与同胞合住，日常只在西语社区生活。这主要说明群体的哪种特点？',['封闭程度高、凝聚性高','文化休克时间短','融合型动机强','渗透性强'],'Sống khép trong nhóm mình, ít tiếp xúc: làm <u>社会距离</u> xa.'],
+[8,'甲学汉语是为了通过HSK，乙是因为喜欢中国文化、想和中国人交朋友。乙的动机是',['融合型动机，更有利','工具型动机，更有利','融合型动机，更不利','工具型动机，更不利'],'Muốn giao lưu, đồng cảm văn hóa là <u>融合型</u>; để thi, xin việc là 工具型.'],
+[8,'一位画家在夏威夷社交很广，英语却一直带有明显的洋泾浜特征。这个例子说明文化适应',['并不能充分保证习得成功','是习得成功的必要条件','与社会接触无关','只适用于儿童'],'Phản ví dụ thứ hai: bác bỏ <u>充分</u>.'],
+[8,'留学生刚到中国，发现原来熟悉的做事规则都不管用，感到焦虑。这是',['文化休克','语言休克','同化','语言疆界渗透'],'Mất quy tắc quen thuộc, lo lắng: <u>文化休克</u>. Sợ nói sai mới là 语言休克.'],
+[9,'学生听了大量“把书打开”“把水喝完”“把门关上”，没人讲规则，却自己总结出了“把”字句的格式。这最符合',['涌现论','普遍语法','强势说','监控假说'],'Từ nhiều ví dụ rút ra mẫu: <u>归纳、自下而上</u>.'],
+[9,'学生一直说“我学习在图书馆”，某一天之后突然稳定地说“我在图书馆学习”。动态系统理论称这种跳跃为',['相位转移','吸态','磨蚀','僵化'],'Nhảy từ trạng thái ổn định này sang trạng thái khác.']];
+JC.forEach((q,i)=>Q.push({id:'jc'+i,t:q[0],k:'判断对错',q:q[1],o:['对','错'],a:q[2]?0:1,x:q[3],c:1}));
+XC.forEach((q,i)=>Q.push({id:'xc'+i,t:q[0],k:'选择题',q:q[1]+'（　）',o:q[2],a:0,x:q[3],c:1}));
+let vt=1,hold=null,st={},done={},run=null,mt=null,ex=null,hist=[],vi=true,blank=false;
+try{const d=JSON.parse(localStorage.getItem('xdll')||'{}');st=d.st||{};done=d.done||{};ex=d.ex||null;hist=d.hist||[]}catch(e){}
+const save=()=>{try{localStorage.setItem('xdll',JSON.stringify({st,done,ex:ex||hold,hist}))}catch(e){}};
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const wrong=()=>Q.filter(q=>st[q.id]&&st[q.id].w&&st[q.id].s<2),ofC=t=>Q.filter(q=>q.c&&q.t==t),of=ts=>Q.filter(q=>!q.v&&!q.c&&ts.includes(q.t)),ofV=t=>Q.filter(q=>q.v&&q.t==t);
+const zh=s=>`<span lang="zh-CN">${s}</span>`;
+const lab={v:'Mở bài học',q:'Làm câu hỏi',w:'Làm câu sai',m:'Làm đề',f:'Làm đề',n:'Nối cột',b:'Xem',c:'Mở tình huống',t:'Làm đề'};
+$('tl').innerHTML=T.map((t,i)=>`<a href="#muc-${i+1}"><b>${t.y}</b>${zh(t.n)}<small>${t.c[0][1].split(/[（；、]/)[0].replace('普遍语法：','')}</small></a>`).join('');
+const views={
+lich(){return `<h2>Học xong 9 mục trong 3 ngày, ngày cuối chỉ làm đề và sửa lỗi</h2><p class="note">Giờ đã xếp tránh các buổi trưa của 中国概况; phần 汉语作为第二语言教学 học buổi tối như lịch cũ. Tích vào ô khi xong một buổi.</p>`+S.map(s=>`<div class="s ${s[1]?'d':''} ${done[s[0]]?'ok':''}"><b>${s[1]}</b><input type="checkbox" id="c-${s[0]}" data-c="${s[0]}" ${done[s[0]]?'checked':''}><time>${s[2]}</time><label for="c-${s[0]}">${s[3]}<small>${s[4]}</small></label>${s[5]?`<button class="q" data-go="${s[0]}">${lab[s[5][0]]}</button>`:'<span></span>'}</div>`).join('')+`<h3>Cách học mỗi mục</h3><p>Mở “Đọc slide”: đọc đoạn Đọc nhanh, đọc nguyên văn của cô, che từ khóa đỏ rồi làm câu hỏi từ các đoạn đó. Sau đó qua “Kiến thức” để ôn bản rút gọn và làm câu hỏi gài.</p>`},
+'nguyen-van'(){const t=T[vt-1],w=V[vt-1],mk=s=>s.replace(/\{\{([^|}]*)[^}]*\}\}/g,'<u class="k">$1</u>').replace(/\[\[/g,'<u>').replace(/\]\]/g,'</u>');return `<h2>Đọc slide của cô, có tô màu</h2><div class="row" role="group" aria-label="Chọn mục">${T.map((x,i)=>`<button class="${i+1==vt?'':'q'}" data-vt="${i+1}" aria-pressed="${i+1==vt}">${i+1}. ${zh(x.n)}</button>`).join('')}</div><p class="note">Phần chữ Hán giữ nguyên văn slide, chỉ trích các đoạn thuộc phạm vi cô nêu. <u class="k">Đỏ đô</u> là từ khóa phải thuộc, <u>vàng</u> là ý chính. Chữ nhạt bên dưới là giải thích của mình.</p><h3>Đọc nhanh: ${zh(t.n)}</h3><p class="lead">${w.o}</p><div class="row"><button class="q" data-bl>${blank?'Hiện từ khóa':'Che từ khóa đỏ, chạm để xem'}</button></div><div class="${blank?'blank':''}">${w.v.map(p=>`<div class="p"><b lang="zh-CN">${p[2]}</b> <small class="note">bộ ${p[0]}, trang ${p[1]}</small>${zh(mk(p[3]))}<i>${p[4]}</i></div>`).join('')}</div><div class="row"><button data-vq="${vt}">Làm ${ofV(vt).length} câu từ các đoạn này</button><button class="q" data-kt="${vt}">Sang bản rút gọn</button>${vt<9?`<button class="q" data-vt="${vt+1}">Mục tiếp theo</button>`:''}</div>`},
+'kien-thuc'(){return `<h2>9 mục cô yêu cầu</h2><div class="row"><button class="q" data-bl>${blank?'Hiện từ khóa':'Che từ khóa, chạm để xem'}</button><button class="q" data-vi>${vi?'Ẩn':'Hiện'} tiếng Việt</button></div><p class="note">Dấu ◇ là kiến thức bổ sung, không có trong slide. Các ý còn lại lấy từ slide; ví dụ của 误加, 误代 do mình đặt.</p><div class="${vi?'':'novi'} ${blank?'blank':''}">`+T.map((t,i)=>`<article id="t${i+1}"><h2>${i+1}. ${zh(t.n)}</h2><p class="note">${t.v}. Nguồn: ${t.s}</p><dl lang="zh-CN">${t.c.map(c=>`<dt>${c[0]}</dt><dd>${c[1]}</dd>`).join('')}</dl>${t.p.map(p=>`<div class="p">${zh(p[0])}<i>${p[1]}</i></div>`).join('')}<p class="trap"><b>Dễ nhầm:</b> ${t.b}</p><div class="row"><button data-q="${i+1}">Làm ${of([i+1]).length} câu của mục này</button></div></article>`).join('')+'</div>'},
+'tinh-huong'(){const n=Q.filter(q=>q.c).length;return `<h2>Tình huống: nhìn ví dụ, nhận ra khái niệm</h2><p class="lead">Mỗi nhóm có một câu hỏi gốc để phân biệt, bảng dấu hiệu, và chỗ hay bị gài. Khi gặp ví dụ trong đề: tìm chi tiết quyết định, trả lời câu hỏi gốc, rồi mới nhìn đáp án.</p><div class="row"><button data-tc>Đề tình huống 50 câu</button><button class="q" data-ca>Luyện hết ${n} câu, giải thích ngay</button></div><p class="note">Câu hỏi do mình soạn. Ví dụ lấy từ slide có ghi số trang; các ví dụ khác mình đặt hoặc dựa theo file ôn của bạn cùng lớp.</p>`+[...new Set(G.map(g=>g.t))].sort().map(t=>`<h3 class="gh">${t}. ${zh(T[t-1].n)}</h3>`+G.filter(g=>g.t==t).map(g=>`<section class="g"><h4 lang="zh-CN">${g.n}</h4><p>${g.o}</p><dl class="ds">${g.r.map(x=>`<dt>${x[0]}</dt><dd lang="zh-CN">${x[1]}</dd>`).join('')}</dl><p class="trap"><b>Dễ nhầm:</b> <span>${g.b}</span></p></section>`).join('')+`<div class="row"><button class="q" data-cq="${t}">Làm ${ofC(t).length} tình huống mục ${t}</button></div>`).join('')},
+luyen(){if(ex)return paper();if(run)return quiz();const w=wrong().length;return `<h2>Mục tiêu 95/100</h2><div class="row"><button data-m>Đề hỗn hợp 100 điểm</button><button data-f>Đề 判断对错 50 câu</button><button data-tc>Đề tình huống 50 câu</button><button data-w ${w?'':'disabled'}>Làm lại ${w} câu sai</button></div><p class="note">Đề hỗn hợp: 30 câu 判断 (45 điểm), 20 câu 选择 (40 điểm), 3 bộ 连线 (15 điểm). Mỗi lần bấm là một đề mới, ưu tiên câu bạn chưa gặp và câu từng sai. Cách chia điểm do mình đặt, cô chưa nói.</p>${hist.length?`<h3>Điểm các lần làm đề</h3><p>${hist.map(h=>`${h[0]}: <b>${h[1]}</b>`).join(', ')}</p>`:''}<h3>Luyện 判断 theo kiểu gài</h3><div class="row">${Object.keys(KIEU).map(k=>`<button class="q" data-g="${k}">${KIEU[k][0]} (${Q.filter(q=>q.g==k).length})</button>`).join('')}</div><h3>Theo mục</h3><p>Đã làm ${Object.keys(st).length}/${Q.length} câu (${Q.filter(q=>q.id[0]=='j').length} câu 判断, ${Q.filter(q=>q.id[0]=='x').length} câu 选择, gồm ${VQ.length} câu từ nguyên văn slide và ${Q.filter(q=>q.c).length} câu tình huống). Các nút dưới đây là câu gài; câu từ nguyên văn nằm ở phần Đọc slide, câu tình huống nằm ở phần Tình huống. Câu từng sai chỉ rời danh sách làm lại khi bạn đúng 2 lần.</p><div class="row">${T.map((t,i)=>`<button class="q" data-q="${i+1}">${i+1}. ${zh(t.n)} (${of([i+1]).length})</button>`).join('')}</div><p class="note">Câu hỏi do mình soạn từ slide theo dạng đề cô nói, không phải đề thật.</p>`},
+noi(){if(mt)return match();return `<h2>Nối cột (连线)</h2><p>Cô gọi dạng này là 划线. Mình hiểu là vẽ đường nối hai cột; bạn hỏi lại cô cho chắc. Nếu là gạch chân từ khóa thì luyện bằng nút “Che từ khóa” ở phần Kiến thức.</p><div class="row">${M.map((m,i)=>`<button class="q" data-n="${i}">${done['m'+i]?'✓ ':''}${m[0]}</button>`).join('')}</div>`},
+nham(){return `<h2>Sáu kiểu gài trong câu 判断</h2>`+Object.values(KIEU).map(k=>`<div class="p"><b>${k[0]}</b><span lang="zh-CN">${k[1]}</span></div>`).join('')+`<p>Khi đọc một câu 判断, soi theo thứ tự: ai, con số, chiều tăng giảm, chữ tuyệt đối. Chữ tuyệt đối thường là câu sai, nhưng không phải luôn luôn: “监控可以发生在说话之前” có chữ 可以 nên là câu đúng, còn “只能发生在之后” là câu sai.</p><h2>Đọc lại trước giờ thi</h2>`+T.map((t,i)=>`<div class="p"><b>${i+1}. ${zh(t.n)}</b><span>${t.b}</span></div>`).join('')+`<h3>Bốn ô của cả 9 mục</h3>`+T.map(t=>`<dl lang="zh-CN"><dt>${t.n}</dt><dd>${t.c.map(c=>c[1]).join('<br>')}</dd></dl>`).join('')}};
+const start=(qs,mode,sid)=>{if(!qs.length)return;if(ex&&ex.res)ex=null;hold=ex;ex=null;run={ids:shuf(qs).map(q=>q.id),i:0,mode,sid,first:{},pick:null,ord:null,n:qs.length};go('luyen')};
+const FULL={j:[3,4,4,2,5,4,2,4,2],x:[2,3,3,1,3,3,2,2,1]},TF={j:[5,6,7,4,7,6,4,6,5]};
+// Chọn câu: chia theo mục, cân bằng câu đúng/sai, ưu tiên câu chưa gặp và câu từng sai
+const rank=qs=>qs.map(q=>[Math.random()+(st[q.id]?.6:0)-(st[q.id]&&st[q.id].w&&st[q.id].s<2?.5:0)-(q.c?.3:0),q]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+const take=(k,ns,not=[])=>shuf(ns.flatMap((n,i)=>{const p=rank(Q.filter(q=>q.id[0]==k&&q.t==i+1&&!not.includes(q.id)));if(k=='x')return p.slice(0,n);const s=[p.filter(q=>!q.a),p.filter(q=>q.a)],o=[];let b=Math.random()<.5?0:1;while(o.length<n){o.push((s[b].length?s[b]:s[1-b]).shift());b=1-b}return o})).map(q=>q.id);
+const exam=(kind,sid)=>{const f=kind=='full',c=f?FULL:TF;ex={kind,sid,j:[],x:[],m:f?shuf(M.map((_,i)=>i).filter(i=>M[i][1].length==5)).slice(0,3).map(i=>({i,r:shuf([0,1,2,3,4])})):[],ans:{},t0:Date.now(),res:null};if(kind=='case'){const w=(k,n)=>shuf(rank(Q.filter(q=>q.c&&q.id[0]==k)).slice(0,n)).map(q=>q.id);ex.j=w('j',22);ex.x=w('x',28)}else ex.j=take('j',c.j);if(f)ex.x=take('x',c.x,ex.j.map(i=>'x'+i.slice(1)).filter(i=>i[1]=='v'));ex.ord=Object.fromEntries(ex.x.map(i=>[i,shuf([0,1,2,3])]));run=null;hold=null;save();go('luyen');scrollTo(0,document.querySelector('header').offsetHeight)};
+const byId=i=>Q.find(q=>q.id==i),pj=()=>ex.kind=='full'?1.5:2;
+const total=()=>ex.j.length+ex.x.length+ex.m.length*5;
+const paper=()=>{const R=ex.res,A=ex.ans;let n=0;
+const item=i=>{const q=byId(i),o=ex.ord[i]||[0,1],bad=R&&A[i]!=q.a;n++;return `<div class="it" id="i-${i}"><p class="qq" lang="zh-CN">${n}. ${q.q}</p><div class="${q.o.length<3?'row':''}">${o.map((k,j)=>`<button class="opt ${R?k==q.a?'good':A[i]==k?'bad':'':A[i]==k?'sel':''}" data-e="${i}" data-k="${k}" aria-pressed="${A[i]==k}" ${R?'disabled':''}>${q.o.length>2?'ABCD'[j]+'. ':''}${zh(q.o[k])}</button>`).join('')}</div>${bad?`<p class="fb"><b class="no">Sai.</b> ${q.x}${q.g?` <span class="note">Kiểu gài: ${KIEU[q.g][0].toLowerCase()}.</span>`:''}</p>`:''}</div>`};
+let h=R?result():`<h2>${{full:'Đề hỗn hợp',tf:'Đề 判断对错',case:'Đề tình huống'}[ex.kind]}</h2><p class="note">Đáp án chỉ hiện sau khi nộp. Bài làm dở được giữ lại trên máy này.</p>`;
+h+=`<h3>一、判断对错 (${ex.j.length} câu, mỗi câu ${pj()} điểm)</h3>`+ex.j.map(item).join('');
+if(ex.x.length)h+=`<h3>二、选择题 (${ex.x.length} câu, mỗi câu 2 điểm)</h3>`+ex.x.map(item).join('');
+if(ex.m.length)h+=`<h3>三、连线 (15 cặp, mỗi cặp 1 điểm)</h3><p class="note">Chọn chữ cái của ô khớp bên dưới.</p>`+ex.m.map((m,z)=>{const P=M[m.i][1];return `<div class="it" lang="zh-CN">${P.map((p,i)=>{const k='m'+z+i,ok=R&&A[k]==i;return `<div class="pr"><label for="${k}">${p[0]}</label><select id="${k}" data-s="${k}" class="${R?ok?'good':'bad':''}" ${R?'disabled':''}><option value="">–</option>${m.r.map((r,j)=>`<option value="${r}" ${A[k]===r?'selected':''}>${'ABCDE'[j]}</option>`).join('')}</select>${R&&!ok?`<b>${'ABCDE'[m.r.indexOf(i)]}</b>`:''}</div>`}).join('')}<p>${m.r.map((r,j)=>`${'ABCDE'[j]}. ${P[r][1]}`).join('<br>')}</p></div>`}).join('');
+return h+`<p id="left" role="status">${R?'':left()}</p><div class="row">${R?'<button data-xq>Đóng đề</button>':'<button data-sub>Nộp bài</button><button class="q" data-xq>Bỏ đề này</button>'}</div>`};
+const left=()=>{const k=total()-Object.keys(ex.ans).length;return k?`Còn ${k} câu chưa trả lời.`:'Đã trả lời hết.'};
+const submit=()=>{const A=ex.ans,bad=[];let p=0;for(const i of [...ex.j,...ex.x]){const q=byId(i),ok=A[i]==q.a;if(ok)p+=i[0]=='j'?pj():2;else bad.push(i);const s=st[i]||{w:0,s:0};st[i]={w:s.w+(ok?0:1),s:ok?s.s+1:0}}
+let mb=0;ex.m.forEach((m,z)=>{for(let i=0;i<5;i++)A['m'+z+i]===i?p++:mb++});
+ex.res={p,bad,mb,min:Math.max(1,Math.round((Date.now()-ex.t0)/60000))};const d=new Date();hist=[...hist,[`${d.getDate()}/${d.getMonth()+1} ${{full:'hỗn hợp',tf:'判断',case:'tình huống'}[ex.kind]}`,p]].slice(-12);if(ex.sid)done[ex.sid]=true;save();draw();scrollTo(0,document.querySelector('header').offsetHeight)};
+const result=()=>{const R=ex.res,cnt=f=>{const c={};R.bad.map(byId).forEach(q=>{const k=f(q);if(k)c[k]=(c[k]||0)+1});return Object.entries(c).sort((a,b)=>b[1]-a[1])};const g=cnt(q=>q.g),t=cnt(q=>q.t);
+return `<h2>${R.p}/100 điểm, ${R.p>=95?'đạt mục tiêu 95':`còn thiếu ${95-R.p} điểm để đạt 95`}</h2><p>Làm trong ${R.min} phút. Sai ${R.bad.length} câu${R.mb?` và ${R.mb} cặp nối`:''}.</p>${g.length?`<p><b>Hay bị gài ở:</b> ${g.map(x=>`${KIEU[x[0]][0].toLowerCase()} (${x[1]})`).join(', ')}.</p>`:''}${t.length?`<p><b>Mục cần đọc lại:</b> ${t.map(x=>`<a href="#muc-${x[0]}">${zh(T[x[0]-1].n)}</a> (${x[1]})`).join(', ')}.</p>`:''}<div class="row">${R.bad.length?'<button data-xw>Làm lại câu sai của đề này</button>':''}<button class="q" data-xn>Đề mới</button></div>`};
+const cur=()=>Q.find(q=>q.id==run.ids[run.i]);
+const quiz=()=>{if(run.i>=run.ids.length){const bad=Object.keys(run.first).filter(i=>!run.first[i]);return `<h2>${run.n-bad.length}/${run.n} câu đúng ngay lần đầu</h2>`+bad.map(i=>{const q=Q.find(q=>q.id==i);return `<div class="p">${zh(q.q)}<b>${zh(q.o[q.a])}</b> <i>${q.x}</i></div>`}).join('')+'<div class="row"><button data-end>Về lịch ôn</button></div>'}
+const q=cur(),sh=run.pick!==null;if(!run.ord)run.ord=q.o.length<3?[0,1]:shuf([0,1,2,3]);
+return `<p class="note">Câu ${run.i+1}/${run.ids.length}, ${zh(q.k)}</p><p class="qq" lang="zh-CN">${q.q}</p>`+run.ord.map((o,j)=>`<button class="opt ${sh?o==q.a?'good':o==run.pick?'bad':'':''}" data-o="${o}" ${sh?'disabled':''}>${q.o.length>2?'ABCD'[j]+'. ':''}${zh(q.o[o])}</button>`).join('')+(sh?`<p class="fb" role="status"><b class="${run.pick==q.a?'':'no'}">${run.pick==q.a?'Đúng.':'Sai, câu này sẽ quay lại.'}</b> ${q.x}${q.g?` <span class="note">Kiểu gài: ${KIEU[q.g][0].toLowerCase()}.</span>`:''}</p><button data-nx>Câu tiếp</button>`:'')+'<div class="row"><button class="q" data-quit>Thoát</button></div>'};
+const answer=o=>{const q=cur(),ok=o==q.a;if(!(q.id in run.first)){run.first[q.id]=ok;const s=st[q.id]||{w:0,s:0};st[q.id]={w:s.w+(ok?0:1),s:ok?s.s+1:0};save()}if(!ok)run.ids.push(q.id);run.pick=o;draw()};
+const next=()=>{run.i++;run.pick=run.ord=null;if(run.i>=run.ids.length&&run.sid){done[run.sid]=true;save()}draw()};
+const match=()=>{const m=M[mt.i],n=m[1].length,all=mt.ok.length==n;return `<h2>${m[0]}</h2><p role="status">${all?`Xong, nhầm ${mt.bad} lần.`:mt.msg||'Chọn một ô bên trái rồi chọn ô khớp bên phải.'}</p><div class="mt" lang="zh-CN"><div>${m[1].map((p,i)=>`<button class="opt ${mt.ok.includes(i)?'good':mt.l==i?'sel':''}" data-l="${i}" ${mt.ok.includes(i)?'disabled':''}>${mt.ok.includes(i)?mt.ok.indexOf(i)+1+'. ':''}${p[0]}</button>`).join('')}</div><div>${mt.r.map(i=>`<button class="opt ${mt.ok.includes(i)?'good':''}" data-r="${i}" ${mt.ok.includes(i)?'disabled':''}>${mt.ok.includes(i)?mt.ok.indexOf(i)+1+'. ':''}${m[1][i][1]}</button>`).join('')}</div></div><div class="row">${mt.i<M.length-1?`<button ${all?'':'class="q"'} data-n="${mt.i+1}">Bộ tiếp theo</button>`:''}<button class="q" data-mx>Danh sách</button></div>`};
+const name=()=>{const h=location.hash.slice(1);return views[h]?h:h.startsWith('muc-')?'kien-thuc':'lich'};
+const draw=()=>{const n=name();v.innerHTML=views[n]();document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash=='#'+n))};
+const show=()=>{draw();const m=/^#muc-([1-9])$/.exec(location.hash);if(m)$('t'+m[1]).scrollIntoView();else scrollTo(0,Math.min(scrollY,document.querySelector('header').offsetHeight))};
+const go=n=>{if(location.hash=='#'+n)show();else location.hash=n};
+const open=id=>{const s=S.find(x=>x[0]==id),k=s[5][0],r=s[5].slice(1);if(k=='v'){vt=+r;go('nguyen-van')}else if(k=='c')go('tinh-huong');else if(k=='t'){if(hold){ex=hold;hold=null;run=null}ex&&!ex.res?go('luyen'):exam('case',id)}else if(k=='k')go('muc-'+r);else if(k=='q')start(of([...r].map(Number)),'drill',id);else if(k=='w'){run=null;wrong().length?start(wrong(),'drill',id):go('luyen')}else if(k=='m'||k=='f'){if(hold){ex=hold;hold=null;run=null}ex&&!ex.res?go('luyen'):exam(k=='m'?'full':'tf',id)}else if(k=='n'){mt=null;go('noi')}else go('nham')};
+v.addEventListener('click',e=>{const u=e.target.closest('.blank u.k,.blank article u');if(u){u.classList.add('see');return}const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+if(d.go)open(d.go);else if('tc'in d)exam('case');else if('ca'in d)start(Q.filter(q=>q.c),'drill');else if(d.cq)start(ofC(+d.cq),'drill');else if(d.vt){vt=+d.vt;draw();scrollTo(0,document.querySelector('header').offsetHeight)}else if(d.vq)start(ofV(+d.vq),'drill');else if(d.kt)go('muc-'+d.kt);else if(d.q)start(of([...d.q].map(Number)),'drill');else if('w'in d)start(wrong(),'drill');else if('m'in d)exam('full');else if('f'in d)exam('tf');else if(d.g)start(Q.filter(q=>q.g==d.g),'drill');else if(d.e){ex.ans[d.e]=+d.k;save();b.parentNode.querySelectorAll('.opt').forEach(o=>{const on=o==b;o.classList.toggle('sel',on);o.ariaPressed=on});$('left').textContent=left()}else if('sub'in d){const k=total()-Object.keys(ex.ans).length;if(k&&!ex.warn){ex.warn=true;$('left').textContent=`Còn ${k} câu chưa trả lời. Bấm Nộp bài lần nữa để nộp luôn.`}else submit()}else if('xq'in d){ex=null;save();draw()}else if('xn'in d)exam(ex.kind);else if('xw'in d)start(ex.res.bad.map(byId),'drill');else if(d.o)answer(+d.o);else if('nx'in d)next();else if('quit'in d){run=null;ex=hold;hold=null;draw()}else if('end'in d){run=null;ex=hold;hold=null;go('lich')}
+else if('bl'in d){blank=!blank;draw()}else if('vi'in d){vi=!vi;draw()}
+else if(d.n){mt={i:+d.n,l:null,ok:[],bad:0,r:shuf(M[d.n][1].map((_,i)=>i))};draw()}else if('mx'in d){mt=null;draw()}
+else if(d.l){mt.l=+d.l;mt.msg='';draw()}else if(d.r&&mt.l!==null){if(+d.r==mt.l){mt.ok.push(mt.l);mt.msg='Đúng.';if(mt.ok.length==M[mt.i][1].length){done['m'+mt.i]=true;save()}}else{mt.bad++;mt.msg='Chưa khớp, thử lại.'}mt.l=null;draw()}});
+v.addEventListener('change',e=>{const k=e.target.dataset.s;if(k){if(e.target.value==='')delete ex.ans[k];else ex.ans[k]=+e.target.value;save();$('left').textContent=left();return}const c=e.target.dataset.c;if(c){done[c]=e.target.checked;save();draw()}});
+addEventListener('hashchange',show);
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({run,mt,vi,blank,vt}));
+// Mang tiến độ sang máy khác: #tt-<buổi>_<id-sai-đúngliêntiếp>
+const URLP='https://callmenanh-26.github.io/hanyu-office/on-thi/xide/';
+$('tt').onclick=async()=>{const u=URLP+'#tt-'+Object.keys(done).filter(k=>done[k]).join('.')+'_'+Object.entries(st).map(([k,s])=>k+'-'+Math.min(s.w,9)+Math.min(s.s,9)).join('.');try{await navigator.clipboard.writeText(u);$('tm').textContent='Đã chép link.'}catch(e){const x=$('tx');x.hidden=false;x.value=u;x.focus();x.select();$('tm').textContent='Chép link trong ô dưới đây.'}};
+const nhan=()=>{const m=/^#tt-([^_]*)_(.*)$/.exec(location.hash);if(!m)return;const ids=new Set(Q.map(q=>q.id));m[1].split('.').forEach(k=>{if(/^[a-z]\d+$/.test(k))done[k]=true});m[2].split('.').forEach(x=>{const y=/^([a-z]+\d+)-(\d)(\d)$/.exec(x);if(y&&ids.has(y[1]))st[y[1]]={w:+y[2],s:+y[3]}});save();history.replaceState(null,'',location.pathname+location.search+'#lich');$('tm').textContent='Đã nhận tiến độ từ máy kia.'};
+nhan();addEventListener('hashchange',()=>{if(location.hash.startsWith('#tt-')){nhan();draw()}});
+const boot=d=>{if(d){run=d.run||null;mt=d.mt||null;vi=d.vi!==false;blank=!!d.blank;vt=d.vt||1}show()};
+hot?.ready?hot.ready(boot):boot(hot?.data);
+}
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>
